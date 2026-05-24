@@ -1,0 +1,2352 @@
+//
+// ( SPEEDGRADE   "sg6" )
+//
+// Slow Corner
+//
+( DELAYFILE
+    (SDFVERSION   "3.0")
+    (DESIGN       "uart_test")
+    (DATE         "Sun May 17 22:13:51 2026")
+    (VENDOR       "SHENZHEN PANGO MICROSYSTEMS, INC.")
+    (PROGRAM      "Fabric Compiler")
+    (VERSION      "2022.2-SP4.2<build 132111>")
+    (DIVIDER      /)
+    (TIMESCALE    1 ps)
+
+    ( CELL
+        ( CELLTYPE "V_BUF" )
+        ( INSTANCE CLMA_10_252\/CEMUX\/V_BUF )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT I (529) (430) )
+                    ( IOPATH I Z (0) (0) )
+                )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_FFASYN" )
+        ( INSTANCE CLMA_10_252\/FF0\/FF )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT CE (0) (0) )
+                    ( PORT CK (1888) (1855) )
+                    ( PORT D (483) (427) )
+                    ( PORT SR (0) (0) )
+                    ( IOPATH CK Q (261) (258) )
+                    ( IOPATH SR Q (850) (850) )
+                )
+            )
+            ( TIMINGCHECK 
+                ( WIDTH  (posedge CK) (420) )
+                ( WIDTH  (negedge CK) (420) )
+                ( SETUPHOLD (posedge D) (posedge CK) (67) (-12) )
+                ( SETUPHOLD (negedge D) (posedge CK) (65) (-16) )
+                ( SETUPHOLD (posedge CE) (posedge CK) (277) (-223) )
+                ( SETUPHOLD (negedge CE) (posedge CK) (260) (-211) )
+                ( RECREM (posedge SR) (posedge CK) (197) (-143) )
+                ( RECREM (negedge SR) (posedge CK) (164) (-115) )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_LUT5" )
+        ( INSTANCE CLMA_10_252\/FYA\/FY )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT I0 (436) (350) )
+                    ( PORT I1 (292) (218) )
+                    ( PORT I2 (433) (339) )
+                    ( PORT I3 (419) (290) )
+                    ( PORT I4 (415) (285) )
+                    ( IOPATH I0 Y (214) (239) )
+                    ( IOPATH I1 Y (282) (281) )
+                    ( IOPATH I2 Y (387) (371) )
+                    ( IOPATH I3 Y (383) (351) )
+                    ( IOPATH I4 Y (164) (174) )
+                )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_INV" )
+        ( INSTANCE CLMA_10_252\/LRSPOLMUX\/V_INV )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT I (543) (453) )
+                    ( IOPATH I Z (88) (104) )
+                )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_BUF" )
+        ( INSTANCE CLMA_10_252\/RSMUX\/V_BUF )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT I (0) (0) )
+                    ( IOPATH I Z (0) (0) )
+                )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_BUF" )
+        ( INSTANCE CLMA_10_256\/CEMUX\/V_BUF )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT I (382) (302) )
+                    ( IOPATH I Z (0) (0) )
+                )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_FFASYN" )
+        ( INSTANCE CLMA_10_256\/FF0\/FF )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT CE (0) (0) )
+                    ( PORT CK (1883) (1850) )
+                    ( PORT D (341) (293) )
+                    ( PORT SR (0) (0) )
+                    ( IOPATH CK Q (261) (258) )
+                    ( IOPATH SR Q (0) (0) )
+                )
+            )
+            ( TIMINGCHECK 
+                ( WIDTH  (posedge CK) (420) )
+                ( WIDTH  (negedge CK) (420) )
+                ( SETUPHOLD (posedge D) (posedge CK) (67) (-12) )
+                ( SETUPHOLD (negedge D) (posedge CK) (65) (-16) )
+                ( SETUPHOLD (posedge CE) (posedge CK) (277) (-223) )
+                ( SETUPHOLD (negedge CE) (posedge CK) (260) (-211) )
+                ( RECREM (posedge SR) (posedge CK) (25) (25) )
+                ( RECREM (negedge SR) (posedge CK) (25) (25) )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_FFASYN" )
+        ( INSTANCE CLMA_10_256\/FF1\/FF )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT CE (0) (0) )
+                    ( PORT CK (1883) (1850) )
+                    ( PORT D (350) (336) )
+                    ( PORT SR (0) (0) )
+                    ( IOPATH CK Q (261) (258) )
+                    ( IOPATH SR Q (0) (0) )
+                )
+            )
+            ( TIMINGCHECK 
+                ( SETUPHOLD (posedge D) (posedge CK) (67) (-12) )
+                ( SETUPHOLD (negedge D) (posedge CK) (65) (-16) )
+                ( RECREM (posedge SR) (posedge CK) (-16) (20) )
+                ( RECREM (negedge SR) (posedge CK) (-16) (20) )
+                ( SETUPHOLD (posedge CE) (posedge CK) (25) (25) )
+                ( SETUPHOLD (negedge CE) (posedge CK) (25) (25) )
+                ( WIDTH  (posedge CK) (420) )
+                ( WIDTH  (negedge CK) (420) )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_BUF" )
+        ( INSTANCE CLMA_10_256\/RSMUX\/V_BUF )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT I (0) (0) )
+                    ( IOPATH I Z (25) (25) )
+                )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_FFASYN" )
+        ( INSTANCE CLMA_10_260\/FF0\/FF )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT CE (0) (0) )
+                    ( PORT CK (1878) (1845) )
+                    ( PORT D (0) (0) )
+                    ( PORT SR (0) (0) )
+                    ( IOPATH CK Q (261) (258) )
+                    ( IOPATH SR Q (0) (0) )
+                )
+            )
+            ( TIMINGCHECK 
+                ( SETUPHOLD (posedge D) (posedge CK) (39) (25) )
+                ( SETUPHOLD (negedge D) (posedge CK) (34) (25) )
+                ( WIDTH  (posedge CK) (420) )
+                ( WIDTH  (negedge CK) (420) )
+                ( RECREM (posedge SR) (posedge CK) (25) (25) )
+                ( RECREM (negedge SR) (posedge CK) (25) (25) )
+                ( SETUPHOLD (posedge CE) (posedge CK) (0) (0) )
+                ( SETUPHOLD (negedge CE) (posedge CK) (0) (0) )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_FFASYN" )
+        ( INSTANCE CLMA_10_260\/FF1\/FF )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT CE (0) (0) )
+                    ( PORT CK (1878) (1845) )
+                    ( PORT D (487) (429) )
+                    ( PORT SR (0) (0) )
+                    ( IOPATH CK Q (261) (258) )
+                    ( IOPATH SR Q (0) (0) )
+                )
+            )
+            ( TIMINGCHECK 
+                ( SETUPHOLD (posedge D) (posedge CK) (67) (-12) )
+                ( SETUPHOLD (negedge D) (posedge CK) (65) (-16) )
+                ( WIDTH  (posedge CK) (420) )
+                ( WIDTH  (negedge CK) (420) )
+                ( RECREM (posedge SR) (posedge CK) (25) (25) )
+                ( RECREM (negedge SR) (posedge CK) (25) (25) )
+                ( SETUPHOLD (posedge CE) (posedge CK) (0) (0) )
+                ( SETUPHOLD (negedge CE) (posedge CK) (0) (0) )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_FFASYN" )
+        ( INSTANCE CLMA_10_260\/FF2\/FF )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT CE (0) (0) )
+                    ( PORT CK (1878) (1845) )
+                    ( PORT D (479) (397) )
+                    ( PORT SR (0) (0) )
+                    ( IOPATH CK Q (261) (258) )
+                    ( IOPATH SR Q (0) (0) )
+                )
+            )
+            ( TIMINGCHECK 
+                ( SETUPHOLD (posedge D) (posedge CK) (67) (-12) )
+                ( SETUPHOLD (negedge D) (posedge CK) (65) (-16) )
+                ( WIDTH  (posedge CK) (420) )
+                ( WIDTH  (negedge CK) (420) )
+                ( RECREM (posedge SR) (posedge CK) (25) (25) )
+                ( RECREM (negedge SR) (posedge CK) (25) (25) )
+                ( SETUPHOLD (posedge CE) (posedge CK) (0) (0) )
+                ( SETUPHOLD (negedge CE) (posedge CK) (0) (0) )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_FFASYN" )
+        ( INSTANCE CLMA_10_260\/FF3\/FF )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT CE (0) (0) )
+                    ( PORT CK (1878) (1845) )
+                    ( PORT D (181) (151) )
+                    ( PORT SR (0) (0) )
+                    ( IOPATH CK Q (261) (258) )
+                    ( IOPATH SR Q (0) (0) )
+                )
+            )
+            ( TIMINGCHECK 
+                ( WIDTH  (posedge CK) (420) )
+                ( WIDTH  (negedge CK) (420) )
+                ( SETUPHOLD (posedge D) (posedge CK) (67) (-12) )
+                ( SETUPHOLD (negedge D) (posedge CK) (65) (-16) )
+                ( RECREM (posedge SR) (posedge CK) (0) (4) )
+                ( RECREM (negedge SR) (posedge CK) (0) (4) )
+                ( SETUPHOLD (posedge CE) (posedge CK) (0) (0) )
+                ( SETUPHOLD (negedge CE) (posedge CK) (0) (0) )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_LUT5" )
+        ( INSTANCE CLMA_10_260\/FYA\/FY )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT I1 (264) (164) )
+                    ( PORT I4 (263) (164) )
+                    ( IOPATH I1 Y (201) (195) )
+                    ( IOPATH I4 Y (100) (106) )
+                )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_BUF" )
+        ( INSTANCE CLMA_10_260\/RSMUX\/V_BUF )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT I (0) (0) )
+                    ( IOPATH I Z (0) (0) )
+                )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_FFASYN" )
+        ( INSTANCE CLMA_10_268\/FF0\/FF )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT CE (0) (0) )
+                    ( PORT CK (1868) (1835) )
+                    ( PORT D (905) (842) )
+                    ( PORT SR (0) (0) )
+                    ( IOPATH CK Q (261) (258) )
+                    ( IOPATH SR Q (894) (894) )
+                )
+            )
+            ( TIMINGCHECK 
+                ( SETUPHOLD (posedge D) (posedge CK) (67) (-12) )
+                ( SETUPHOLD (negedge D) (posedge CK) (65) (-16) )
+                ( WIDTH  (posedge CK) (420) )
+                ( WIDTH  (negedge CK) (420) )
+                ( RECREM (posedge SR) (posedge CK) (25) (25) )
+                ( RECREM (negedge SR) (posedge CK) (25) (25) )
+                ( SETUPHOLD (posedge CE) (posedge CK) (0) (0) )
+                ( SETUPHOLD (negedge CE) (posedge CK) (0) (0) )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_FFASYN" )
+        ( INSTANCE CLMA_10_268\/FF1\/FF )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT CE (0) (0) )
+                    ( PORT CK (1868) (1835) )
+                    ( PORT D (0) (0) )
+                    ( PORT SR (0) (0) )
+                    ( IOPATH CK Q (261) (258) )
+                    ( IOPATH SR Q (892) (892) )
+                )
+            )
+            ( TIMINGCHECK 
+                ( WIDTH  (posedge CK) (420) )
+                ( WIDTH  (negedge CK) (420) )
+                ( SETUPHOLD (posedge D) (posedge CK) (35) (25) )
+                ( SETUPHOLD (negedge D) (posedge CK) (32) (25) )
+                ( RECREM (posedge SR) (posedge CK) (25) (25) )
+                ( RECREM (negedge SR) (posedge CK) (25) (25) )
+                ( SETUPHOLD (posedge CE) (posedge CK) (0) (0) )
+                ( SETUPHOLD (negedge CE) (posedge CK) (0) (0) )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_FFASYN" )
+        ( INSTANCE CLMA_10_268\/FF2\/FF )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT CE (0) (0) )
+                    ( PORT CK (1868) (1835) )
+                    ( PORT D (0) (0) )
+                    ( PORT SR (0) (0) )
+                    ( IOPATH CK Q (261) (258) )
+                    ( IOPATH SR Q (892) (892) )
+                )
+            )
+            ( TIMINGCHECK 
+                ( RECREM (posedge SR) (posedge CK) (241) (-187) )
+                ( RECREM (negedge SR) (posedge CK) (208) (-159) )
+                ( SETUPHOLD (posedge D) (posedge CK) (56) (33) )
+                ( SETUPHOLD (negedge D) (posedge CK) (50) (33) )
+                ( WIDTH  (posedge CK) (420) )
+                ( WIDTH  (negedge CK) (420) )
+                ( SETUPHOLD (posedge CE) (posedge CK) (0) (0) )
+                ( SETUPHOLD (negedge CE) (posedge CK) (0) (0) )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_LUT5CARRY" )
+        ( INSTANCE CLMA_10_268\/FYA\/V_FY )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT I0 (436) (304) )
+                    ( PORT I1 (428) (297) )
+                    ( PORT I4 (426) (300) )
+                    ( IOPATH I0 S (214) (239) )
+                    ( IOPATH I1 S (282) (281) )
+                    ( IOPATH I4 COUT (74) (74) )
+                    ( IOPATH I0 COUT (171) (177) )
+                    ( IOPATH I1 COUT (229) (223) )
+                )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_LUT5CARRY" )
+        ( INSTANCE CLMA_10_268\/FYB\/V_FY )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT CIN (0) (0) )
+                    ( PORT I0 (436) (304) )
+                    ( PORT I1 (289) (213) )
+                    ( PORT I2 (266) (169) )
+                    ( PORT I4 (440) (312) )
+                    ( IOPATH I0 S (139) (152) )
+                    ( IOPATH I1 S (203) (192) )
+                    ( IOPATH I2 S (309) (281) )
+                    ( IOPATH CIN COUT (82) (82) )
+                    ( IOPATH I4 COUT (144) (150) )
+                    ( IOPATH I0 COUT (219) (221) )
+                    ( IOPATH I1 COUT (262) (264) )
+                    ( IOPATH I2 COUT (368) (370) )
+                )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_LUT5CARRY" )
+        ( INSTANCE CLMA_10_268\/FYC\/V_FY )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT CIN (0) (0) )
+                    ( PORT I1 (580) (423) )
+                    ( PORT I4 (440) (312) )
+                    ( IOPATH I1 S (203) (191) )
+                    ( IOPATH CIN COUT (70) (66) )
+                    ( IOPATH I4 COUT (39) (36) )
+                    ( IOPATH I1 COUT (208) (192) )
+                    ( IOPATH CIN S (121) (135) )
+                )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_LUT5CARRY" )
+        ( INSTANCE CLMA_10_268\/FYD\/V_FY )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT CIN (0) (0) )
+                    ( PORT I1 (416) (285) )
+                    ( PORT I4 (440) (312) )
+                    ( IOPATH I1 COUT (326) (270) )
+                    ( IOPATH I1 S (276) (271) )
+                    ( IOPATH I4 COUT (145) (152) )
+                    ( IOPATH CIN COUT (62) (62) )
+                    ( IOPATH CIN S (311) (327) )
+                )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_INV" )
+        ( INSTANCE CLMA_10_268\/LRSPOLMUX\/V_INV )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT I (706) (612) )
+                    ( IOPATH I Z (48) (64) )
+                )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_BUF" )
+        ( INSTANCE CLMA_10_268\/RSMUX\/V_BUF )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT I (0) (0) )
+                    ( IOPATH I Z (0) (0) )
+                )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_FFASYN" )
+        ( INSTANCE CLMA_10_272\/FF0\/FF )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT CE (0) (0) )
+                    ( PORT CK (1863) (1830) )
+                    ( PORT D (339) (277) )
+                    ( PORT SR (0) (0) )
+                    ( IOPATH CK Q (261) (258) )
+                    ( IOPATH SR Q (0) (0) )
+                )
+            )
+            ( TIMINGCHECK 
+                ( SETUPHOLD (posedge D) (posedge CK) (67) (-12) )
+                ( SETUPHOLD (negedge D) (posedge CK) (65) (-16) )
+                ( WIDTH  (posedge CK) (420) )
+                ( WIDTH  (negedge CK) (420) )
+                ( RECREM (posedge SR) (posedge CK) (25) (25) )
+                ( RECREM (negedge SR) (posedge CK) (25) (25) )
+                ( SETUPHOLD (posedge CE) (posedge CK) (0) (0) )
+                ( SETUPHOLD (negedge CE) (posedge CK) (0) (0) )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_FFASYN" )
+        ( INSTANCE CLMA_10_272\/FF1\/FF )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT CE (0) (0) )
+                    ( PORT CK (1863) (1830) )
+                    ( PORT D (0) (0) )
+                    ( PORT SR (0) (0) )
+                    ( IOPATH CK Q (261) (258) )
+                    ( IOPATH SR Q (0) (0) )
+                )
+            )
+            ( TIMINGCHECK 
+                ( SETUPHOLD (posedge D) (posedge CK) (37) (25) )
+                ( SETUPHOLD (negedge D) (posedge CK) (33) (25) )
+                ( WIDTH  (posedge CK) (420) )
+                ( WIDTH  (negedge CK) (420) )
+                ( RECREM (posedge SR) (posedge CK) (25) (25) )
+                ( RECREM (negedge SR) (posedge CK) (25) (25) )
+                ( SETUPHOLD (posedge CE) (posedge CK) (0) (0) )
+                ( SETUPHOLD (negedge CE) (posedge CK) (0) (0) )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_FFASYN" )
+        ( INSTANCE CLMA_10_272\/FF2\/FF )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT CE (0) (0) )
+                    ( PORT CK (1863) (1830) )
+                    ( PORT D (0) (0) )
+                    ( PORT SR (0) (0) )
+                    ( IOPATH CK Q (261) (258) )
+                    ( IOPATH SR Q (0) (0) )
+                )
+            )
+            ( TIMINGCHECK 
+                ( SETUPHOLD (posedge D) (posedge CK) (48) (25) )
+                ( SETUPHOLD (negedge D) (posedge CK) (46) (25) )
+                ( WIDTH  (posedge CK) (420) )
+                ( WIDTH  (negedge CK) (420) )
+                ( RECREM (posedge SR) (posedge CK) (25) (25) )
+                ( RECREM (negedge SR) (posedge CK) (25) (25) )
+                ( SETUPHOLD (posedge CE) (posedge CK) (0) (0) )
+                ( SETUPHOLD (negedge CE) (posedge CK) (0) (0) )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_FFASYN" )
+        ( INSTANCE CLMA_10_272\/FF3\/FF )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT CE (0) (0) )
+                    ( PORT CK (1863) (1830) )
+                    ( PORT D (0) (0) )
+                    ( PORT SR (0) (0) )
+                    ( IOPATH CK Q (261) (258) )
+                    ( IOPATH SR Q (0) (0) )
+                )
+            )
+            ( TIMINGCHECK 
+                ( WIDTH  (posedge CK) (420) )
+                ( WIDTH  (negedge CK) (420) )
+                ( RECREM (posedge SR) (posedge CK) (0) (4) )
+                ( RECREM (negedge SR) (posedge CK) (0) (4) )
+                ( SETUPHOLD (posedge D) (posedge CK) (37) (25) )
+                ( SETUPHOLD (negedge D) (posedge CK) (33) (25) )
+                ( SETUPHOLD (posedge CE) (posedge CK) (0) (0) )
+                ( SETUPHOLD (negedge CE) (posedge CK) (0) (0) )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_LUT5CARRY" )
+        ( INSTANCE CLMA_10_272\/FYA\/V_FY )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT CIN (0) (0) )
+                    ( PORT I1 (580) (439) )
+                    ( PORT I4 (590) (450) )
+                    ( IOPATH I1 S (282) (281) )
+                    ( IOPATH CIN S (198) (216) )
+                    ( IOPATH I4 COUT (46) (49) )
+                    ( IOPATH CIN COUT (81) (89) )
+                    ( IOPATH I1 COUT (155) (142) )
+                )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_LUT5CARRY" )
+        ( INSTANCE CLMA_10_272\/FYB\/V_FY )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT CIN (0) (0) )
+                    ( PORT I1 (262) (164) )
+                    ( PORT I4 (590) (450) )
+                    ( IOPATH I1 S (203) (192) )
+                    ( IOPATH CIN S (50) (53) )
+                    ( IOPATH I4 COUT (131) (143) )
+                    ( IOPATH CIN COUT (0) (0) )
+                    ( IOPATH I1 COUT (53) (31) )
+                )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_LUT5CARRY" )
+        ( INSTANCE CLMA_10_272\/FYC\/V_FY )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT CIN (0) (0) )
+                    ( PORT I1 (262) (164) )
+                    ( PORT I2 (435) (321) )
+                    ( PORT I4 (590) (450) )
+                    ( IOPATH I1 S (203) (191) )
+                    ( IOPATH I2 S (307) (277) )
+                    ( IOPATH I4 COUT (48) (49) )
+                    ( IOPATH CIN S (131) (143) )
+                    ( IOPATH CIN COUT (112) (122) )
+                    ( IOPATH I1 COUT (165) (152) )
+                    ( IOPATH I2 COUT (269) (238) )
+                )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_LUT5CARRY" )
+        ( INSTANCE CLMA_10_272\/FYD\/V_FY )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT CIN (0) (0) )
+                    ( PORT I1 (440) (344) )
+                    ( PORT I2 (435) (321) )
+                    ( PORT I4 (590) (450) )
+                    ( IOPATH I1 S (202) (191) )
+                    ( IOPATH I2 S (307) (276) )
+                    ( IOPATH CIN S (48) (49) )
+                )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_BUF" )
+        ( INSTANCE CLMA_10_272\/RSMUX\/V_BUF )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT I (0) (0) )
+                    ( IOPATH I Z (0) (0) )
+                )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_LUT5" )
+        ( INSTANCE CLMA_10_276\/FYA\/FY )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT I0 (431) (300) )
+                    ( PORT I1 (424) (310) )
+                    ( PORT I4 (427) (295) )
+                    ( IOPATH I0 Y (214) (239) )
+                    ( IOPATH I1 Y (282) (281) )
+                    ( IOPATH I4 Y (164) (174) )
+                )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_LUT5" )
+        ( INSTANCE CLMA_10_276\/FYB\/FYC )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT I0 (264) (166) )
+                    ( PORT I1 (420) (305) )
+                    ( PORT I3 (291) (222) )
+                    ( PORT I4 (429) (300) )
+                    ( IOPATH I0 Y (209) (230) )
+                    ( IOPATH I1 Y (276) (271) )
+                    ( IOPATH I3 Y (377) (339) )
+                    ( IOPATH I4 Y (169) (179) )
+                )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_LUT5" )
+        ( INSTANCE CLMA_10_276\/FYC\/FY )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT I0 (299) (212) )
+                    ( PORT I3 (433) (302) )
+                    ( PORT I4 (589) (469) )
+                    ( IOPATH I0 Y (216) (241) )
+                    ( IOPATH I3 Y (384) (348) )
+                    ( IOPATH I4 Y (165) (176) )
+                )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_BUF" )
+        ( INSTANCE CLMA_14_252\/CEMUX\/V_BUF )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT I (386) (313) )
+                    ( IOPATH I Z (0) (0) )
+                )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_FFASYN" )
+        ( INSTANCE CLMA_14_252\/FF0\/FF )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT CE (0) (0) )
+                    ( PORT CK (1885) (1852) )
+                    ( PORT D (0) (0) )
+                    ( PORT SR (0) (0) )
+                    ( IOPATH CK Q (261) (258) )
+                    ( IOPATH SR Q (946) (946) )
+                )
+            )
+            ( TIMINGCHECK 
+                ( SETUPHOLD (posedge D) (posedge CK) (39) (25) )
+                ( SETUPHOLD (negedge D) (posedge CK) (34) (25) )
+                ( SETUPHOLD (posedge CE) (posedge CK) (25) (25) )
+                ( SETUPHOLD (negedge CE) (posedge CK) (25) (25) )
+                ( WIDTH  (posedge CK) (420) )
+                ( WIDTH  (negedge CK) (420) )
+                ( RECREM (posedge SR) (posedge CK) (25) (25) )
+                ( RECREM (negedge SR) (posedge CK) (25) (25) )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_FFASYN" )
+        ( INSTANCE CLMA_14_252\/FF1\/FF )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT CE (0) (0) )
+                    ( PORT CK (1885) (1852) )
+                    ( PORT D (0) (0) )
+                    ( PORT SR (0) (0) )
+                    ( IOPATH CK Q (261) (258) )
+                    ( IOPATH SR Q (944) (944) )
+                )
+            )
+            ( TIMINGCHECK 
+                ( SETUPHOLD (posedge D) (posedge CK) (37) (25) )
+                ( SETUPHOLD (negedge D) (posedge CK) (33) (25) )
+                ( SETUPHOLD (posedge CE) (posedge CK) (25) (25) )
+                ( SETUPHOLD (negedge CE) (posedge CK) (25) (25) )
+                ( WIDTH  (posedge CK) (420) )
+                ( WIDTH  (negedge CK) (420) )
+                ( RECREM (posedge SR) (posedge CK) (25) (25) )
+                ( RECREM (negedge SR) (posedge CK) (25) (25) )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_FFASYN" )
+        ( INSTANCE CLMA_14_252\/FF2\/FF )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT CE (0) (0) )
+                    ( PORT CK (1885) (1852) )
+                    ( PORT D (0) (0) )
+                    ( PORT SR (0) (0) )
+                    ( IOPATH CK Q (261) (258) )
+                    ( IOPATH SR Q (944) (944) )
+                )
+            )
+            ( TIMINGCHECK 
+                ( SETUPHOLD (posedge D) (posedge CK) (40) (25) )
+                ( SETUPHOLD (negedge D) (posedge CK) (34) (25) )
+                ( SETUPHOLD (posedge CE) (posedge CK) (25) (25) )
+                ( SETUPHOLD (negedge CE) (posedge CK) (25) (25) )
+                ( WIDTH  (posedge CK) (420) )
+                ( WIDTH  (negedge CK) (420) )
+                ( RECREM (posedge SR) (posedge CK) (25) (25) )
+                ( RECREM (negedge SR) (posedge CK) (25) (25) )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_FFASYN" )
+        ( INSTANCE CLMA_14_252\/FF3\/FF )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT CE (0) (0) )
+                    ( PORT CK (1885) (1852) )
+                    ( PORT D (0) (0) )
+                    ( PORT SR (0) (0) )
+                    ( IOPATH CK Q (261) (258) )
+                    ( IOPATH SR Q (941) (941) )
+                )
+            )
+            ( TIMINGCHECK 
+                ( WIDTH  (posedge CK) (420) )
+                ( WIDTH  (negedge CK) (420) )
+                ( SETUPHOLD (posedge CE) (posedge CK) (277) (-223) )
+                ( SETUPHOLD (negedge CE) (posedge CK) (260) (-211) )
+                ( RECREM (posedge SR) (posedge CK) (277) (-223) )
+                ( RECREM (negedge SR) (posedge CK) (260) (-211) )
+                ( SETUPHOLD (posedge D) (posedge CK) (37) (25) )
+                ( SETUPHOLD (negedge D) (posedge CK) (33) (25) )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_LUT5" )
+        ( INSTANCE CLMA_14_252\/FYA\/FY )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT I1 (300) (218) )
+                    ( PORT I4 (416) (285) )
+                    ( IOPATH I1 Y (201) (191) )
+                    ( IOPATH I4 Y (100) (106) )
+                )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_LUT5" )
+        ( INSTANCE CLMA_14_252\/FYB\/FYC )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT I1 (432) (295) )
+                    ( PORT I4 (582) (438) )
+                    ( IOPATH I1 Y (203) (192) )
+                    ( IOPATH I4 Y (104) (109) )
+                )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_LUT5" )
+        ( INSTANCE CLMA_14_252\/FYC\/FY )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT I1 (264) (166) )
+                    ( PORT I4 (439) (302) )
+                    ( IOPATH I1 Y (203) (191) )
+                    ( IOPATH I4 Y (103) (107) )
+                )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_LUT5" )
+        ( INSTANCE CLMA_14_252\/FYD\/FYC )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT I1 (262) (164) )
+                    ( PORT I4 (439) (302) )
+                    ( IOPATH I1 Y (202) (191) )
+                    ( IOPATH I4 Y (102) (108) )
+                )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_INV" )
+        ( INSTANCE CLMA_14_252\/LRSPOLMUX\/V_INV )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT I (690) (593) )
+                    ( IOPATH I Z (0) (0) )
+                )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_BUF" )
+        ( INSTANCE CLMA_14_252\/RSMUX\/V_BUF )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT I (0) (0) )
+                    ( IOPATH I Z (0) (0) )
+                )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_BUF" )
+        ( INSTANCE CLMA_14_257\/CEMUX\/V_BUF )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT I (374) (314) )
+                    ( IOPATH I Z (118) (128) )
+                )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_FFASYN" )
+        ( INSTANCE CLMA_14_257\/FF0\/FF )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT CE (0) (0) )
+                    ( PORT CK (1880) (1847) )
+                    ( PORT D (0) (0) )
+                    ( PORT SR (0) (0) )
+                    ( IOPATH CK Q (261) (258) )
+                    ( IOPATH SR Q (850) (850) )
+                )
+            )
+            ( TIMINGCHECK 
+                ( WIDTH  (posedge CK) (420) )
+                ( WIDTH  (negedge CK) (420) )
+                ( SETUPHOLD (posedge CE) (posedge CK) (159) (-105) )
+                ( SETUPHOLD (negedge CE) (posedge CK) (132) (-83) )
+                ( RECREM (posedge SR) (posedge CK) (197) (-143) )
+                ( RECREM (negedge SR) (posedge CK) (164) (-115) )
+                ( SETUPHOLD (posedge D) (posedge CK) (40) (25) )
+                ( SETUPHOLD (negedge D) (posedge CK) (41) (25) )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_LUT5" )
+        ( INSTANCE CLMA_14_257\/FYA\/FY )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT I0 (418) (285) )
+                    ( PORT I1 (426) (311) )
+                    ( PORT I4 (468) (358) )
+                    ( IOPATH I0 Y (136) (150) )
+                    ( IOPATH I1 Y (201) (191) )
+                    ( IOPATH I4 Y (100) (98) )
+                )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_LUT5" )
+        ( INSTANCE CLMA_14_257\/FYB\/FYC )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT I3 (418) (303) )
+                    ( PORT I4 (466) (356) )
+                    ( IOPATH I3 Y (377) (339) )
+                    ( IOPATH I4 Y (169) (179) )
+                )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_LUT5" )
+        ( INSTANCE CLMA_14_257\/FYC\/FY )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT I0 (588) (432) )
+                    ( PORT I1 (270) (166) )
+                    ( PORT I3 (422) (306) )
+                    ( PORT I4 (422) (290) )
+                    ( IOPATH I0 Y (216) (241) )
+                    ( IOPATH I1 Y (284) (283) )
+                    ( IOPATH I3 Y (384) (348) )
+                    ( IOPATH I4 Y (165) (176) )
+                )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_INV" )
+        ( INSTANCE CLMA_14_257\/LRSPOLMUX\/V_INV )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT I (568) (512) )
+                    ( IOPATH I Z (88) (104) )
+                )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_BUF" )
+        ( INSTANCE CLMA_14_257\/RSMUX\/V_BUF )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT I (0) (0) )
+                    ( IOPATH I Z (0) (0) )
+                )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_LUT5" )
+        ( INSTANCE CLMA_14_260\/FYA\/FY )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT I0 (265) (166) )
+                    ( PORT I1 (471) (365) )
+                    ( PORT I4 (297) (215) )
+                    ( IOPATH I0 Y (214) (239) )
+                    ( IOPATH I1 Y (282) (281) )
+                    ( IOPATH I4 Y (164) (174) )
+                )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_BUF" )
+        ( INSTANCE CLMA_14_261\/CEMUX\/V_BUF )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT I (0) (0) )
+                    ( IOPATH I Z (0) (0) )
+                )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_FFASYN" )
+        ( INSTANCE CLMA_14_261\/FF0\/FF )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT CE (0) (0) )
+                    ( PORT CK (1875) (1842) )
+                    ( PORT D (0) (0) )
+                    ( PORT SR (0) (0) )
+                    ( IOPATH CK Q (261) (258) )
+                    ( IOPATH SR Q (0) (0) )
+                )
+            )
+            ( TIMINGCHECK 
+                ( SETUPHOLD (posedge D) (posedge CK) (40) (25) )
+                ( SETUPHOLD (negedge D) (posedge CK) (37) (25) )
+                ( SETUPHOLD (posedge CE) (posedge CK) (25) (25) )
+                ( SETUPHOLD (negedge CE) (posedge CK) (25) (25) )
+                ( WIDTH  (posedge CK) (420) )
+                ( WIDTH  (negedge CK) (420) )
+                ( RECREM (posedge SR) (posedge CK) (25) (25) )
+                ( RECREM (negedge SR) (posedge CK) (25) (25) )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_FFASYN" )
+        ( INSTANCE CLMA_14_261\/FF1\/FF )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT CE (0) (0) )
+                    ( PORT CK (1875) (1842) )
+                    ( PORT D (0) (0) )
+                    ( PORT SR (0) (0) )
+                    ( IOPATH CK Q (261) (258) )
+                    ( IOPATH SR Q (0) (0) )
+                )
+            )
+            ( TIMINGCHECK 
+                ( SETUPHOLD (posedge D) (posedge CK) (37) (25) )
+                ( SETUPHOLD (negedge D) (posedge CK) (33) (25) )
+                ( SETUPHOLD (posedge CE) (posedge CK) (25) (25) )
+                ( SETUPHOLD (negedge CE) (posedge CK) (25) (25) )
+                ( WIDTH  (posedge CK) (420) )
+                ( WIDTH  (negedge CK) (420) )
+                ( RECREM (posedge SR) (posedge CK) (25) (25) )
+                ( RECREM (negedge SR) (posedge CK) (25) (25) )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_FFASYN" )
+        ( INSTANCE CLMA_14_261\/FF2\/FF )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT CE (0) (0) )
+                    ( PORT CK (1875) (1842) )
+                    ( PORT D (0) (0) )
+                    ( PORT SR (0) (0) )
+                    ( IOPATH CK Q (261) (258) )
+                    ( IOPATH SR Q (0) (0) )
+                )
+            )
+            ( TIMINGCHECK 
+                ( SETUPHOLD (posedge D) (posedge CK) (45) (25) )
+                ( SETUPHOLD (negedge D) (posedge CK) (40) (25) )
+                ( SETUPHOLD (posedge CE) (posedge CK) (25) (25) )
+                ( SETUPHOLD (negedge CE) (posedge CK) (25) (25) )
+                ( WIDTH  (posedge CK) (420) )
+                ( WIDTH  (negedge CK) (420) )
+                ( RECREM (posedge SR) (posedge CK) (25) (25) )
+                ( RECREM (negedge SR) (posedge CK) (25) (25) )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_FFASYN" )
+        ( INSTANCE CLMA_14_261\/FF3\/FF )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT CE (0) (0) )
+                    ( PORT CK (1875) (1842) )
+                    ( PORT D (0) (0) )
+                    ( PORT SR (0) (0) )
+                    ( IOPATH CK Q (261) (258) )
+                    ( IOPATH SR Q (0) (0) )
+                )
+            )
+            ( TIMINGCHECK 
+                ( WIDTH  (posedge CK) (420) )
+                ( WIDTH  (negedge CK) (420) )
+                ( SETUPHOLD (posedge CE) (posedge CK) (291) (-236) )
+                ( SETUPHOLD (negedge CE) (posedge CK) (279) (-230) )
+                ( RECREM (posedge SR) (posedge CK) (0) (4) )
+                ( RECREM (negedge SR) (posedge CK) (0) (4) )
+                ( SETUPHOLD (posedge D) (posedge CK) (36) (25) )
+                ( SETUPHOLD (negedge D) (posedge CK) (33) (25) )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_LUT5M" )
+        ( INSTANCE CLMA_14_261\/FYA\/V_FY )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT I0 (265) (166) )
+                    ( PORT I1 (471) (365) )
+                    ( PORT I2 (293) (218) )
+                    ( PORT I3 (421) (292) )
+                    ( PORT I4 (439) (307) )
+                    ( PORT ID (264) (164) )
+                    ( IOPATH I0 Z (136) (150) )
+                    ( IOPATH I1 Z (201) (191) )
+                    ( IOPATH I2 Z (305) (281) )
+                    ( IOPATH I3 Z (301) (261) )
+                    ( IOPATH I4 Z (100) (106) )
+                    ( IOPATH ID Z (148) (166) )
+                )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_LUT5" )
+        ( INSTANCE CLMA_14_261\/FYB\/FYC )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT I1 (418) (285) )
+                    ( PORT I3 (265) (166) )
+                    ( PORT I4 (439) (307) )
+                    ( IOPATH I1 Y (203) (192) )
+                    ( IOPATH I3 Y (304) (260) )
+                    ( IOPATH I4 Y (104) (109) )
+                )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_LUT5" )
+        ( INSTANCE CLMA_14_261\/FYC\/FY )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT I0 (425) (307) )
+                    ( PORT I1 (288) (218) )
+                    ( PORT I2 (263) (164) )
+                    ( PORT I3 (574) (417) )
+                    ( PORT I4 (594) (480) )
+                    ( IOPATH I0 Y (138) (151) )
+                    ( IOPATH I1 Y (203) (191) )
+                    ( IOPATH I2 Y (307) (277) )
+                    ( IOPATH I3 Y (303) (256) )
+                    ( IOPATH I4 Y (95) (99) )
+                )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_LUT5" )
+        ( INSTANCE CLMA_14_261\/FYD\/FYC )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT I0 (302) (225) )
+                    ( PORT I1 (440) (338) )
+                    ( PORT I4 (265) (166) )
+                    ( IOPATH I0 Y (137) (150) )
+                    ( IOPATH I1 Y (202) (191) )
+                    ( IOPATH I4 Y (102) (108) )
+                )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_BUF" )
+        ( INSTANCE CLMA_14_261\/RSMUX\/V_BUF )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT I (0) (0) )
+                    ( IOPATH I Z (0) (0) )
+                )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_FFASYN" )
+        ( INSTANCE CLMA_14_272\/FF0\/FF )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT CE (0) (0) )
+                    ( PORT CK (1860) (1827) )
+                    ( PORT D (0) (0) )
+                    ( PORT SR (0) (0) )
+                    ( IOPATH CK Q (261) (258) )
+                    ( IOPATH SR Q (946) (946) )
+                )
+            )
+            ( TIMINGCHECK 
+                ( WIDTH  (posedge CK) (420) )
+                ( WIDTH  (negedge CK) (420) )
+                ( RECREM (posedge SR) (posedge CK) (277) (-223) )
+                ( RECREM (negedge SR) (posedge CK) (260) (-211) )
+                ( SETUPHOLD (posedge D) (posedge CK) (44) (25) )
+                ( SETUPHOLD (negedge D) (posedge CK) (41) (25) )
+                ( SETUPHOLD (posedge CE) (posedge CK) (0) (0) )
+                ( SETUPHOLD (negedge CE) (posedge CK) (0) (0) )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_LUT5M" )
+        ( INSTANCE CLMA_14_272\/FYA\/V_FY )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT I0 (264) (164) )
+                    ( PORT I1 (417) (285) )
+                    ( PORT I2 (420) (305) )
+                    ( PORT I3 (418) (306) )
+                    ( PORT I4 (418) (305) )
+                    ( PORT ID (419) (303) )
+                    ( IOPATH I0 Z (136) (150) )
+                    ( IOPATH I1 Z (201) (195) )
+                    ( IOPATH I2 Z (305) (281) )
+                    ( IOPATH I3 Z (301) (265) )
+                    ( IOPATH I4 Z (92) (98) )
+                    ( IOPATH ID Z (140) (158) )
+                )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_INV" )
+        ( INSTANCE CLMA_14_272\/LRSPOLMUX\/V_INV )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT I (733) (642) )
+                    ( IOPATH I Z (0) (0) )
+                )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_BUF" )
+        ( INSTANCE CLMA_14_272\/RSMUX\/V_BUF )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT I (0) (0) )
+                    ( IOPATH I Z (0) (0) )
+                )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_BUF" )
+        ( INSTANCE CLMA_18_256\/CEMUX\/V_BUF )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT I (373) (299) )
+                    ( IOPATH I Z (0) (0) )
+                )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_FFASYN" )
+        ( INSTANCE CLMA_18_256\/FF0\/FF )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT CE (0) (0) )
+                    ( PORT CK (1877) (1844) )
+                    ( PORT D (0) (0) )
+                    ( PORT SR (0) (0) )
+                    ( IOPATH CK Q (261) (258) )
+                    ( IOPATH SR Q (946) (946) )
+                )
+            )
+            ( TIMINGCHECK 
+                ( SETUPHOLD (posedge D) (posedge CK) (30) (25) )
+                ( SETUPHOLD (negedge D) (posedge CK) (25) (25) )
+                ( SETUPHOLD (posedge CE) (posedge CK) (25) (25) )
+                ( SETUPHOLD (negedge CE) (posedge CK) (25) (25) )
+                ( WIDTH  (posedge CK) (420) )
+                ( WIDTH  (negedge CK) (420) )
+                ( RECREM (posedge SR) (posedge CK) (25) (25) )
+                ( RECREM (negedge SR) (posedge CK) (25) (25) )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_FFASYN" )
+        ( INSTANCE CLMA_18_256\/FF1\/FF )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT CE (0) (0) )
+                    ( PORT CK (1877) (1844) )
+                    ( PORT D (0) (0) )
+                    ( PORT SR (0) (0) )
+                    ( IOPATH CK Q (261) (258) )
+                    ( IOPATH SR Q (944) (944) )
+                )
+            )
+            ( TIMINGCHECK 
+                ( WIDTH  (posedge CK) (420) )
+                ( WIDTH  (negedge CK) (420) )
+                ( SETUPHOLD (posedge D) (posedge CK) (37) (25) )
+                ( SETUPHOLD (negedge D) (posedge CK) (33) (25) )
+                ( SETUPHOLD (posedge CE) (posedge CK) (25) (25) )
+                ( SETUPHOLD (negedge CE) (posedge CK) (25) (25) )
+                ( RECREM (posedge SR) (posedge CK) (25) (25) )
+                ( RECREM (negedge SR) (posedge CK) (25) (25) )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_FFASYN" )
+        ( INSTANCE CLMA_18_256\/FF2\/FF )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT CE (0) (0) )
+                    ( PORT CK (1877) (1844) )
+                    ( PORT D (0) (0) )
+                    ( PORT SR (0) (0) )
+                    ( IOPATH CK Q (261) (258) )
+                    ( IOPATH SR Q (944) (944) )
+                )
+            )
+            ( TIMINGCHECK 
+                ( SETUPHOLD (posedge CE) (posedge CK) (277) (-223) )
+                ( SETUPHOLD (negedge CE) (posedge CK) (260) (-211) )
+                ( RECREM (posedge SR) (posedge CK) (277) (-223) )
+                ( RECREM (negedge SR) (posedge CK) (260) (-211) )
+                ( SETUPHOLD (posedge D) (posedge CK) (41) (25) )
+                ( SETUPHOLD (negedge D) (posedge CK) (40) (25) )
+                ( WIDTH  (posedge CK) (420) )
+                ( WIDTH  (negedge CK) (420) )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_LUT5" )
+        ( INSTANCE CLMA_18_256\/FYA\/FY )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT I4 (266) (164) )
+                    ( IOPATH I4 Y (100) (106) )
+                )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_LUT5" )
+        ( INSTANCE CLMA_18_256\/FYB\/FYC )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT I1 (266) (164) )
+                    ( PORT I4 (264) (164) )
+                    ( IOPATH I1 Y (203) (192) )
+                    ( IOPATH I4 Y (104) (109) )
+                )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_LUT5" )
+        ( INSTANCE CLMA_18_256\/FYC\/FY )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT I0 (266) (164) )
+                    ( PORT I1 (264) (164) )
+                    ( PORT I4 (263) (164) )
+                    ( IOPATH I0 Y (138) (151) )
+                    ( IOPATH I1 Y (203) (191) )
+                    ( IOPATH I4 Y (103) (99) )
+                )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_INV" )
+        ( INSTANCE CLMA_18_256\/LRSPOLMUX\/V_INV )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT I (726) (613) )
+                    ( IOPATH I Z (0) (0) )
+                )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_BUF" )
+        ( INSTANCE CLMA_18_256\/RSMUX\/V_BUF )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT I (0) (0) )
+                    ( IOPATH I Z (0) (0) )
+                )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_LUT5" )
+        ( INSTANCE CLMA_18_260\/FYA\/FY )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT I0 (417) (285) )
+                    ( PORT I1 (418) (285) )
+                    ( PORT I2 (293) (213) )
+                    ( PORT I3 (260) (164) )
+                    ( PORT I4 (417) (303) )
+                    ( IOPATH I0 Y (214) (239) )
+                    ( IOPATH I1 Y (282) (281) )
+                    ( IOPATH I2 Y (387) (371) )
+                    ( IOPATH I3 Y (383) (351) )
+                    ( IOPATH I4 Y (164) (174) )
+                )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_LUT5" )
+        ( INSTANCE CLMA_18_260\/FYB\/FYC )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT I0 (590) (453) )
+                    ( PORT I1 (425) (305) )
+                    ( PORT I2 (417) (285) )
+                    ( PORT I3 (418) (285) )
+                    ( PORT I4 (287) (217) )
+                    ( IOPATH I0 Y (209) (230) )
+                    ( IOPATH I1 Y (276) (271) )
+                    ( IOPATH I2 Y (382) (360) )
+                    ( IOPATH I3 Y (377) (339) )
+                    ( IOPATH I4 Y (169) (179) )
+                )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_FFASYN" )
+        ( INSTANCE CLMS_10_249\/FF0\/FF )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT CE (0) (0) )
+                    ( PORT CK (1893) (1860) )
+                    ( PORT D (0) (0) )
+                    ( PORT SR (0) (0) )
+                    ( IOPATH CK Q (261) (258) )
+                    ( IOPATH SR Q (850) (850) )
+                )
+            )
+            ( TIMINGCHECK 
+                ( WIDTH  (posedge CK) (620) )
+                ( WIDTH  (negedge CK) (620) )
+                ( RECREM (posedge SR) (posedge CK) (197) (-143) )
+                ( RECREM (negedge SR) (posedge CK) (164) (-115) )
+                ( SETUPHOLD (posedge D) (posedge CK) (44) (25) )
+                ( SETUPHOLD (negedge D) (posedge CK) (41) (25) )
+                ( SETUPHOLD (posedge CE) (posedge CK) (0) (0) )
+                ( SETUPHOLD (negedge CE) (posedge CK) (0) (0) )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_LUT5" )
+        ( INSTANCE CLMS_10_249\/FYA\/FYS )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT I0 (564) (410) )
+                    ( PORT I1 (283) (208) )
+                    ( PORT I2 (263) (164) )
+                    ( PORT I3 (424) (298) )
+                    ( PORT I4 (424) (298) )
+                    ( IOPATH I0 Y (136) (150) )
+                    ( IOPATH I1 Y (201) (191) )
+                    ( IOPATH I2 Y (305) (281) )
+                    ( IOPATH I3 Y (301) (261) )
+                    ( IOPATH I4 Y (92) (98) )
+                )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_INV" )
+        ( INSTANCE CLMS_10_249\/LRSPOLMUX\/V_INV )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT I (534) (447) )
+                    ( IOPATH I Z (88) (104) )
+                )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_BUF" )
+        ( INSTANCE CLMS_10_249\/RSMUX\/V_BUF )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT I (0) (0) )
+                    ( IOPATH I Z (0) (0) )
+                )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_BUF" )
+        ( INSTANCE CLMS_10_253\/CEMUX\/V_BUF )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT I (398) (364) )
+                    ( IOPATH I Z (0) (0) )
+                )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_FFASYN" )
+        ( INSTANCE CLMS_10_253\/FF0\/FF )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT CE (0) (0) )
+                    ( PORT CK (1888) (1855) )
+                    ( PORT D (0) (0) )
+                    ( PORT SR (0) (0) )
+                    ( IOPATH CK Q (261) (258) )
+                    ( IOPATH SR Q (0) (0) )
+                )
+            )
+            ( TIMINGCHECK 
+                ( SETUPHOLD (posedge D) (posedge CK) (39) (25) )
+                ( SETUPHOLD (negedge D) (posedge CK) (34) (25) )
+                ( SETUPHOLD (posedge CE) (posedge CK) (25) (25) )
+                ( SETUPHOLD (negedge CE) (posedge CK) (25) (25) )
+                ( WIDTH  (posedge CK) (620) )
+                ( WIDTH  (negedge CK) (620) )
+                ( RECREM (posedge SR) (posedge CK) (25) (25) )
+                ( RECREM (negedge SR) (posedge CK) (25) (25) )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_FFASYN" )
+        ( INSTANCE CLMS_10_253\/FF1\/FF )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT CE (0) (0) )
+                    ( PORT CK (1888) (1855) )
+                    ( PORT D (0) (0) )
+                    ( PORT SR (0) (0) )
+                    ( IOPATH CK Q (261) (258) )
+                    ( IOPATH SR Q (0) (0) )
+                )
+            )
+            ( TIMINGCHECK 
+                ( SETUPHOLD (posedge D) (posedge CK) (37) (25) )
+                ( SETUPHOLD (negedge D) (posedge CK) (33) (25) )
+                ( SETUPHOLD (posedge CE) (posedge CK) (25) (25) )
+                ( SETUPHOLD (negedge CE) (posedge CK) (25) (25) )
+                ( WIDTH  (posedge CK) (620) )
+                ( WIDTH  (negedge CK) (620) )
+                ( RECREM (posedge SR) (posedge CK) (25) (25) )
+                ( RECREM (negedge SR) (posedge CK) (25) (25) )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_FFASYN" )
+        ( INSTANCE CLMS_10_253\/FF2\/FF )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT CE (0) (0) )
+                    ( PORT CK (1888) (1855) )
+                    ( PORT D (0) (0) )
+                    ( PORT SR (0) (0) )
+                    ( IOPATH CK Q (261) (258) )
+                    ( IOPATH SR Q (0) (0) )
+                )
+            )
+            ( TIMINGCHECK 
+                ( RECREM (posedge SR) (posedge CK) (-12) (20) )
+                ( RECREM (negedge SR) (posedge CK) (-12) (20) )
+                ( SETUPHOLD (posedge D) (posedge CK) (37) (25) )
+                ( SETUPHOLD (negedge D) (posedge CK) (36) (25) )
+                ( SETUPHOLD (posedge CE) (posedge CK) (25) (25) )
+                ( SETUPHOLD (negedge CE) (posedge CK) (25) (25) )
+                ( WIDTH  (posedge CK) (620) )
+                ( WIDTH  (negedge CK) (620) )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_FFASYN" )
+        ( INSTANCE CLMS_10_253\/FF3\/FF )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT CE (0) (0) )
+                    ( PORT CK (1888) (1855) )
+                    ( PORT D (0) (0) )
+                    ( PORT SR (0) (0) )
+                    ( IOPATH CK Q (261) (258) )
+                    ( IOPATH SR Q (0) (0) )
+                )
+            )
+            ( TIMINGCHECK 
+                ( WIDTH  (posedge CK) (620) )
+                ( WIDTH  (negedge CK) (620) )
+                ( SETUPHOLD (posedge CE) (posedge CK) (277) (-223) )
+                ( SETUPHOLD (negedge CE) (posedge CK) (260) (-211) )
+                ( SETUPHOLD (posedge D) (posedge CK) (37) (25) )
+                ( SETUPHOLD (negedge D) (posedge CK) (33) (25) )
+                ( RECREM (posedge SR) (posedge CK) (25) (25) )
+                ( RECREM (negedge SR) (posedge CK) (25) (25) )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_LUT5" )
+        ( INSTANCE CLMS_10_253\/FYA\/FYS )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT I1 (262) (164) )
+                    ( PORT I4 (437) (317) )
+                    ( IOPATH I1 Y (201) (191) )
+                    ( IOPATH I4 Y (100) (106) )
+                )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_LUT5" )
+        ( INSTANCE CLMS_10_253\/FYB\/FYSC )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT I1 (426) (294) )
+                    ( PORT I4 (437) (317) )
+                    ( IOPATH I1 Y (203) (192) )
+                    ( IOPATH I4 Y (104) (109) )
+                )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_LUT5" )
+        ( INSTANCE CLMS_10_253\/FYC\/FYS )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT I0 (262) (164) )
+                    ( PORT I4 (437) (317) )
+                    ( IOPATH I0 Y (138) (151) )
+                    ( IOPATH I4 Y (103) (107) )
+                )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_LUT5" )
+        ( INSTANCE CLMS_10_253\/FYD\/FYSC )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT I1 (423) (292) )
+                    ( PORT I4 (437) (317) )
+                    ( IOPATH I1 Y (202) (191) )
+                    ( IOPATH I4 Y (102) (108) )
+                )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_BUF" )
+        ( INSTANCE CLMS_10_253\/RSMUX\/V_BUF )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT I (0) (0) )
+                    ( IOPATH I Z (17) (17) )
+                )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_BUF" )
+        ( INSTANCE CLMS_10_257\/CEMUX\/V_BUF )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT I (382) (302) )
+                    ( IOPATH I Z (0) (0) )
+                )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_FFASYN" )
+        ( INSTANCE CLMS_10_257\/FF0\/FF )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT CE (0) (0) )
+                    ( PORT CK (1883) (1850) )
+                    ( PORT D (337) (289) )
+                    ( PORT SR (0) (0) )
+                    ( IOPATH CK Q (261) (258) )
+                    ( IOPATH SR Q (0) (0) )
+                )
+            )
+            ( TIMINGCHECK 
+                ( SETUPHOLD (posedge D) (posedge CK) (67) (-12) )
+                ( SETUPHOLD (negedge D) (posedge CK) (65) (-16) )
+                ( SETUPHOLD (posedge CE) (posedge CK) (25) (25) )
+                ( SETUPHOLD (negedge CE) (posedge CK) (25) (25) )
+                ( WIDTH  (posedge CK) (620) )
+                ( WIDTH  (negedge CK) (620) )
+                ( RECREM (posedge SR) (posedge CK) (25) (25) )
+                ( RECREM (negedge SR) (posedge CK) (25) (25) )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_FFASYN" )
+        ( INSTANCE CLMS_10_257\/FF1\/FF )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT CE (0) (0) )
+                    ( PORT CK (1883) (1850) )
+                    ( PORT D (338) (289) )
+                    ( PORT SR (0) (0) )
+                    ( IOPATH CK Q (261) (258) )
+                    ( IOPATH SR Q (0) (0) )
+                )
+            )
+            ( TIMINGCHECK 
+                ( SETUPHOLD (posedge D) (posedge CK) (67) (-12) )
+                ( SETUPHOLD (negedge D) (posedge CK) (65) (-16) )
+                ( SETUPHOLD (posedge CE) (posedge CK) (25) (25) )
+                ( SETUPHOLD (negedge CE) (posedge CK) (25) (25) )
+                ( WIDTH  (posedge CK) (620) )
+                ( WIDTH  (negedge CK) (620) )
+                ( RECREM (posedge SR) (posedge CK) (25) (25) )
+                ( RECREM (negedge SR) (posedge CK) (25) (25) )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_FFASYN" )
+        ( INSTANCE CLMS_10_257\/FF2\/FF )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT CE (0) (0) )
+                    ( PORT CK (1883) (1850) )
+                    ( PORT D (340) (292) )
+                    ( PORT SR (0) (0) )
+                    ( IOPATH CK Q (261) (258) )
+                    ( IOPATH SR Q (0) (0) )
+                )
+            )
+            ( TIMINGCHECK 
+                ( SETUPHOLD (posedge D) (posedge CK) (67) (-12) )
+                ( SETUPHOLD (negedge D) (posedge CK) (65) (-16) )
+                ( SETUPHOLD (posedge CE) (posedge CK) (25) (25) )
+                ( SETUPHOLD (negedge CE) (posedge CK) (25) (25) )
+                ( WIDTH  (posedge CK) (620) )
+                ( WIDTH  (negedge CK) (620) )
+                ( RECREM (posedge SR) (posedge CK) (25) (25) )
+                ( RECREM (negedge SR) (posedge CK) (25) (25) )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_FFASYN" )
+        ( INSTANCE CLMS_10_257\/FF3\/FF )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT CE (0) (0) )
+                    ( PORT CK (1883) (1850) )
+                    ( PORT D (661) (579) )
+                    ( PORT SR (0) (0) )
+                    ( IOPATH CK Q (261) (258) )
+                    ( IOPATH SR Q (0) (0) )
+                )
+            )
+            ( TIMINGCHECK 
+                ( WIDTH  (posedge CK) (620) )
+                ( WIDTH  (negedge CK) (620) )
+                ( SETUPHOLD (posedge D) (posedge CK) (67) (-12) )
+                ( SETUPHOLD (negedge D) (posedge CK) (65) (-16) )
+                ( SETUPHOLD (posedge CE) (posedge CK) (277) (-223) )
+                ( SETUPHOLD (negedge CE) (posedge CK) (260) (-211) )
+                ( RECREM (posedge SR) (posedge CK) (0) (4) )
+                ( RECREM (negedge SR) (posedge CK) (0) (4) )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_FFASYN" )
+        ( INSTANCE CLMS_10_257\/FFAB\/FF )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT CE (0) (0) )
+                    ( PORT CK (1883) (1850) )
+                    ( PORT D (416) (285) )
+                    ( PORT SR (0) (0) )
+                    ( IOPATH CK Q (325) (317) )
+                    ( IOPATH SR Q (0) (0) )
+                )
+            )
+            ( TIMINGCHECK 
+                ( SETUPHOLD (posedge D) (posedge CK) (32) (23) )
+                ( SETUPHOLD (negedge D) (posedge CK) (17) (33) )
+                ( SETUPHOLD (posedge CE) (posedge CK) (25) (25) )
+                ( SETUPHOLD (negedge CE) (posedge CK) (25) (25) )
+                ( WIDTH  (posedge CK) (620) )
+                ( WIDTH  (negedge CK) (620) )
+                ( RECREM (posedge SR) (posedge CK) (25) (25) )
+                ( RECREM (negedge SR) (posedge CK) (25) (25) )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_FFASYN" )
+        ( INSTANCE CLMS_10_257\/FFCD\/FF )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT CE (0) (0) )
+                    ( PORT CK (1883) (1850) )
+                    ( PORT D (417) (303) )
+                    ( PORT SR (0) (0) )
+                    ( IOPATH CK Q (325) (317) )
+                    ( IOPATH SR Q (0) (0) )
+                )
+            )
+            ( TIMINGCHECK 
+                ( SETUPHOLD (posedge D) (posedge CK) (32) (22) )
+                ( SETUPHOLD (negedge D) (posedge CK) (17) (33) )
+                ( SETUPHOLD (posedge CE) (posedge CK) (25) (25) )
+                ( SETUPHOLD (negedge CE) (posedge CK) (25) (25) )
+                ( WIDTH  (posedge CK) (620) )
+                ( WIDTH  (negedge CK) (620) )
+                ( RECREM (posedge SR) (posedge CK) (25) (25) )
+                ( RECREM (negedge SR) (posedge CK) (25) (25) )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_BUF" )
+        ( INSTANCE CLMS_10_257\/RSMUX\/V_BUF )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT I (0) (0) )
+                    ( IOPATH I Z (0) (0) )
+                )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_LUT5" )
+        ( INSTANCE CLMS_10_269\/FYA\/FYS )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT I0 (427) (295) )
+                    ( PORT I1 (428) (297) )
+                    ( PORT I3 (263) (164) )
+                    ( PORT I4 (579) (439) )
+                    ( IOPATH I0 Y (214) (239) )
+                    ( IOPATH I1 Y (282) (281) )
+                    ( IOPATH I3 Y (383) (351) )
+                    ( IOPATH I4 Y (164) (174) )
+                )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_LUT5" )
+        ( INSTANCE CLMS_10_269\/FYB\/FYSC )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT I0 (591) (491) )
+                    ( PORT I1 (431) (299) )
+                    ( PORT I2 (266) (169) )
+                    ( PORT I4 (419) (305) )
+                    ( IOPATH I0 Y (209) (230) )
+                    ( IOPATH I1 Y (276) (271) )
+                    ( IOPATH I2 Y (382) (360) )
+                    ( IOPATH I4 Y (169) (179) )
+                )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_FFASYN" )
+        ( INSTANCE CLMS_10_273\/FF0\/FF )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT CE (0) (0) )
+                    ( PORT CK (1863) (1830) )
+                    ( PORT D (0) (0) )
+                    ( PORT SR (0) (0) )
+                    ( IOPATH CK Q (261) (258) )
+                    ( IOPATH SR Q (946) (946) )
+                )
+            )
+            ( TIMINGCHECK 
+                ( SETUPHOLD (posedge D) (posedge CK) (39) (25) )
+                ( SETUPHOLD (negedge D) (posedge CK) (34) (25) )
+                ( WIDTH  (posedge CK) (620) )
+                ( WIDTH  (negedge CK) (620) )
+                ( RECREM (posedge SR) (posedge CK) (25) (25) )
+                ( RECREM (negedge SR) (posedge CK) (25) (25) )
+                ( SETUPHOLD (posedge CE) (posedge CK) (0) (0) )
+                ( SETUPHOLD (negedge CE) (posedge CK) (0) (0) )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_FFASYN" )
+        ( INSTANCE CLMS_10_273\/FF1\/FF )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT CE (0) (0) )
+                    ( PORT CK (1863) (1830) )
+                    ( PORT D (0) (0) )
+                    ( PORT SR (0) (0) )
+                    ( IOPATH CK Q (261) (258) )
+                    ( IOPATH SR Q (944) (944) )
+                )
+            )
+            ( TIMINGCHECK 
+                ( SETUPHOLD (posedge D) (posedge CK) (35) (25) )
+                ( SETUPHOLD (negedge D) (posedge CK) (32) (25) )
+                ( WIDTH  (posedge CK) (620) )
+                ( WIDTH  (negedge CK) (620) )
+                ( RECREM (posedge SR) (posedge CK) (25) (25) )
+                ( RECREM (negedge SR) (posedge CK) (25) (25) )
+                ( SETUPHOLD (posedge CE) (posedge CK) (0) (0) )
+                ( SETUPHOLD (negedge CE) (posedge CK) (0) (0) )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_FFASYN" )
+        ( INSTANCE CLMS_10_273\/FF2\/FF )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT CE (0) (0) )
+                    ( PORT CK (1863) (1830) )
+                    ( PORT D (0) (0) )
+                    ( PORT SR (0) (0) )
+                    ( IOPATH CK Q (261) (258) )
+                    ( IOPATH SR Q (944) (944) )
+                )
+            )
+            ( TIMINGCHECK 
+                ( SETUPHOLD (posedge D) (posedge CK) (45) (25) )
+                ( SETUPHOLD (negedge D) (posedge CK) (44) (25) )
+                ( WIDTH  (posedge CK) (620) )
+                ( WIDTH  (negedge CK) (620) )
+                ( RECREM (posedge SR) (posedge CK) (25) (25) )
+                ( RECREM (negedge SR) (posedge CK) (25) (25) )
+                ( SETUPHOLD (posedge CE) (posedge CK) (0) (0) )
+                ( SETUPHOLD (negedge CE) (posedge CK) (0) (0) )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_FFASYN" )
+        ( INSTANCE CLMS_10_273\/FF3\/FF )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT CE (0) (0) )
+                    ( PORT CK (1863) (1830) )
+                    ( PORT D (0) (0) )
+                    ( PORT SR (0) (0) )
+                    ( IOPATH CK Q (261) (258) )
+                    ( IOPATH SR Q (941) (941) )
+                )
+            )
+            ( TIMINGCHECK 
+                ( WIDTH  (posedge CK) (620) )
+                ( WIDTH  (negedge CK) (620) )
+                ( RECREM (posedge SR) (posedge CK) (277) (-223) )
+                ( RECREM (negedge SR) (posedge CK) (260) (-211) )
+                ( SETUPHOLD (posedge D) (posedge CK) (38) (25) )
+                ( SETUPHOLD (negedge D) (posedge CK) (34) (25) )
+                ( SETUPHOLD (posedge CE) (posedge CK) (0) (0) )
+                ( SETUPHOLD (negedge CE) (posedge CK) (0) (0) )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_LUT5" )
+        ( INSTANCE CLMS_10_273\/FYA\/FYS )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT I1 (265) (166) )
+                    ( PORT I4 (296) (220) )
+                    ( IOPATH I1 Y (201) (191) )
+                    ( IOPATH I4 Y (100) (106) )
+                )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_LUT5" )
+        ( INSTANCE CLMS_10_273\/FYB\/FYSC )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT I0 (581) (423) )
+                    ( PORT I2 (435) (321) )
+                    ( IOPATH I0 Y (139) (152) )
+                    ( IOPATH I2 Y (309) (281) )
+                )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_LUT5" )
+        ( INSTANCE CLMS_10_273\/FYC\/FYS )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT I0 (429) (299) )
+                    ( PORT I2 (435) (321) )
+                    ( IOPATH I0 Y (138) (151) )
+                    ( IOPATH I2 Y (307) (277) )
+                )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_LUT5" )
+        ( INSTANCE CLMS_10_273\/FYD\/FYSC )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT I3 (261) (164) )
+                    ( PORT I4 (423) (309) )
+                    ( IOPATH I3 Y (302) (255) )
+                    ( IOPATH I4 Y (102) (108) )
+                )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_INV" )
+        ( INSTANCE CLMS_10_273\/LRSPOLMUX\/V_INV )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT I (727) (633) )
+                    ( IOPATH I Z (0) (0) )
+                )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_BUF" )
+        ( INSTANCE CLMS_10_273\/RSMUX\/V_BUF )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT I (0) (0) )
+                    ( IOPATH I Z (0) (0) )
+                )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_IBUF" )
+        ( INSTANCE IOBD_0_298\/ibuf )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT I (0) (0) )
+                    ( IOPATH I O (1100) (1200) )
+                )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_OBUF" )
+        ( INSTANCE IOBD_0_322\/obuf )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT I (0) (0) )
+                    ( IOPATH I O (2141) (2287) )
+                )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_IBUF" )
+        ( INSTANCE IOBD_0_330\/ibuf )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT I (0) (0) )
+                    ( IOPATH I O (1100) (1200) )
+                )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_OBUF" )
+        ( INSTANCE IOBS_0_229\/obuf )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT I (0) (0) )
+                    ( IOPATH I O (2141) (2287) )
+                )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_IBUF" )
+        ( INSTANCE IOBS_0_241\/ibuf )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT I (0) (0) )
+                    ( IOPATH I O (1900) (1328) )
+                )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_OBUF" )
+        ( INSTANCE IOBS_0_281\/obuf )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT I (0) (0) )
+                    ( IOPATH I O (2141) (2287) )
+                )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_OBUF" )
+        ( INSTANCE IOBS_0_321\/obuf )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT I (0) (0) )
+                    ( IOPATH I O (2141) (2287) )
+                )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_OBUF" )
+        ( INSTANCE IOBS_0_349\/obuf )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT I (0) (0) )
+                    ( IOPATH I O (2141) (2287) )
+                )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_MUX2" )
+        ( INSTANCE IOL_7_229\/MIPI_OUT\/V_MUX2 )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT I0 (0) (0) )
+                    ( IOPATH I0 Z (0) (0) )
+                )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_BUF" )
+        ( INSTANCE IOL_7_229\/OUTPUT_DATA_MUX\/V_BUF )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT I (604) (499) )
+                    ( IOPATH I Z (0) (0) )
+                )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_BUF" )
+        ( INSTANCE IOL_7_229\/OUT_DELSEL_MUX\/V_BUF )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT I (0) (0) )
+                    ( IOPATH I Z (128) (122) )
+                )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_BUF" )
+        ( INSTANCE IOL_7_241\/IN_DELSEL_MUX\/V_BUF )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT I (0) (0) )
+                    ( IOPATH I Z (111) (112) )
+                )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_MUX2" )
+        ( INSTANCE IOL_7_281\/MIPI_OUT\/V_MUX2 )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT I0 (0) (0) )
+                    ( IOPATH I0 Z (0) (0) )
+                )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_BUF" )
+        ( INSTANCE IOL_7_281\/OUTPUT_DATA_MUX\/V_BUF )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT I (432) (345) )
+                    ( IOPATH I Z (0) (0) )
+                )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_BUF" )
+        ( INSTANCE IOL_7_281\/OUT_DELSEL_MUX\/V_BUF )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT I (0) (0) )
+                    ( IOPATH I Z (128) (122) )
+                )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_BUF" )
+        ( INSTANCE IOL_7_298\/ntDI )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT I (0) (0) )
+                    ( IOPATH I Z (67) (66) )
+                )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_MUX2" )
+        ( INSTANCE IOL_7_321\/MIPI_OUT\/V_MUX2 )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT I0 (0) (0) )
+                    ( IOPATH I0 Z (0) (0) )
+                )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_BUF" )
+        ( INSTANCE IOL_7_321\/OUTPUT_DATA_MUX\/V_BUF )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT I (969) (852) )
+                    ( IOPATH I Z (0) (0) )
+                )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_BUF" )
+        ( INSTANCE IOL_7_321\/OUT_DELSEL_MUX\/V_BUF )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT I (0) (0) )
+                    ( IOPATH I Z (128) (122) )
+                )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_MUX2" )
+        ( INSTANCE IOL_7_322\/MIPI_OUT\/V_MUX2 )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT I0 (0) (0) )
+                    ( IOPATH I0 Z (0) (0) )
+                )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_BUF" )
+        ( INSTANCE IOL_7_322\/OUTPUT_DATA_MUX\/V_BUF )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT I (426) (299) )
+                    ( IOPATH I Z (0) (0) )
+                )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_BUF" )
+        ( INSTANCE IOL_7_322\/OUT_DELSEL_MUX\/V_BUF )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT I (0) (0) )
+                    ( IOPATH I Z (128) (122) )
+                )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_BUF" )
+        ( INSTANCE IOL_7_330\/IN_DELSEL_MUX\/V_BUF )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT I (0) (0) )
+                    ( IOPATH I Z (111) (112) )
+                )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_MUX2" )
+        ( INSTANCE IOL_7_349\/MIPI_OUT\/V_MUX2 )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT I0 (0) (0) )
+                    ( IOPATH I0 Z (0) (0) )
+                )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_BUF" )
+        ( INSTANCE IOL_7_349\/OUTPUT_DATA_MUX\/V_BUF )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT I (1599) (1389) )
+                    ( IOPATH I Z (0) (0) )
+                )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_BUF" )
+        ( INSTANCE IOL_7_349\/OUT_DELSEL_MUX\/V_BUF )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT I (0) (0) )
+                    ( IOPATH I Z (128) (122) )
+                )
+            )
+    )
+
+    ( CELL
+        ( CELLTYPE "V_USCM" )
+        ( INSTANCE USCM_74_104\/V_USCM )
+            ( DELAY 
+                ( ABSOLUTE 
+                    ( PORT CLK0 (1304) (1310) )
+                    ( IOPATH CLK0 CLKOUT (0) (0) )
+                )
+            )
+    )
+
+)

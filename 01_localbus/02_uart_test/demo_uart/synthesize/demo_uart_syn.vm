@@ -1,0 +1,846 @@
+//
+// Generated (version 2022.2-SP4.2<build 132111>) at Sat May 16 23:52:09 2026
+//
+
+module demo_uart
+(
+    input rst_n,
+    input sys_clk,
+    input uart_rx,
+    output led0,
+    output test_pin,
+    output uart_tx
+);
+	// SDC constraint : (object sys_clk) (id 1000) (clock demo_uart|sys_clk) (inferred)
+    wire N0;
+    wire N95_inv;
+    wire N96;
+    wire N99;
+    wire [15:0] N116;
+    wire N127;
+    wire N156;
+    wire N160;
+    wire [3:0] N175;
+    wire [15:0] N177;
+    wire _N35;
+    wire _N36;
+    wire _N37;
+    wire _N38;
+    wire _N39;
+    wire _N40;
+    wire _N143;
+    wire _N149;
+    wire _N154;
+    wire _N161;
+    wire _N170;
+    wire baud_tick_half;
+    wire [15:0] cnt_divisor;
+    wire [4:0] cur_rx_fsm_next;
+    wire [4:0] cur_rx_fsm_reg;
+    wire nt_led0;
+    wire nt_rst_n;
+    wire nt_sys_clk;
+    wire nt_test_pin;
+    wire nt_uart_rx;
+    wire [3:0] rx_cnt;
+    wire [7:0] rx_data;
+    wire [7:0] rx_data_buff;
+    wire tx_flag;
+
+    GTP_GRS GRS_INST (
+            .GRS_N (1'b1));
+
+    GTP_INV N0_vname (
+            .Z (N0),
+            .I (nt_rst_n));
+    // defparam N0_vname.orig_name = N0;
+
+    GTP_LUT5CARRY /* N9_0_1 */ #(
+            .INIT(32'b01100110011001100000000000000000), 
+            .ID_TO_LUT("FALSE"), 
+            .CIN_TO_LUT("FALSE"), 
+            .I4_TO_CARRY("TRUE"), 
+            .I4_TO_LUT("FALSE"))
+        N9_0_1 (
+            .COUT (_N35),
+            .Z (N177[1]),
+            .CIN (),
+            .I0 (cnt_divisor[0]),
+            .I1 (cnt_divisor[1]),
+            .I2 (),
+            .I3 (),
+            .I4 (1'b1),
+            .ID ());
+	// LUT = I1^I0 ;
+	// CARRY = (1'b0) ? CIN : (I4) ;
+	// ../../src/rtl/demo_uart.v:40
+
+    GTP_LUT5CARRY /* N9_0_2 */ #(
+            .INIT(32'b01111000011110001000000010000000), 
+            .ID_TO_LUT("FALSE"), 
+            .CIN_TO_LUT("FALSE"), 
+            .I4_TO_CARRY("TRUE"), 
+            .I4_TO_LUT("FALSE"))
+        N9_0_2 (
+            .COUT (_N36),
+            .Z (N177[2]),
+            .CIN (_N35),
+            .I0 (cnt_divisor[0]),
+            .I1 (cnt_divisor[1]),
+            .I2 (cnt_divisor[2]),
+            .I3 (),
+            .I4 (1'b0),
+            .ID ());
+	// LUT = (I0&I1&~I2)|(~I1&I2)|(~I0&I2) ;
+	// CARRY = (I0&I1&I2) ? CIN : (I4) ;
+	// ../../src/rtl/demo_uart.v:40
+
+    GTP_LUT5CARRY /* N9_0_3 */ #(
+            .INIT(32'b01100110011001101100110011001100), 
+            .ID_TO_LUT("FALSE"), 
+            .CIN_TO_LUT("TRUE"), 
+            .I4_TO_CARRY("TRUE"), 
+            .I4_TO_LUT("FALSE"))
+        N9_0_3 (
+            .COUT (_N37),
+            .Z (N177[3]),
+            .CIN (_N36),
+            .I0 (),
+            .I1 (cnt_divisor[3]),
+            .I2 (),
+            .I3 (),
+            .I4 (1'b0),
+            .ID ());
+	// LUT = I1^CIN ;
+	// CARRY = (I1) ? CIN : (I4) ;
+	// ../../src/rtl/demo_uart.v:40
+
+    GTP_LUT5CARRY /* N9_0_4 */ #(
+            .INIT(32'b01100110011001101100110011001100), 
+            .ID_TO_LUT("FALSE"), 
+            .CIN_TO_LUT("TRUE"), 
+            .I4_TO_CARRY("TRUE"), 
+            .I4_TO_LUT("FALSE"))
+        N9_0_4 (
+            .COUT (_N38),
+            .Z (N177[4]),
+            .CIN (_N37),
+            .I0 (),
+            .I1 (cnt_divisor[4]),
+            .I2 (),
+            .I3 (),
+            .I4 (1'b0),
+            .ID ());
+	// LUT = I1^CIN ;
+	// CARRY = (I1) ? CIN : (I4) ;
+	// ../../src/rtl/demo_uart.v:40
+
+    GTP_LUT5CARRY /* N9_0_5 */ #(
+            .INIT(32'b01100110011001101100110011001100), 
+            .ID_TO_LUT("FALSE"), 
+            .CIN_TO_LUT("TRUE"), 
+            .I4_TO_CARRY("TRUE"), 
+            .I4_TO_LUT("FALSE"))
+        N9_0_5 (
+            .COUT (_N39),
+            .Z (N177[5]),
+            .CIN (_N38),
+            .I0 (),
+            .I1 (cnt_divisor[5]),
+            .I2 (),
+            .I3 (),
+            .I4 (1'b0),
+            .ID ());
+	// LUT = I1^CIN ;
+	// CARRY = (I1) ? CIN : (I4) ;
+	// ../../src/rtl/demo_uart.v:40
+
+    GTP_LUT5CARRY /* N9_0_6 */ #(
+            .INIT(32'b01100000011000001100110011001100), 
+            .ID_TO_LUT("FALSE"), 
+            .CIN_TO_LUT("TRUE"), 
+            .I4_TO_CARRY("TRUE"), 
+            .I4_TO_LUT("FALSE"))
+        N9_0_6 (
+            .COUT (_N40),
+            .Z (N116[6]),
+            .CIN (_N39),
+            .I0 (),
+            .I1 (cnt_divisor[6]),
+            .I2 (N95_inv),
+            .I3 (),
+            .I4 (1'b0),
+            .ID ());
+	// LUT = (CIN&~I1&I2)|(~CIN&I1&I2) ;
+	// CARRY = (I1) ? CIN : (I4) ;
+	// ../../src/rtl/demo_uart.v:40
+
+    GTP_LUT5CARRY /* N9_0_7 */ #(
+            .INIT(32'b01100000011000001100110011001100), 
+            .ID_TO_LUT("FALSE"), 
+            .CIN_TO_LUT("TRUE"), 
+            .I4_TO_CARRY("TRUE"), 
+            .I4_TO_LUT("FALSE"))
+        N9_0_7 (
+            .COUT (),
+            .Z (N116[7]),
+            .CIN (_N40),
+            .I0 (),
+            .I1 (cnt_divisor[7]),
+            .I2 (N95_inv),
+            .I3 (),
+            .I4 (1'b0),
+            .ID ());
+	// LUT = (CIN&~I1&I2)|(~CIN&I1&I2) ;
+	// CARRY = (I1) ? CIN : (I4) ;
+	// ../../src/rtl/demo_uart.v:40
+
+    GTP_LUT2 /* N40_sum1 */ #(
+            .INIT(4'b0110))
+        N40_sum1 (
+            .Z (N175[1]),
+            .I0 (rx_cnt[0]),
+            .I1 (rx_cnt[1]));
+	// LUT = (I0&~I1)|(~I0&I1) ;
+
+    GTP_LUT3 /* N40_sum2 */ #(
+            .INIT(8'b01111000))
+        N40_sum2 (
+            .Z (N175[2]),
+            .I0 (rx_cnt[0]),
+            .I1 (rx_cnt[1]),
+            .I2 (rx_cnt[2]));
+	// LUT = (~I1&I2)|(~I0&I2)|(I0&I1&~I2) ;
+
+    GTP_LUT4 /* N95_10 */ #(
+            .INIT(16'b0000010000000000))
+        N95_10 (
+            .Z (_N154),
+            .I0 (cnt_divisor[2]),
+            .I1 (cnt_divisor[4]),
+            .I2 (cnt_divisor[5]),
+            .I3 (cnt_divisor[7]));
+	// LUT = ~I0&I1&~I2&I3 ;
+
+    GTP_LUT5 /* N95_inv */ #(
+            .INIT(32'b11011111111111111111111111111111))
+        N95_inv_vname (
+            .Z (N95_inv),
+            .I0 (cnt_divisor[0]),
+            .I1 (cnt_divisor[1]),
+            .I2 (cnt_divisor[3]),
+            .I3 (cnt_divisor[6]),
+            .I4 (_N154));
+    // defparam N95_inv_vname.orig_name = N95_inv;
+	// LUT = (~I4)|(~I3)|(~I2)|(~I0)|(I1) ;
+
+    GTP_LUT1 /* N96 */ #(
+            .INIT(2'b01))
+        N96_vname (
+            .Z (N96),
+            .I0 (cnt_divisor[0]));
+    // defparam N96_vname.orig_name = N96;
+	// LUT = ~I0 ;
+
+    GTP_LUT5 /* N99_5 */ #(
+            .INIT(32'b01000000000000000000000000000000))
+        N99_5 (
+            .Z (_N161),
+            .I0 (cnt_divisor[1]),
+            .I1 (cnt_divisor[2]),
+            .I2 (cnt_divisor[3]),
+            .I3 (cnt_divisor[5]),
+            .I4 (cnt_divisor[6]));
+	// LUT = ~I0&I1&I2&I3&I4 ;
+
+    GTP_LUT4 /* N99_6 */ #(
+            .INIT(16'b0000000100000000))
+        N99_6 (
+            .Z (N99),
+            .I0 (cnt_divisor[0]),
+            .I1 (cnt_divisor[4]),
+            .I2 (cnt_divisor[7]),
+            .I3 (_N161));
+	// LUT = ~I0&~I1&~I2&I3 ;
+
+    GTP_LUT5 /* N114_4 */ #(
+            .INIT(32'b01000000000000000000000000000000))
+        N114_4 (
+            .Z (_N170),
+            .I0 (rx_data[7]),
+            .I1 (rx_data[1]),
+            .I2 (rx_data[3]),
+            .I3 (rx_data[4]),
+            .I4 (rx_data[6]));
+	// LUT = ~I0&I1&I2&I3&I4 ;
+
+    GTP_LUT2 /* \N116[0]  */ #(
+            .INIT(4'b1000))
+        \N116[0]  (
+            .Z (N116[1]),
+            .I0 (N177[1]),
+            .I1 (N95_inv));
+	// LUT = I0&I1 ;
+	// ../../src/rtl/demo_uart.v:27
+
+    GTP_LUT2 /* \N116[1]  */ #(
+            .INIT(4'b1000))
+        \N116[1]  (
+            .Z (N116[3]),
+            .I0 (N177[3]),
+            .I1 (N95_inv));
+	// LUT = I0&I1 ;
+	// ../../src/rtl/demo_uart.v:27
+
+    GTP_LUT2 /* \N116[2]  */ #(
+            .INIT(4'b1000))
+        \N116[2]  (
+            .Z (N116[4]),
+            .I0 (N177[4]),
+            .I1 (N95_inv));
+	// LUT = I0&I1 ;
+	// ../../src/rtl/demo_uart.v:27
+
+    GTP_LUT2 /* N156_1 */ #(
+            .INIT(4'b1000))
+        N156_1 (
+            .Z (N127),
+            .I0 (baud_tick_half),
+            .I1 (cur_rx_fsm_reg[2]));
+	// LUT = I0&I1 ;
+
+    GTP_LUT5 /* N156_5 */ #(
+            .INIT(32'b10000000000000000000000000000000))
+        N156_5 (
+            .Z (N156),
+            .I0 (baud_tick_half),
+            .I1 (rx_cnt[0]),
+            .I2 (rx_cnt[1]),
+            .I3 (rx_cnt[2]),
+            .I4 (cur_rx_fsm_reg[2]));
+	// LUT = I0&I1&I2&I3&I4 ;
+
+    GTP_LUT5 /* N160_1_2 */ #(
+            .INIT(32'b11111111111111111110111011101100))
+        N160_1_2 (
+            .Z (_N149),
+            .I0 (baud_tick_half),
+            .I1 (cur_rx_fsm_reg[0]),
+            .I2 (cur_rx_fsm_reg[1]),
+            .I3 (cur_rx_fsm_reg[3]),
+            .I4 (cur_rx_fsm_reg[4]));
+	// LUT = (I1)|(I4)|(I0&I2)|(I0&I3) ;
+
+    GTP_LUT5 /* N160_1_3 */ #(
+            .INIT(32'b11111111111111111000000000000000))
+        N160_1_3 (
+            .Z (N160),
+            .I0 (N127),
+            .I1 (rx_cnt[0]),
+            .I2 (rx_cnt[1]),
+            .I3 (rx_cnt[2]),
+            .I4 (_N149));
+	// LUT = (I4)|(I0&I1&I2&I3) ;
+
+    GTP_DFF_C /* baud_tick_half */ #(
+            .GRS_EN("TRUE"), 
+            .INIT(1'b0))
+        baud_tick_half_vname (
+            .Q (baud_tick_half),
+            .C (N0),
+            .CLK (nt_sys_clk),
+            .D (N99));
+    // defparam baud_tick_half_vname.orig_name = baud_tick_half;
+	// ../../src/rtl/demo_uart.v:27
+
+    GTP_DFF_C /* \cnt_divisor[0]  */ #(
+            .GRS_EN("TRUE"), 
+            .INIT(1'b0))
+        \cnt_divisor[0]  (
+            .Q (cnt_divisor[0]),
+            .C (N0),
+            .CLK (nt_sys_clk),
+            .D (N96));
+	// ../../src/rtl/demo_uart.v:27
+
+    GTP_DFF_C /* \cnt_divisor[1]  */ #(
+            .GRS_EN("TRUE"), 
+            .INIT(1'b0))
+        \cnt_divisor[1]  (
+            .Q (cnt_divisor[1]),
+            .C (N0),
+            .CLK (nt_sys_clk),
+            .D (N116[1]));
+	// ../../src/rtl/demo_uart.v:27
+
+    GTP_DFF_C /* \cnt_divisor[2]  */ #(
+            .GRS_EN("TRUE"), 
+            .INIT(1'b0))
+        \cnt_divisor[2]  (
+            .Q (cnt_divisor[2]),
+            .C (N0),
+            .CLK (nt_sys_clk),
+            .D (N177[2]));
+	// ../../src/rtl/demo_uart.v:27
+
+    GTP_DFF_C /* \cnt_divisor[3]  */ #(
+            .GRS_EN("TRUE"), 
+            .INIT(1'b0))
+        \cnt_divisor[3]  (
+            .Q (cnt_divisor[3]),
+            .C (N0),
+            .CLK (nt_sys_clk),
+            .D (N116[3]));
+	// ../../src/rtl/demo_uart.v:27
+
+    GTP_DFF_C /* \cnt_divisor[4]  */ #(
+            .GRS_EN("TRUE"), 
+            .INIT(1'b0))
+        \cnt_divisor[4]  (
+            .Q (cnt_divisor[4]),
+            .C (N0),
+            .CLK (nt_sys_clk),
+            .D (N116[4]));
+	// ../../src/rtl/demo_uart.v:27
+
+    GTP_DFF_C /* \cnt_divisor[5]  */ #(
+            .GRS_EN("TRUE"), 
+            .INIT(1'b0))
+        \cnt_divisor[5]  (
+            .Q (cnt_divisor[5]),
+            .C (N0),
+            .CLK (nt_sys_clk),
+            .D (N177[5]));
+	// ../../src/rtl/demo_uart.v:27
+
+    GTP_DFF_C /* \cnt_divisor[6]  */ #(
+            .GRS_EN("TRUE"), 
+            .INIT(1'b0))
+        \cnt_divisor[6]  (
+            .Q (cnt_divisor[6]),
+            .C (N0),
+            .CLK (nt_sys_clk),
+            .D (N116[6]));
+	// ../../src/rtl/demo_uart.v:27
+
+    GTP_DFF_C /* \cnt_divisor[7]  */ #(
+            .GRS_EN("TRUE"), 
+            .INIT(1'b0))
+        \cnt_divisor[7]  (
+            .Q (cnt_divisor[7]),
+            .C (N0),
+            .CLK (nt_sys_clk),
+            .D (N116[7]));
+	// ../../src/rtl/demo_uart.v:27
+
+    GTP_LUT5M /* \cur_rx_fsm_fsm[2:0]_8_4  */ #(
+            .INIT(32'b11111111111010101111111110100000))
+        \cur_rx_fsm_fsm[2:0]_8_4  (
+            .Z (cur_rx_fsm_next[0]),
+            .I0 (cur_rx_fsm_reg[0]),
+            .I1 (cur_rx_fsm_reg[1]),
+            .I2 (baud_tick_half),
+            .I3 (cur_rx_fsm_reg[4]),
+            .I4 (nt_uart_rx),
+            .ID (cur_rx_fsm_reg[3]));
+	// LUT = (ID&I2&~I4)|(I1&I2&I4)|(I0&I4)|(I3) ;
+
+    GTP_LUT2 /* \cur_rx_fsm_fsm[2:0]_9  */ #(
+            .INIT(4'b0100))
+        \cur_rx_fsm_fsm[2:0]_9  (
+            .Z (cur_rx_fsm_next[1]),
+            .I0 (nt_uart_rx),
+            .I1 (cur_rx_fsm_reg[0]));
+	// LUT = ~I0&I1 ;
+	// ../../src/rtl/demo_uart.v:58
+
+    GTP_LUT3 /* \cur_rx_fsm_fsm[2:0]_11  */ #(
+            .INIT(8'b00100000))
+        \cur_rx_fsm_fsm[2:0]_11  (
+            .Z (cur_rx_fsm_next[2]),
+            .I0 (baud_tick_half),
+            .I1 (nt_uart_rx),
+            .I2 (cur_rx_fsm_reg[1]));
+	// LUT = I0&~I1&I2 ;
+	// ../../src/rtl/demo_uart.v:58
+
+    GTP_LUT3 /* \cur_rx_fsm_fsm[2:0]_14  */ #(
+            .INIT(8'b10000000))
+        \cur_rx_fsm_fsm[2:0]_14  (
+            .Z (cur_rx_fsm_next[4]),
+            .I0 (baud_tick_half),
+            .I1 (nt_uart_rx),
+            .I2 (cur_rx_fsm_reg[3]));
+	// LUT = I0&I1&I2 ;
+	// ../../src/rtl/demo_uart.v:58
+
+(* syn_encoding="onehot" *)    GTP_DFF_PE /* \cur_rx_fsm_reg[0]  */ #(
+            .GRS_EN("TRUE"), 
+            .INIT(1'b1))
+        \cur_rx_fsm_reg[0]  (
+            .Q (cur_rx_fsm_reg[0]),
+            .CE (N160),
+            .CLK (nt_sys_clk),
+            .D (cur_rx_fsm_next[0]),
+            .P (N0));
+	// ../../src/rtl/demo_uart.v:58
+
+(* syn_encoding="onehot" *)    GTP_DFF_CE /* \cur_rx_fsm_reg[1]  */ #(
+            .GRS_EN("TRUE"), 
+            .INIT(1'b0))
+        \cur_rx_fsm_reg[1]  (
+            .Q (cur_rx_fsm_reg[1]),
+            .C (N0),
+            .CE (N160),
+            .CLK (nt_sys_clk),
+            .D (cur_rx_fsm_next[1]));
+	// ../../src/rtl/demo_uart.v:58
+
+(* syn_encoding="onehot" *)    GTP_DFF_CE /* \cur_rx_fsm_reg[2]  */ #(
+            .GRS_EN("TRUE"), 
+            .INIT(1'b0))
+        \cur_rx_fsm_reg[2]  (
+            .Q (cur_rx_fsm_reg[2]),
+            .C (N0),
+            .CE (N160),
+            .CLK (nt_sys_clk),
+            .D (cur_rx_fsm_next[2]));
+	// ../../src/rtl/demo_uart.v:58
+
+(* syn_encoding="onehot" *)    GTP_DFF_CE /* \cur_rx_fsm_reg[3]  */ #(
+            .GRS_EN("TRUE"), 
+            .INIT(1'b0))
+        \cur_rx_fsm_reg[3]  (
+            .Q (cur_rx_fsm_reg[3]),
+            .C (N0),
+            .CE (N160),
+            .CLK (nt_sys_clk),
+            .D (N156));
+	// ../../src/rtl/demo_uart.v:58
+
+(* syn_encoding="onehot" *)    GTP_DFF_CE /* \cur_rx_fsm_reg[4]  */ #(
+            .GRS_EN("TRUE"), 
+            .INIT(1'b0))
+        \cur_rx_fsm_reg[4]  (
+            .Q (cur_rx_fsm_reg[4]),
+            .C (N0),
+            .CE (N160),
+            .CLK (nt_sys_clk),
+            .D (cur_rx_fsm_next[4]));
+	// ../../src/rtl/demo_uart.v:58
+
+    GTP_DFF_CE /* led0 */ #(
+            .GRS_EN("TRUE"), 
+            .INIT(1'b0))
+        led0_vname (
+            .Q (nt_led0),
+            .C (N0),
+            .CE (tx_flag),
+            .CLK (nt_sys_clk),
+            .D (1'b1));
+    // defparam led0_vname.orig_name = led0;
+	// ../../src/rtl/demo_uart.v:128
+
+(* PAP_IO_DIRECTION="OUTPUT", PAP_IO_LOC="F3", PAP_IO_VCCIO="3.3", PAP_IO_STANDARD="LVCMOS33", PAP_IO_DRIVE="8", PAP_IO_NONE="TRUE", PAP_IO_SLEW="SLOW" *)    GTP_OUTBUF /* led0_obuf */ #(
+            .IOSTANDARD("DEFAULT"), 
+            .SLEW_RATE("SLOW"), 
+            .DRIVE_STRENGTH("8"))
+        led0_obuf (
+            .O (led0),
+            .I (nt_led0));
+	// ../../src/rtl/demo_uart.v:13
+
+(* PAP_IO_DIRECTION="INPUT", PAP_IO_LOC="G5", PAP_IO_VCCIO="3.3", PAP_IO_STANDARD="LVCMOS12", PAP_IO_NONE="TRUE" *)    GTP_INBUF /* rst_n_ibuf */ #(
+            .IOSTANDARD("DEFAULT"), 
+            .TERM_DDR("ON"))
+        rst_n_ibuf (
+            .O (nt_rst_n),
+            .I (rst_n));
+	// ../../src/rtl/demo_uart.v:6
+
+    GTP_DFF_CE /* \rx_cnt[0]  */ #(
+            .GRS_EN("TRUE"), 
+            .INIT(1'b0))
+        \rx_cnt[0]  (
+            .Q (rx_cnt[0]),
+            .C (N0),
+            .CE (N127),
+            .CLK (nt_sys_clk),
+            .D (N175[0]));
+	// ../../src/rtl/demo_uart.v:58
+
+    GTP_DFF_CE /* \rx_cnt[1]  */ #(
+            .GRS_EN("TRUE"), 
+            .INIT(1'b0))
+        \rx_cnt[1]  (
+            .Q (rx_cnt[1]),
+            .C (N0),
+            .CE (N127),
+            .CLK (nt_sys_clk),
+            .D (N175[1]));
+	// ../../src/rtl/demo_uart.v:58
+
+    GTP_DFF_CE /* \rx_cnt[2]  */ #(
+            .GRS_EN("TRUE"), 
+            .INIT(1'b0))
+        \rx_cnt[2]  (
+            .Q (rx_cnt[2]),
+            .C (N0),
+            .CE (N127),
+            .CLK (nt_sys_clk),
+            .D (N175[2]));
+	// ../../src/rtl/demo_uart.v:58
+
+    GTP_LUT1 /* \rx_cnt[3:0]_inv  */ #(
+            .INIT(2'b01))
+        \rx_cnt[3:0]_inv  (
+            .Z (N175[0]),
+            .I0 (rx_cnt[0]));
+	// LUT = ~I0 ;
+
+    GTP_DFF_CE /* \rx_data[0]  */ #(
+            .GRS_EN("TRUE"), 
+            .INIT(1'b0))
+        \rx_data[0]  (
+            .Q (rx_data[0]),
+            .C (N0),
+            .CE (cur_rx_fsm_reg[4]),
+            .CLK (nt_sys_clk),
+            .D (rx_data_buff[0]));
+	// ../../src/rtl/demo_uart.v:58
+
+    GTP_DFF_CE /* \rx_data[1]  */ #(
+            .GRS_EN("TRUE"), 
+            .INIT(1'b0))
+        \rx_data[1]  (
+            .Q (rx_data[1]),
+            .C (N0),
+            .CE (cur_rx_fsm_reg[4]),
+            .CLK (nt_sys_clk),
+            .D (rx_data_buff[1]));
+	// ../../src/rtl/demo_uart.v:58
+
+    GTP_DFF_CE /* \rx_data[2]  */ #(
+            .GRS_EN("TRUE"), 
+            .INIT(1'b0))
+        \rx_data[2]  (
+            .Q (rx_data[2]),
+            .C (N0),
+            .CE (cur_rx_fsm_reg[4]),
+            .CLK (nt_sys_clk),
+            .D (rx_data_buff[2]));
+	// ../../src/rtl/demo_uart.v:58
+
+    GTP_DFF_CE /* \rx_data[3]  */ #(
+            .GRS_EN("TRUE"), 
+            .INIT(1'b0))
+        \rx_data[3]  (
+            .Q (rx_data[3]),
+            .C (N0),
+            .CE (cur_rx_fsm_reg[4]),
+            .CLK (nt_sys_clk),
+            .D (rx_data_buff[3]));
+	// ../../src/rtl/demo_uart.v:58
+
+    GTP_DFF_CE /* \rx_data[4]  */ #(
+            .GRS_EN("TRUE"), 
+            .INIT(1'b0))
+        \rx_data[4]  (
+            .Q (rx_data[4]),
+            .C (N0),
+            .CE (cur_rx_fsm_reg[4]),
+            .CLK (nt_sys_clk),
+            .D (rx_data_buff[4]));
+	// ../../src/rtl/demo_uart.v:58
+
+    GTP_DFF_CE /* \rx_data[5]  */ #(
+            .GRS_EN("TRUE"), 
+            .INIT(1'b0))
+        \rx_data[5]  (
+            .Q (rx_data[5]),
+            .C (N0),
+            .CE (cur_rx_fsm_reg[4]),
+            .CLK (nt_sys_clk),
+            .D (rx_data_buff[5]));
+	// ../../src/rtl/demo_uart.v:58
+
+    GTP_DFF_CE /* \rx_data[6]  */ #(
+            .GRS_EN("TRUE"), 
+            .INIT(1'b0))
+        \rx_data[6]  (
+            .Q (rx_data[6]),
+            .C (N0),
+            .CE (cur_rx_fsm_reg[4]),
+            .CLK (nt_sys_clk),
+            .D (rx_data_buff[6]));
+	// ../../src/rtl/demo_uart.v:58
+
+    GTP_DFF_CE /* \rx_data[7]  */ #(
+            .GRS_EN("TRUE"), 
+            .INIT(1'b0))
+        \rx_data[7]  (
+            .Q (rx_data[7]),
+            .C (N0),
+            .CE (cur_rx_fsm_reg[4]),
+            .CLK (nt_sys_clk),
+            .D (rx_data_buff[7]));
+	// ../../src/rtl/demo_uart.v:58
+
+    GTP_DFF_CE /* \rx_data_buff[0]  */ #(
+            .GRS_EN("TRUE"), 
+            .INIT(1'b0))
+        \rx_data_buff[0]  (
+            .Q (rx_data_buff[0]),
+            .C (N0),
+            .CE (N127),
+            .CLK (nt_sys_clk),
+            .D (rx_data_buff[1]));
+	// ../../src/rtl/demo_uart.v:58
+
+    GTP_DFF_CE /* \rx_data_buff[1]  */ #(
+            .GRS_EN("TRUE"), 
+            .INIT(1'b0))
+        \rx_data_buff[1]  (
+            .Q (rx_data_buff[1]),
+            .C (N0),
+            .CE (N127),
+            .CLK (nt_sys_clk),
+            .D (rx_data_buff[2]));
+	// ../../src/rtl/demo_uart.v:58
+
+    GTP_DFF_CE /* \rx_data_buff[2]  */ #(
+            .GRS_EN("TRUE"), 
+            .INIT(1'b0))
+        \rx_data_buff[2]  (
+            .Q (rx_data_buff[2]),
+            .C (N0),
+            .CE (N127),
+            .CLK (nt_sys_clk),
+            .D (rx_data_buff[3]));
+	// ../../src/rtl/demo_uart.v:58
+
+    GTP_DFF_CE /* \rx_data_buff[3]  */ #(
+            .GRS_EN("TRUE"), 
+            .INIT(1'b0))
+        \rx_data_buff[3]  (
+            .Q (rx_data_buff[3]),
+            .C (N0),
+            .CE (N127),
+            .CLK (nt_sys_clk),
+            .D (rx_data_buff[4]));
+	// ../../src/rtl/demo_uart.v:58
+
+    GTP_DFF_CE /* \rx_data_buff[4]  */ #(
+            .GRS_EN("TRUE"), 
+            .INIT(1'b0))
+        \rx_data_buff[4]  (
+            .Q (rx_data_buff[4]),
+            .C (N0),
+            .CE (N127),
+            .CLK (nt_sys_clk),
+            .D (rx_data_buff[5]));
+	// ../../src/rtl/demo_uart.v:58
+
+    GTP_DFF_CE /* \rx_data_buff[5]  */ #(
+            .GRS_EN("TRUE"), 
+            .INIT(1'b0))
+        \rx_data_buff[5]  (
+            .Q (rx_data_buff[5]),
+            .C (N0),
+            .CE (N127),
+            .CLK (nt_sys_clk),
+            .D (rx_data_buff[6]));
+	// ../../src/rtl/demo_uart.v:58
+
+    GTP_DFF_CE /* \rx_data_buff[6]  */ #(
+            .GRS_EN("TRUE"), 
+            .INIT(1'b0))
+        \rx_data_buff[6]  (
+            .Q (rx_data_buff[6]),
+            .C (N0),
+            .CE (N127),
+            .CLK (nt_sys_clk),
+            .D (rx_data_buff[7]));
+	// ../../src/rtl/demo_uart.v:58
+
+    GTP_DFF_CE /* \rx_data_buff[7]  */ #(
+            .GRS_EN("TRUE"), 
+            .INIT(1'b0))
+        \rx_data_buff[7]  (
+            .Q (rx_data_buff[7]),
+            .C (N0),
+            .CE (N127),
+            .CLK (nt_sys_clk),
+            .D (nt_uart_rx));
+	// ../../src/rtl/demo_uart.v:58
+
+(* PAP_IO_DIRECTION="INPUT", PAP_IO_LOC="B5", PAP_IO_VCCIO="3.3", PAP_IO_STANDARD="LVCMOS33", PAP_IO_NONE="TRUE" *)    GTP_INBUF /* sys_clk_ibuf */ #(
+            .IOSTANDARD("DEFAULT"), 
+            .TERM_DDR("ON"))
+        sys_clk_ibuf (
+            .O (nt_sys_clk),
+            .I (sys_clk));
+	// ../../src/rtl/demo_uart.v:5
+
+    GTP_DFF_C /* test_pin */ #(
+            .GRS_EN("TRUE"), 
+            .INIT(1'b0))
+        test_pin_vname (
+            .Q (nt_test_pin),
+            .C (N0),
+            .CLK (nt_sys_clk),
+            .D (rx_data_buff[7]));
+    // defparam test_pin_vname.orig_name = test_pin;
+	// ../../src/rtl/demo_uart.v:110
+
+(* PAP_IO_DIRECTION="OUTPUT", PAP_IO_LOC="A8", PAP_IO_VCCIO="3.3", PAP_IO_STANDARD="LVCMOS33", PAP_IO_DRIVE="8", PAP_IO_NONE="TRUE", PAP_IO_SLEW="SLOW" *)    GTP_OUTBUF /* test_pin_obuf */ #(
+            .IOSTANDARD("DEFAULT"), 
+            .SLEW_RATE("SLOW"), 
+            .DRIVE_STRENGTH("8"))
+        test_pin_obuf (
+            .O (test_pin),
+            .I (nt_test_pin));
+	// ../../src/rtl/demo_uart.v:12
+
+    GTP_DFF_C /* tx_flag */ #(
+            .GRS_EN("TRUE"), 
+            .INIT(1'b0))
+        tx_flag_vname (
+            .Q (tx_flag),
+            .C (N0),
+            .CLK (nt_sys_clk),
+            .D (_N143));
+    // defparam tx_flag_vname.orig_name = tx_flag;
+	// ../../src/rtl/demo_uart.v:128
+
+    GTP_LUT5 /* tx_flag_ce_mux */ #(
+            .INIT(32'b10101010101010111010101010101010))
+        tx_flag_ce_mux (
+            .Z (_N143),
+            .I0 (tx_flag),
+            .I1 (rx_data[0]),
+            .I2 (rx_data[2]),
+            .I3 (rx_data[5]),
+            .I4 (_N170));
+	// LUT = (I0)|(~I1&~I2&~I3&I4) ;
+
+(* PAP_IO_DIRECTION="INPUT", PAP_IO_LOC="B7", PAP_IO_VCCIO="3.3", PAP_IO_STANDARD="LVCMOS33", PAP_IO_NONE="TRUE" *)    GTP_INBUF /* uart_rx_ibuf */ #(
+            .IOSTANDARD("DEFAULT"), 
+            .TERM_DDR("ON"))
+        uart_rx_ibuf (
+            .O (nt_uart_rx),
+            .I (uart_rx));
+	// ../../src/rtl/demo_uart.v:8
+
+(* PAP_IO_DIRECTION="OUTPUT", PAP_IO_LOC="B6", PAP_IO_VCCIO="3.3", PAP_IO_STANDARD="LVCMOS33", PAP_IO_DRIVE="8", PAP_IO_NONE="TRUE", PAP_IO_SLEW="SLOW" *)    GTP_OUTBUF /* uart_tx_obuf */ #(
+            .IOSTANDARD("DEFAULT"), 
+            .SLEW_RATE("SLOW"), 
+            .DRIVE_STRENGTH("8"))
+        uart_tx_obuf (
+            .O (uart_tx),
+            .I (nt_uart_rx));
+	// ../../src/rtl/demo_uart.v:9
+
+
+endmodule
+

@@ -1,0 +1,28 @@
+//
+// Generated (version 2022.2-SP4.2<build 132111>) at Mon May 18 02:02:18 2026
+//
+
+module test
+(
+    input rst_n,
+    input sys_clk,
+    input uart_rx,
+    output uart_tx
+);
+	// SDC constraint : (object sys_clk) (id 1000) (clock test|sys_clk) (inferred)
+
+    GTP_GRS GRS_INST (
+            .GRS_N (1'b1));
+
+(* PAP_IO_DIRECTION="OUTPUT", PAP_IO_LOC="B6", PAP_IO_VCCIO="3.3", PAP_IO_STANDARD="LVCMOS33", PAP_IO_DRIVE="8", PAP_IO_NONE="TRUE", PAP_IO_SLEW="SLOW" *)    GTP_OUTBUF /* uart_tx_obuf */ #(
+            .IOSTANDARD("DEFAULT"), 
+            .SLEW_RATE("SLOW"), 
+            .DRIVE_STRENGTH("8"))
+        uart_tx_obuf (
+            .O (uart_tx),
+            .I (1'b1));
+	// ../../../../04_test/src/test.v:6
+
+
+endmodule
+

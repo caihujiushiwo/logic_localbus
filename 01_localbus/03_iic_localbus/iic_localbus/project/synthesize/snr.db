@@ -1,0 +1,651 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<tables>
+    <table id="synthesize_resource_utilization" title="Resource Utilization By Entity" column_number="33" tree="">
+        <column_headers>
+            <data>Module Inst Name</data>
+            <data>LUT</data>
+            <data>FF</data>
+            <data>Distributed RAM</data>
+            <data>APM</data>
+            <data>DRM</data>
+            <data>ADC</data>
+            <data>CGRA</data>
+            <data>CRYSTAL</data>
+            <data>DLL</data>
+            <data>DQSL</data>
+            <data>EFUSECODE</data>
+            <data>FLSIF</data>
+            <data>HMEMC</data>
+            <data>HSST</data>
+            <data>IO</data>
+            <data>IOCKDIV</data>
+            <data>IOCKDLY</data>
+            <data>IOCKGATE</data>
+            <data>IPAL</data>
+            <data>LUT CARRY</data>
+            <data>LUT6 MUX</data>
+            <data>LUT7 MUX</data>
+            <data>LUT8 MUX</data>
+            <data>OSC</data>
+            <data>PCIE</data>
+            <data>PLL</data>
+            <data>RCKB</data>
+            <data>RESCAL</data>
+            <data>SCANCHAIN</data>
+            <data>START</data>
+            <data>UDID</data>
+            <data>USCM</data>
+        </column_headers>
+        <row>
+            <data>test</data>
+            <data>0</data>
+            <data>0</data>
+            <data>0</data>
+            <data>0</data>
+            <data>0</data>
+            <data>0</data>
+            <data>0</data>
+            <data>0</data>
+            <data>0</data>
+            <data>0</data>
+            <data>0</data>
+            <data>0</data>
+            <data>0</data>
+            <data>0</data>
+            <data>1</data>
+            <data>0</data>
+            <data>0</data>
+            <data>0</data>
+            <data>0</data>
+            <data>0</data>
+            <data>0</data>
+            <data>0</data>
+            <data>0</data>
+            <data>0</data>
+            <data>0</data>
+            <data>0</data>
+            <data>0</data>
+            <data>0</data>
+            <data>0</data>
+            <data>1</data>
+            <data>0</data>
+            <data>0</data>
+        </row>
+    </table>
+    <table id="synthesize_check_timing_summary" title="Check Timing Summary" column_number="2">
+        <column_headers>
+            <data>Check</data>
+            <data>Number of Issues</data>
+        </column_headers>
+        <row>
+            <data>no_clock</data>
+            <data>0</data>
+            <table_container>
+                <table id="no_clock_detailed_report" title="no_clock" column_number="1" tree="">
+                    <column_headers>
+                        <data>Issues</data>
+                    </column_headers>
+                    <row>
+                        <data>There are 0 clock pins with no clock driven</data>
+                    </row>
+                    <row>
+                        <data>There are 0 nodes without an associated clock assignment.</data>
+                    </row>
+                    <row>
+                        <data>There are 0 ports with an input/output delay that no clock specified.</data>
+                    </row>
+                </table>
+            </table_container>
+        </row>
+        <row>
+            <data>virtual_clock</data>
+            <data>1</data>
+            <table_container>
+                <table id="virtual_clock_detailed_report" title="virtual_clock" column_number="1" tree="">
+                    <column_headers>
+                        <data>Issues</data>
+                    </column_headers>
+                    <row>
+                        <data>No virtual clock was found.</data>
+                    </row>
+                </table>
+            </table_container>
+        </row>
+        <row>
+            <data>unexpandable_clocks</data>
+            <data>0</data>
+            <table_container>
+                <table id="unexpandable_clocks_detailed_report" title="unexpandable_clocks" column_number="1" tree="">
+                    <column_headers>
+                        <data>Issues</data>
+                    </column_headers>
+                    <row>
+                        <data>There are 0 clock sets in which the period is not expandable.</data>
+                    </row>
+                </table>
+            </table_container>
+        </row>
+        <row>
+            <data>no_input_delay</data>
+            <data>0</data>
+            <table_container>
+                <table id="no_input_delay_detailed_report" title="no_input_delay" column_number="1" tree="">
+                    <column_headers>
+                        <data>Issues</data>
+                    </column_headers>
+                    <row>
+                        <data>There are 0 input ports with no input delay specified.</data>
+                    </row>
+                </table>
+            </table_container>
+        </row>
+        <row>
+            <data>no_output_delay</data>
+            <data>1</data>
+            <table_container>
+                <table id="no_output_delay_detailed_report" title="no_output_delay" column_number="1" tree="">
+                    <column_headers>
+                        <data>Issues</data>
+                    </column_headers>
+                    <row>
+                        <data>There are 1 output ports with no output delay specified.</data>
+                        <row>
+                            <data>uart_tx</data>
+                        </row>
+                    </row>
+                </table>
+            </table_container>
+        </row>
+        <row>
+            <data>partial_input_delay</data>
+            <data>0</data>
+            <table_container>
+                <table id="partial_input_delay_detailed_report" title="partial_input_delay" column_number="1" tree="">
+                    <column_headers>
+                        <data>Issues</data>
+                    </column_headers>
+                    <row>
+                        <data>There are 0 input ports with partial input delay specified.</data>
+                    </row>
+                </table>
+            </table_container>
+        </row>
+        <row>
+            <data>partial_output_delay</data>
+            <data>0</data>
+            <table_container>
+                <table id="partial_output_delay_detailed_report" title="partial_output_delay" column_number="1" tree="">
+                    <column_headers>
+                        <data>Issues</data>
+                    </column_headers>
+                    <row>
+                        <data>There are 0 output ports with partial output delay specified.</data>
+                    </row>
+                </table>
+            </table_container>
+        </row>
+        <row>
+            <data>io_min_max_delay_consistency</data>
+            <data>0</data>
+            <table_container>
+                <table id="io_min_max_delay_consistency_detailed_report" title="io_min_max_delay_consistency" column_number="1" tree="">
+                    <column_headers>
+                        <data>Issues</data>
+                    </column_headers>
+                    <row>
+                        <data>There are 0 io delay sets that min delay values are not less than max delay values.</data>
+                    </row>
+                </table>
+            </table_container>
+        </row>
+        <row>
+            <data>input_delay_assigned_to_clock</data>
+            <data>0</data>
+            <table_container>
+                <table id="input_delay_assigned_to_clock_detailed_report" title="input_delay_assigned_to_clock" column_number="1" tree="">
+                    <column_headers>
+                        <data>Issues</data>
+                    </column_headers>
+                    <row>
+                        <data>There are 0 input delays set on clock ports.</data>
+                    </row>
+                </table>
+            </table_container>
+        </row>
+        <row>
+            <data>loops</data>
+            <data>0</data>
+            <table_container>
+                <table id="loops_detailed_report" title="loops" column_number="1" tree="">
+                    <column_headers>
+                        <data>Issues</data>
+                    </column_headers>
+                    <row>
+                        <data>There are 0 combinational loops in the design.</data>
+                    </row>
+                </table>
+            </table_container>
+        </row>
+        <row>
+            <data>latch_loops</data>
+            <data>0</data>
+            <table_container>
+                <table id="latch loops_detailed_report" title="latch_loops" column_number="1" tree="">
+                    <column_headers>
+                        <data>Issues</data>
+                    </column_headers>
+                    <row>
+                        <data>There are 0 latch loops in the design.</data>
+                    </row>
+                </table>
+            </table_container>
+        </row>
+        <row>
+            <data>latchs</data>
+            <data>0</data>
+            <table_container>
+                <table id="latchs_detailed_report" title="latchs" column_number="1" tree="">
+                    <column_headers>
+                        <data>Issues</data>
+                    </column_headers>
+                    <row>
+                        <data>There are 0 latchs in the design.</data>
+                    </row>
+                </table>
+            </table_container>
+        </row>
+    </table>
+    <table id="synthesize_report_timing_clock_summary" title="Clock Summary" column_number="10" tree="">
+        <column_headers>
+            <data>Clock Name</data>
+            <data>Type</data>
+            <data>Period</data>
+            <data>Frequency</data>
+            <data>Rise</data>
+            <data>Fall</data>
+            <data>Clock Load</data>
+            <data>Non-clock Load</data>
+            <data>Source</data>
+            <data>Targets</data>
+        </column_headers>
+        <row>
+            <data>test|sys_clk</data>
+            <data>Declared</data>
+            <data>1000.0000</data>
+            <data>1.0000MHz</data>
+            <data>0.0000</data>
+            <data>500.0000</data>
+            <data>0</data>
+            <data>0</data>
+            <data/>
+            <data>{ sys_clk }</data>
+        </row>
+    </table>
+    <table id="synthesize_report_clock_network" title="Clock Network" column_number="1" tree="">
+        <column_headers/>
+        <row>
+            <data>test|sys_clk (1.00MHZ) (drive 0 loads) (min_rise, max_rise, min_fall, max_fall)</data>
+        </row>
+    </table>
+    <table id="synthesize_resource_usage" title="GTP Usage" column_number="2">
+        <column_headers>
+            <data>GTP Name</data>
+            <data>Usage</data>
+        </column_headers>
+        <comment>
+            <data>
+Total LUTs: 0 of 17536 (0.00%)
+	LUTs as dram: 0 of 4440 (0.00%)
+	LUTs as logic: 0
+Total Registers: 0 of 26304 (0.00%)
+Total Latches: 0
+
+DRM18K:
+Total DRM18K = 0.0 of 48 (0.00%)
+
+APMs:
+Total APMs = 0.00 of 30 (0.00%)
+
+Total I/O ports = 1 of 240 (0.42%)
+</data>
+        </comment>
+        <row>
+            <data>GTP_GRS                      </data>
+            <data>1</data>
+        </row>
+        <row>
+            <data>GTP_OUTBUF                 </data>
+            <data>1</data>
+        </row>
+    </table>
+    <table id="synthesize_constraint_files" title="Constraint Files Read" column_number="2">
+        <column_headers>
+            <data>File Name</data>
+            <data>File Type</data>
+        </column_headers>
+        <row>
+            <data>D:/00_LAL/01_Project/03_Logic/04_test/test.fdc</data>
+            <data>fdc</data>
+        </row>
+    </table>
+    <table id="synthesize_runtime" title="Synthesize Runtime &amp; Memory" column_number="7">
+        <column_headers>
+            <data>Cpu Time</data>
+            <data>Process Cpu Time</data>
+            <data>Real Time</data>
+            <data>Peak Memory (MB)</data>
+            <data>Operation System</data>
+            <data>CPU</data>
+            <data>RAM(GB)</data>
+        </column_headers>
+        <row>
+            <data>0h:0m:2s</data>
+            <data>0h:0m:2s</data>
+            <data>0h:0m:3s</data>
+            <data>225</data>
+            <data>WINDOWS 10 x86_64</data>
+            <data>Unknown</data>
+            <data>24</data>
+        </row>
+    </table>
+    <table id="synthesize_messages" title="Synthesize Messages" column_number="1">
+        <column_headers/>
+        <row>
+            <data message="6">ConstraintEditor-2002: [D:/00_LAL/01_Project/03_Logic/04_test/test.fdc(line number: 19)] | Port uart_rx has been placed at location B7, whose type is share pin.</data>
+        </row>
+        <row>
+            <data message="6">SDC-2025: Clock source 'n:sys_clk' need a clock constraint, please use 'create_clock' or 'create_generate_clock' to generate.</data>
+        </row>
+        <row>
+            <data message="4">Encoding type of FSM 'cur_tx_fsm_fsm[2:0]' is: onehot.</data>
+        </row>
+        <row>
+            <data message="4">Encoding table of FSM 'cur_tx_fsm_fsm[2:0]':</data>
+        </row>
+        <row>
+            <data message="4">from  u_uart_master/cur_tx_fsm[2] u_uart_master/cur_tx_fsm[1] u_uart_master/cur_tx_fsm[0]</data>
+        </row>
+        <row>
+            <data message="4">to  u_uart_master/cur_tx_fsm_reg[4] u_uart_master/cur_tx_fsm_reg[3] u_uart_master/cur_tx_fsm_reg[2] u_uart_master/cur_tx_fsm_reg[1] u_uart_master/cur_tx_fsm_reg[0]</data>
+        </row>
+        <row>
+            <data message="4">000 =&gt; 00001</data>
+        </row>
+        <row>
+            <data message="4">001 =&gt; 00010</data>
+        </row>
+        <row>
+            <data message="4">010 =&gt; 00100</data>
+        </row>
+        <row>
+            <data message="4">011 =&gt; 01000</data>
+        </row>
+        <row>
+            <data message="4">100 =&gt; 10000</data>
+        </row>
+        <row>
+            <data message="4">Encoding type of FSM 'cur_rx_fsm_fsm[2:0]' is: onehot.</data>
+        </row>
+        <row>
+            <data message="4">Encoding table of FSM 'cur_rx_fsm_fsm[2:0]':</data>
+        </row>
+        <row>
+            <data message="4">from  u_uart_slave/cur_rx_fsm[2] u_uart_slave/cur_rx_fsm[1] u_uart_slave/cur_rx_fsm[0]</data>
+        </row>
+        <row>
+            <data message="4">to  u_uart_slave/cur_rx_fsm_reg[4] u_uart_slave/cur_rx_fsm_reg[3] u_uart_slave/cur_rx_fsm_reg[2] u_uart_slave/cur_rx_fsm_reg[1] u_uart_slave/cur_rx_fsm_reg[0]</data>
+        </row>
+        <row>
+            <data message="4">000 =&gt; 00001</data>
+        </row>
+        <row>
+            <data message="4">001 =&gt; 00010</data>
+        </row>
+        <row>
+            <data message="4">010 =&gt; 00100</data>
+        </row>
+        <row>
+            <data message="4">011 =&gt; 01000</data>
+        </row>
+        <row>
+            <data message="4">100 =&gt; 10000</data>
+        </row>
+        <row>
+            <data message="4">Constant propagation done on u_uart_master/N192 (bmsREDOR).</data>
+        </row>
+        <row>
+            <data message="4">Constant propagation done on u_uart_slave/N160 (bmsREDOR).</data>
+        </row>
+        <row>
+            <data message="4">Constant propagation done on u_uart_slave/cur_rx_fsm_fsm[2:0]_3 (bmsREDOR).</data>
+        </row>
+        <row>
+            <data message="4">Constant propagation done on u_uart_slave/cur_rx_fsm_fsm[2:0]_8 (bmsREDOR).</data>
+        </row>
+        <row>
+            <data message="4">Constant propagation done on u_uart_master/N6 (bmsREDOR).</data>
+        </row>
+        <row>
+            <data message="4">Constant propagation done on u_uart_master/N163 (bmsREDOR).</data>
+        </row>
+        <row>
+            <data message="4">Constant propagation done on u_uart_master/N117 (bmsWIDEINV).</data>
+        </row>
+        <row>
+            <data message="4">Constant propagation done on u_uart_master/N118 (bmsWIDEMUX).</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFCPE inst u_uart_master/baud_tick_half_tx that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="4">Constant propagation done on u_uart_master/baud_tick_half_tx (bmsWIDEDFFCPE).</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFCPE inst u_uart_master/cnt_divisor_tx[15:0] at 0 that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFCPE inst u_uart_master/cnt_divisor_tx[15:0] at 1 that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFCPE inst u_uart_master/cnt_divisor_tx[15:0] at 2 that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFCPE inst u_uart_master/cnt_divisor_tx[15:0] at 3 that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFCPE inst u_uart_master/cnt_divisor_tx[15:0] at 4 that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFCPE inst u_uart_master/cnt_divisor_tx[15:0] at 5 that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFCPE inst u_uart_master/cnt_divisor_tx[15:0] at 6 that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFCPE inst u_uart_master/cnt_divisor_tx[15:0] at 7 that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFCPE inst u_uart_master/cnt_divisor_tx[15:0] at 8 that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFCPE inst u_uart_master/cnt_divisor_tx[15:0] at 9 that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFCPE inst u_uart_master/cnt_divisor_tx[15:0] at 10 that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFCPE inst u_uart_master/cnt_divisor_tx[15:0] at 11 that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFCPE inst u_uart_master/cnt_divisor_tx[15:0] at 12 that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFCPE inst u_uart_master/cnt_divisor_tx[15:0] at 13 that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFCPE inst u_uart_master/cnt_divisor_tx[15:0] at 14 that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFCPE inst u_uart_master/cnt_divisor_tx[15:0] at 15 that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="4">Constant propagation done on u_uart_master/cnt_divisor_tx[15:0] (bmsWIDEDFFCPE).</data>
+        </row>
+        <row>
+            <data message="5">pmux inst 'u_uart_master/N157' has no active select, tie output to 0</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFCPE inst u_uart_master/uart_tx that is stuck at constant 1.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFPATCE inst u_uart_master/cur_tx_fsm_reg at 2 that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFPATCE inst u_uart_master/cur_tx_fsm_reg at 4 that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFCPE inst u_uart_master/tx_data_cnt[3:0] at 0 that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFCPE inst u_uart_master/tx_data_cnt[3:0] at 1 that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFCPE inst u_uart_master/tx_data_cnt[3:0] at 2 that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFCPE inst u_uart_master/tx_data_cnt[3:0] at 3 that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'u_uart_slave/baud_tick_half' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'u_uart_slave/rx_data[7:0]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'u_uart_slave/rx_data_buff[7:0]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'u_uart_slave/uart_rx_dly[2:0]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'u_uart_slave/cur_rx_fsm_reg' of 'bmsWIDEDFFPATCE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'u_uart_slave/cnt_divisor[15:0]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'u_uart_slave/rx_cnt[3:0]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'u_uart_master/cur_tx_fsm_reg' of 'bmsWIDEDFFPATCE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'u_uart_master/tx_tri' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="6">STA-3009: The clock test|sys_clk is not connected to any clock endpoints,it will be treated as a normal port or pin.</data>
+        </row>
+        <row>
+            <data message="5">Timing-4087: Port 'uart_tx' is not constrained, it is treated as combinational output.</data>
+        </row>
+    </table>
+    <general_container id="synthesize_settings">
+        <table_container>
+            <table id="synthesize_settings" title="Synthesize Settings" column_number="2">
+                <column_headers>
+                    <data>Name</data>
+                    <data>Value</data>
+                </column_headers>
+                <row>
+                    <data>Part</data>
+                    <data>PGL22G-6MBG324</data>
+                </row>
+                <row>
+                    <data>Top Module</data>
+                    <data>test</data>
+                </row>
+            </table>
+        </table_container>
+        <general_container align="3">
+            <table_container>
+                <data>Option</data>
+                <table id="" title="" column_number="2">
+                    <column_headers>
+                        <data>Name</data>
+                        <data>Value</data>
+                    </column_headers>
+                    <row>
+                        <data>Fanout Guide</data>
+                        <data>10000</data>
+                    </row>
+                    <row>
+                        <data>Disable I/O Insertion</data>
+                        <data>false</data>
+                    </row>
+                    <row>
+                        <data>Enable Advanced LUT Combining</data>
+                        <data>true</data>
+                    </row>
+                    <row>
+                        <data>Automatic Read/Write Check Insertion for RAM</data>
+                        <data>false</data>
+                    </row>
+                    <row>
+                        <data>Resource Sharing</data>
+                        <data>true</data>
+                    </row>
+                    <row>
+                        <data>Pipelining</data>
+                        <data>true</data>
+                    </row>
+                    <row>
+                        <data>Retiming</data>
+                        <data>false</data>
+                    </row>
+                    <row>
+                        <data>Minimum Control-set Size</data>
+                        <data>2</data>
+                    </row>
+                </table>
+            </table_container>
+            <table_container>
+                <data>Timing Report</data>
+                <table id="" title="" column_number="2">
+                    <column_headers>
+                        <data>Name</data>
+                        <data>Value</data>
+                    </column_headers>
+                    <row>
+                        <data>Total Number of Paths (-max_path)</data>
+                        <data>3</data>
+                    </row>
+                    <row>
+                        <data>Number of Paths per Endpoint (-nworst)</data>
+                        <data>1</data>
+                    </row>
+                    <row>
+                        <data>Report Exception</data>
+                        <data>true</data>
+                    </row>
+                </table>
+            </table_container>
+            <table_container>
+                <data>Constraints</data>
+                <table id="" title="" column_number="2">
+                    <column_headers>
+                        <data>Name</data>
+                        <data>Value</data>
+                    </column_headers>
+                    <row>
+                        <data>Frequency (MHz)</data>
+                        <data>1</data>
+                    </row>
+                    <row>
+                        <data>Use Clock Period for Unconstrained IO</data>
+                        <data>false</data>
+                    </row>
+                </table>
+            </table_container>
+        </general_container>
+    </general_container>
+</tables>

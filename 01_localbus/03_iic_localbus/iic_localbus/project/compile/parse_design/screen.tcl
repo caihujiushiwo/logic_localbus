@@ -1,0 +1,1 @@
+.rtl_screen -top_module {test} -include_path {<D:/00_LAL/01_Project/03_Logic/03_iic_localbus/iic_localbus/project>} -design_files {<D:/00_LAL/01_Project/03_Logic/04_test/src/test.v|work><D:/00_LAL/01_Project/03_Logic/04_test/src/uart_master.v|work><D:/00_LAL/01_Project/03_Logic/04_test/src/uart_slave.v|work>}

@@ -1,0 +1,1 @@
+.rtl_screen -top_module {uart_test} -include_path {<D:/00_LAL/01_Project/03_Logic/02_uart_test>} -design_files {<D:/00_LAL/01_Project/03_Logic/02_uart_test/src/rtl/uart_test.v|work>}

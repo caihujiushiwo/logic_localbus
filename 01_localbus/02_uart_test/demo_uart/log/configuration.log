@@ -1,0 +1,1059 @@
+[Info] [2026-4-28 21:56:21] /***************************Start Configuration***************************/
+[Info] [2026-4-28 21:56:21] Path: C:/pango/PDS_2022.2-SP4.2-ads/bin
+[Info] [2026-4-28 21:56:21] Version: 132111
+[Info] [2026-4-28 21:56:22] Current Path: D:/00_LAL/01_Project/03_Logic/01_cib_test/demo_uart
+[Info] [2026-4-28 21:56:22] PDS Dir Path: D:/00_LAL/01_Project/03_Logic/01_cib_test/demo_uart
+[Debug] [2026-4-28 21:56:26] begin to add pango device by bitstream file.
+[Info] [2026-4-28 21:56:28] set OpenLastPath: D:/00_LAL/01_Project/03_Logic/01_cib_test/demo_uart/generate_bitstream/demo_uart.sbit
+[Debug] [2026-4-28 21:56:28] begin to get device info from CFG file...
+[Debug] [2026-4-28 21:56:28] end to get device info from CFG file...
+[Info] [2026-4-28 21:56:28] Loading file done : D:/00_LAL/01_Project/03_Logic/01_cib_test/demo_uart/generate_bitstream/demo_uart.sbit
+[Info] [2026-4-28 21:56:28] Added device successfully : Logos-PGL22G
+[Debug] [2026-4-28 21:56:28] Begin to update graphic item and tree item ...
+[Debug] [2026-4-28 21:56:28] End to update graphic item and tree item ...
+[Debug] [2026-4-28 21:56:28] end to add pango device by bitstream file.
+[Info] [2026-4-28 21:56:40] Configuration is not connect with server. connect first then scan chain.
+[Debug] [2026-4-28 21:56:40] Client Local host name:lal
+[Debug] [2026-4-28 21:56:40] Client Local Address:198.18.0.1
+[Debug] [2026-4-28 21:56:40] Client Local Address:192.168.1.5
+[Debug] [2026-4-28 21:56:40] Server Address:127.0.0.1, Port:65420
+[Info] [2026-4-28 21:56:41] Connect OK, Server: 127.0.0.1  Port: 65420
+[Debug] [2026-4-28 21:56:41] Finish.
+[Info] [2026-4-28 21:56:41] Connect server succeeded
+[Debug] [2026-4-28 21:56:41] Send RPC:1
+[Debug] [2026-4-28 21:56:41] Send cmd [check version information:40004] OK
+[Debug] [2026-4-28 21:56:41] Send RPC:2
+[Debug] [2026-4-28 21:56:41] Send cmd [get_cable_paras:40010] OK
+[Debug] [2026-4-28 21:56:41] Begin to send initialize chain cmd...
+[Debug] [2026-4-28 21:56:41] Send RPC:3
+[Debug] [2026-4-28 21:56:41] Send cmd [Open config cable:20001] OK
+[Debug] [2026-4-28 21:56:41] End to send initialize chain cmd.
+[Debug] [2026-4-28 21:56:41] COMMAND[check version information] execute successfully, takes 0.2 secs.
+[Debug] [2026-4-28 21:56:42] COMMAND[get_cable_paras] execute successfully, takes 1.1 secs.
+[Error] [2026-4-28 21:56:43] fail to exec Open config cable cmd...
+[Debug] [2026-4-28 21:56:57] Send RPC:4
+[Debug] [2026-4-28 21:56:57] Send cmd [set_cable_paras:40011] OK
+[Debug] [2026-4-28 21:56:57] COMMAND[set_cable_paras] execute successfully, takes 0.6 secs.
+[Debug] [2026-4-28 21:56:59] Begin to send initialize chain cmd...
+[Debug] [2026-4-28 21:56:59] Send RPC:5
+[Debug] [2026-4-28 21:56:59] Send cmd [Open config cable:20001] OK
+[Debug] [2026-4-28 21:56:59] End to send initialize chain cmd.
+[Error] [2026-4-28 21:57:00] fail to exec Open config cable cmd...
+[Info] [2026-4-28 22:04:34] /***************************End Configration***************************/
+[Info] [2026-4-28 22:11:51] /***************************Start Configuration***************************/
+[Info] [2026-4-28 22:11:51] Path: C:/pango/PDS_2022.2-SP4.2-ads/bin
+[Info] [2026-4-28 22:11:51] Version: 132111
+[Info] [2026-4-28 22:11:53] Current Path: D:/00_LAL/01_Project/03_Logic/01_cib_test/demo_uart
+[Info] [2026-4-28 22:11:53] PDS Dir Path: D:/00_LAL/01_Project/03_Logic/01_cib_test/demo_uart
+[Info] [2026-4-28 22:13:35] /***************************Start Configuration***************************/
+[Info] [2026-4-28 22:13:35] Path: C:/pango/PDS_2022.2-SP4.2-ads/bin
+[Info] [2026-4-28 22:13:35] Version: 132111
+[Info] [2026-4-28 22:13:36] Current Path: D:/00_LAL/01_Project/03_Logic/01_cib_test/demo_uart
+[Info] [2026-4-28 22:13:36] PDS Dir Path: D:/00_LAL/01_Project/03_Logic/01_cib_test/demo_uart
+[Debug] [2026-4-28 22:13:43] Client Local host name:lal
+[Debug] [2026-4-28 22:13:43] Client Local Address:192.168.1.5
+[Debug] [2026-4-28 22:13:43] Server Address:127.0.0.1, Port:65420
+[Info] [2026-4-28 22:13:44] Connect OK, Server: 127.0.0.1  Port: 65420
+[Debug] [2026-4-28 22:13:44] Finish.
+[Info] [2026-4-28 22:13:44] Connect server succeeded
+[Debug] [2026-4-28 22:13:44] Send RPC:1
+[Debug] [2026-4-28 22:13:44] Send cmd [check version information:40004] OK
+[Debug] [2026-4-28 22:13:44] Send RPC:2
+[Debug] [2026-4-28 22:13:44] Send cmd [get_cable_paras:40010] OK
+[Debug] [2026-4-28 22:13:44] COMMAND[check version information] execute successfully, takes 0.2 secs.
+[Debug] [2026-4-28 22:13:45] COMMAND[get_cable_paras] execute successfully, takes 1.1 secs.
+[Info] [2026-4-28 22:14:03] Disconnect from Server: 127.0.0.1  Port: 65420
+[Warn] [2026-4-28 22:14:03] Server is disconnected
+[Debug] [2026-4-28 22:14:03] end to connect server
+[Debug] [2026-4-28 22:14:04] Client Local host name:lal
+[Debug] [2026-4-28 22:14:04] Client Local Address:192.168.1.5
+[Debug] [2026-4-28 22:14:04] Server Address:127.0.0.1, Port:65420
+[Info] [2026-4-28 22:14:04] Connect OK, Server: 127.0.0.1  Port: 65420
+[Debug] [2026-4-28 22:14:04] Finish.
+[Info] [2026-4-28 22:14:04] Connect server succeeded
+[Debug] [2026-4-28 22:14:04] Send RPC:3
+[Debug] [2026-4-28 22:14:04] Send cmd [check version information:40004] OK
+[Debug] [2026-4-28 22:14:04] Send RPC:4
+[Debug] [2026-4-28 22:14:04] Send cmd [get_cable_paras:40010] OK
+[Debug] [2026-4-28 22:14:04] COMMAND[check version information] execute successfully, takes 0.0 secs.
+[Debug] [2026-4-28 22:14:05] COMMAND[get_cable_paras] execute successfully, takes 1.1 secs.
+[Debug] [2026-4-28 22:14:12] Send RPC:5
+[Debug] [2026-4-28 22:14:12] Send cmd [set_cable_paras:40011] OK
+[Debug] [2026-4-28 22:14:12] COMMAND[set_cable_paras] execute successfully, takes 0.6 secs.
+[Debug] [2026-4-28 22:14:13] Begin to send initialize chain cmd...
+[Debug] [2026-4-28 22:14:13] Send RPC:6
+[Debug] [2026-4-28 22:14:13] Send cmd [Open config cable:20001] OK
+[Debug] [2026-4-28 22:14:13] End to send initialize chain cmd.
+[Debug] [2026-4-28 22:14:13] begin the exec of open cable cmd...
+[Debug] [2026-4-28 22:14:13] Begin to deal with chain from server...
+[Debug] [2026-4-28 22:14:13] Begin to set user chain...
+[Debug] [2026-4-28 22:14:13] End to set user chain.
+[Debug] [2026-4-28 22:14:13] Begin to update graphic item and tree item ...
+[Debug] [2026-4-28 22:14:13] End to update graphic item and tree item ...
+[Info] [2026-4-28 22:14:15] set OpenLastPath: D:/00_LAL/01_Project/03_Logic/01_cib_test/demo_uart/generate_bitstream/demo_uart.sbit
+[Debug] [2026-4-28 22:14:15] begin to get device info from CFG file...
+[Debug] [2026-4-28 22:14:15] end to get device info from CFG file...
+[Debug] [2026-4-28 22:14:15] Begin to update graphic item and tree item ...
+[Debug] [2026-4-28 22:14:15] End to update graphic item and tree item ...
+[Debug] [2026-4-28 22:14:15] Begin to update graphic item and tree item ...
+[Debug] [2026-4-28 22:14:15] End to update graphic item and tree item ...
+[Debug] [2026-4-28 22:14:15] End to deal wiht chain from server.
+[Debug] [2026-4-28 22:14:15] end the exec of open cable cmd.
+[Debug] [2026-4-28 22:14:15] COMMAND[Open config cable] execute successfully, takes 1.8 secs.
+[Debug] [2026-4-28 22:14:41] Begin to send reset fpga cmd...
+[Debug] [2026-4-28 22:14:41] Send RPC:7
+[Debug] [2026-4-28 22:14:41] Send cmd [Reset FPGA:20025] OK
+[Debug] [2026-4-28 22:14:41] End to send reset fpga cmd.
+[Debug] [2026-4-28 22:14:41] COMMAND[Reset FPGA] execute successfully, takes 0.4 secs.
+[Debug] [2026-4-28 22:15:52] Begin to send programming cmd...
+[Debug] [2026-4-28 22:15:52] Send RPC:8
+[Debug] [2026-4-28 22:15:52] Begin to send program data.
+[Debug] [2026-4-28 22:15:52] End to send program data.
+[Debug] [2026-4-28 22:15:52] Send cmd [Program:20002] OK
+[Debug] [2026-4-28 22:15:52] The value of Progress is 6
+[Debug] [2026-4-28 22:15:52] The value of Progress is 10
+[Debug] [2026-4-28 22:15:52] The value of Progress is 15
+[Debug] [2026-4-28 22:15:52] The value of Progress is 20
+[Debug] [2026-4-28 22:15:52] The value of Progress is 25
+[Debug] [2026-4-28 22:15:52] The value of Progress is 30
+[Debug] [2026-4-28 22:15:52] The value of Progress is 35
+[Debug] [2026-4-28 22:15:52] The value of Progress is 40
+[Debug] [2026-4-28 22:15:52] The value of Progress is 45
+[Debug] [2026-4-28 22:15:52] The value of Progress is 50
+[Debug] [2026-4-28 22:15:52] The value of Progress is 55
+[Debug] [2026-4-28 22:15:52] The value of Progress is 60
+[Debug] [2026-4-28 22:15:52] The value of Progress is 65
+[Debug] [2026-4-28 22:15:52] The value of Progress is 70
+[Debug] [2026-4-28 22:15:53] The value of Progress is 75
+[Debug] [2026-4-28 22:15:53] The value of Progress is 80
+[Debug] [2026-4-28 22:15:53] The value of Progress is 85
+[Debug] [2026-4-28 22:15:53] The value of Progress is 90
+[Debug] [2026-4-28 22:15:53] The value of Progress is 95
+[Debug] [2026-4-28 22:15:53] The value of Progress is 100
+[Debug] [2026-4-28 22:15:53] COMMAND[Program] execute successfully, takes 0.7 secs.
+[Debug] [2026-4-28 22:15:53] End to send programming cmd.
+[Debug] [2026-4-28 22:24:47] Begin to send programming cmd...
+[Debug] [2026-4-28 22:24:47] Send RPC:9
+[Debug] [2026-4-28 22:24:47] Begin to send program data.
+[Debug] [2026-4-28 22:24:47] End to send program data.
+[Debug] [2026-4-28 22:24:47] Send cmd [Program:20002] OK
+[Debug] [2026-4-28 22:24:47] The value of Progress is 6
+[Debug] [2026-4-28 22:24:47] The value of Progress is 10
+[Debug] [2026-4-28 22:24:47] The value of Progress is 15
+[Debug] [2026-4-28 22:24:47] The value of Progress is 20
+[Debug] [2026-4-28 22:24:47] The value of Progress is 25
+[Debug] [2026-4-28 22:24:48] The value of Progress is 30
+[Debug] [2026-4-28 22:24:48] The value of Progress is 35
+[Debug] [2026-4-28 22:24:48] The value of Progress is 40
+[Debug] [2026-4-28 22:24:48] The value of Progress is 45
+[Debug] [2026-4-28 22:24:48] The value of Progress is 50
+[Debug] [2026-4-28 22:24:48] The value of Progress is 55
+[Debug] [2026-4-28 22:24:48] The value of Progress is 60
+[Debug] [2026-4-28 22:24:48] The value of Progress is 65
+[Debug] [2026-4-28 22:24:48] The value of Progress is 70
+[Debug] [2026-4-28 22:24:48] The value of Progress is 75
+[Debug] [2026-4-28 22:24:48] The value of Progress is 80
+[Debug] [2026-4-28 22:24:48] The value of Progress is 85
+[Debug] [2026-4-28 22:24:48] The value of Progress is 90
+[Debug] [2026-4-28 22:24:48] The value of Progress is 95
+[Debug] [2026-4-28 22:24:48] The value of Progress is 100
+[Debug] [2026-4-28 22:24:48] COMMAND[Program] execute successfully, takes 0.7 secs.
+[Debug] [2026-4-28 22:24:48] End to send programming cmd.
+[Info] [2026-4-28 22:24:54] /***************************End Configration***************************/
+[Info] [2026-4-28 22:24:56] /***************************Start Configuration***************************/
+[Info] [2026-4-28 22:24:56] Path: C:/pango/PDS_2022.2-SP4.2-ads/bin
+[Info] [2026-4-28 22:24:56] Version: 132111
+[Info] [2026-4-28 22:24:57] Current Path: D:/00_LAL/01_Project/03_Logic/01_cib_test/demo_uart
+[Info] [2026-4-28 22:24:57] PDS Dir Path: D:/00_LAL/01_Project/03_Logic/01_cib_test/demo_uart
+[Debug] [2026-4-28 22:25:01] Client Local host name:lal
+[Debug] [2026-4-28 22:25:01] Client Local Address:192.168.1.5
+[Debug] [2026-4-28 22:25:01] Server Address:127.0.0.1, Port:65420
+[Info] [2026-4-28 22:25:02] Connect OK, Server: 127.0.0.1  Port: 65420
+[Debug] [2026-4-28 22:25:02] Finish.
+[Info] [2026-4-28 22:25:02] Connect server succeeded
+[Debug] [2026-4-28 22:25:02] Send RPC:1
+[Debug] [2026-4-28 22:25:02] Send cmd [check version information:40004] OK
+[Debug] [2026-4-28 22:25:02] Send RPC:2
+[Debug] [2026-4-28 22:25:02] Send cmd [get_cable_paras:40010] OK
+[Debug] [2026-4-28 22:25:02] COMMAND[check version information] execute successfully, takes 0.2 secs.
+[Debug] [2026-4-28 22:25:03] COMMAND[get_cable_paras] execute successfully, takes 1.1 secs.
+[Debug] [2026-4-28 22:25:06] Send RPC:3
+[Debug] [2026-4-28 22:25:06] Send cmd [set_cable_paras:40011] OK
+[Debug] [2026-4-28 22:25:06] COMMAND[set_cable_paras] execute successfully, takes 0.6 secs.
+[Debug] [2026-4-28 22:25:07] Begin to send initialize chain cmd...
+[Debug] [2026-4-28 22:25:07] Send RPC:4
+[Debug] [2026-4-28 22:25:07] Send cmd [Open config cable:20001] OK
+[Debug] [2026-4-28 22:25:07] End to send initialize chain cmd.
+[Debug] [2026-4-28 22:25:07] begin the exec of open cable cmd...
+[Debug] [2026-4-28 22:25:07] Begin to deal with chain from server...
+[Debug] [2026-4-28 22:25:07] Begin to set user chain...
+[Debug] [2026-4-28 22:25:07] End to set user chain.
+[Debug] [2026-4-28 22:25:07] Begin to update graphic item and tree item ...
+[Debug] [2026-4-28 22:25:07] End to update graphic item and tree item ...
+[Info] [2026-4-28 22:25:10] set OpenLastPath: D:/00_LAL/01_Project/03_Logic/01_cib_test/demo_uart/generate_bitstream/demo_uart.sbit
+[Debug] [2026-4-28 22:25:10] begin to get device info from CFG file...
+[Debug] [2026-4-28 22:25:10] end to get device info from CFG file...
+[Debug] [2026-4-28 22:25:10] Begin to update graphic item and tree item ...
+[Debug] [2026-4-28 22:25:10] End to update graphic item and tree item ...
+[Debug] [2026-4-28 22:25:10] Begin to update graphic item and tree item ...
+[Debug] [2026-4-28 22:25:10] End to update graphic item and tree item ...
+[Debug] [2026-4-28 22:25:10] End to deal wiht chain from server.
+[Debug] [2026-4-28 22:25:10] end the exec of open cable cmd.
+[Debug] [2026-4-28 22:25:10] COMMAND[Open config cable] execute successfully, takes 3.4 secs.
+[Debug] [2026-4-28 22:25:12] Begin to send programming cmd...
+[Debug] [2026-4-28 22:25:12] Send RPC:5
+[Debug] [2026-4-28 22:25:12] Begin to send program data.
+[Debug] [2026-4-28 22:25:12] End to send program data.
+[Debug] [2026-4-28 22:25:12] Send cmd [Program:20002] OK
+[Debug] [2026-4-28 22:25:12] The value of Progress is 6
+[Debug] [2026-4-28 22:25:12] The value of Progress is 10
+[Debug] [2026-4-28 22:25:12] The value of Progress is 15
+[Debug] [2026-4-28 22:25:12] The value of Progress is 20
+[Debug] [2026-4-28 22:25:12] The value of Progress is 25
+[Debug] [2026-4-28 22:25:12] The value of Progress is 30
+[Debug] [2026-4-28 22:25:13] The value of Progress is 35
+[Debug] [2026-4-28 22:25:13] The value of Progress is 40
+[Debug] [2026-4-28 22:25:13] The value of Progress is 45
+[Debug] [2026-4-28 22:25:13] The value of Progress is 50
+[Debug] [2026-4-28 22:25:13] The value of Progress is 55
+[Debug] [2026-4-28 22:25:13] The value of Progress is 60
+[Debug] [2026-4-28 22:25:13] The value of Progress is 65
+[Debug] [2026-4-28 22:25:13] The value of Progress is 70
+[Debug] [2026-4-28 22:25:13] The value of Progress is 75
+[Debug] [2026-4-28 22:25:13] The value of Progress is 80
+[Debug] [2026-4-28 22:25:13] The value of Progress is 85
+[Debug] [2026-4-28 22:25:13] The value of Progress is 90
+[Debug] [2026-4-28 22:25:13] The value of Progress is 95
+[Debug] [2026-4-28 22:25:13] The value of Progress is 100
+[Debug] [2026-4-28 22:25:13] COMMAND[Program] execute successfully, takes 1.2 secs.
+[Debug] [2026-4-28 22:25:13] End to send programming cmd.
+[Info] [2026-4-28 22:32:51] /***************************End Configration***************************/
+[Info] [2026-4-28 22:38:53] /***************************Start Configuration***************************/
+[Info] [2026-4-28 22:38:53] Path: C:/pango/PDS_2022.2-SP4.2-ads/bin
+[Info] [2026-4-28 22:38:53] Version: 132111
+[Info] [2026-4-28 22:38:54] Current Path: D:/00_LAL/01_Project/03_Logic/01_cib_test/demo_uart
+[Info] [2026-4-28 22:38:54] PDS Dir Path: D:/00_LAL/01_Project/03_Logic/01_cib_test/demo_uart
+[Debug] [2026-4-28 22:38:57] Client Local host name:lal
+[Debug] [2026-4-28 22:38:57] Client Local Address:192.168.1.5
+[Debug] [2026-4-28 22:38:57] Server Address:127.0.0.1, Port:65420
+[Info] [2026-4-28 22:38:58] Connect OK, Server: 127.0.0.1  Port: 65420
+[Debug] [2026-4-28 22:38:58] Finish.
+[Info] [2026-4-28 22:38:58] Connect server succeeded
+[Debug] [2026-4-28 22:38:58] Send RPC:1
+[Debug] [2026-4-28 22:38:58] Send cmd [check version information:40004] OK
+[Debug] [2026-4-28 22:38:58] Send RPC:2
+[Debug] [2026-4-28 22:38:58] Send cmd [get_cable_paras:40010] OK
+[Debug] [2026-4-28 22:38:58] COMMAND[check version information] execute successfully, takes 0.2 secs.
+[Debug] [2026-4-28 22:38:59] COMMAND[get_cable_paras] execute successfully, takes 1.1 secs.
+[Debug] [2026-4-28 22:39:03] Send RPC:3
+[Debug] [2026-4-28 22:39:03] Send cmd [set_cable_paras:40011] OK
+[Debug] [2026-4-28 22:39:03] COMMAND[set_cable_paras] execute successfully, takes 0.6 secs.
+[Debug] [2026-4-28 22:39:04] Begin to send initialize chain cmd...
+[Debug] [2026-4-28 22:39:04] Send RPC:4
+[Debug] [2026-4-28 22:39:04] Send cmd [Open config cable:20001] OK
+[Debug] [2026-4-28 22:39:04] End to send initialize chain cmd.
+[Debug] [2026-4-28 22:39:05] begin the exec of open cable cmd...
+[Debug] [2026-4-28 22:39:05] Begin to deal with chain from server...
+[Debug] [2026-4-28 22:39:05] Begin to set user chain...
+[Debug] [2026-4-28 22:39:05] End to set user chain.
+[Debug] [2026-4-28 22:39:05] Begin to update graphic item and tree item ...
+[Debug] [2026-4-28 22:39:05] End to update graphic item and tree item ...
+[Info] [2026-4-28 22:39:06] set OpenLastPath: D:/00_LAL/01_Project/03_Logic/01_cib_test/demo_uart/generate_bitstream/demo_uart.sbit
+[Debug] [2026-4-28 22:39:06] begin to get device info from CFG file...
+[Debug] [2026-4-28 22:39:06] end to get device info from CFG file...
+[Debug] [2026-4-28 22:39:06] Begin to update graphic item and tree item ...
+[Debug] [2026-4-28 22:39:06] End to update graphic item and tree item ...
+[Debug] [2026-4-28 22:39:06] Begin to update graphic item and tree item ...
+[Debug] [2026-4-28 22:39:06] End to update graphic item and tree item ...
+[Debug] [2026-4-28 22:39:06] End to deal wiht chain from server.
+[Debug] [2026-4-28 22:39:06] end the exec of open cable cmd.
+[Debug] [2026-4-28 22:39:06] COMMAND[Open config cable] execute successfully, takes 1.7 secs.
+[Debug] [2026-4-28 22:39:08] Begin to send programming cmd...
+[Debug] [2026-4-28 22:39:08] Send RPC:5
+[Debug] [2026-4-28 22:39:08] Begin to send program data.
+[Debug] [2026-4-28 22:39:08] End to send program data.
+[Debug] [2026-4-28 22:39:08] Send cmd [Program:20002] OK
+[Debug] [2026-4-28 22:39:08] The value of Progress is 6
+[Debug] [2026-4-28 22:39:08] The value of Progress is 10
+[Debug] [2026-4-28 22:39:08] The value of Progress is 15
+[Debug] [2026-4-28 22:39:08] The value of Progress is 20
+[Debug] [2026-4-28 22:39:08] The value of Progress is 25
+[Debug] [2026-4-28 22:39:08] The value of Progress is 30
+[Debug] [2026-4-28 22:39:08] The value of Progress is 35
+[Debug] [2026-4-28 22:39:08] The value of Progress is 40
+[Debug] [2026-4-28 22:39:08] The value of Progress is 45
+[Debug] [2026-4-28 22:39:08] The value of Progress is 50
+[Debug] [2026-4-28 22:39:08] The value of Progress is 55
+[Debug] [2026-4-28 22:39:08] The value of Progress is 60
+[Debug] [2026-4-28 22:39:08] The value of Progress is 65
+[Debug] [2026-4-28 22:39:09] The value of Progress is 70
+[Debug] [2026-4-28 22:39:09] The value of Progress is 75
+[Debug] [2026-4-28 22:39:09] The value of Progress is 80
+[Debug] [2026-4-28 22:39:09] The value of Progress is 85
+[Debug] [2026-4-28 22:39:09] The value of Progress is 90
+[Debug] [2026-4-28 22:39:09] The value of Progress is 95
+[Debug] [2026-4-28 22:39:09] The value of Progress is 100
+[Debug] [2026-4-28 22:39:09] COMMAND[Program] execute successfully, takes 1.2 secs.
+[Debug] [2026-4-28 22:39:09] End to send programming cmd.
+[Info] [2026-4-28 22:52:33] /***************************End Configration***************************/
+[Info] [2026-5-10 23:02:47] /***************************Start Configuration***************************/
+[Info] [2026-5-10 23:02:47] Path: C:/pango/PDS_2022.2-SP4.2-ads/bin
+[Info] [2026-5-10 23:02:47] Version: 132111
+[Info] [2026-5-10 23:02:48] Current Path: D:/00_LAL/01_Project/03_Logic/01_cib_test/demo_uart
+[Info] [2026-5-10 23:02:48] PDS Dir Path: D:/00_LAL/01_Project/03_Logic/01_cib_test/demo_uart
+[Debug] [2026-5-10 23:02:53] Client Local host name:lal
+[Debug] [2026-5-10 23:02:53] Client Local Address:192.168.1.8
+[Debug] [2026-5-10 23:02:53] Server Address:127.0.0.1, Port:65420
+[Info] [2026-5-10 23:02:53] Connect OK, Server: 127.0.0.1  Port: 65420
+[Debug] [2026-5-10 23:02:53] Finish.
+[Info] [2026-5-10 23:02:53] Connect server succeeded
+[Debug] [2026-5-10 23:02:53] Send RPC:1
+[Debug] [2026-5-10 23:02:53] Send cmd [check version information:40004] OK
+[Debug] [2026-5-10 23:02:54] Send RPC:2
+[Debug] [2026-5-10 23:02:54] Send cmd [get_cable_paras:40010] OK
+[Debug] [2026-5-10 23:02:54] COMMAND[check version information] execute successfully, takes 0.2 secs.
+[Debug] [2026-5-10 23:02:55] COMMAND[get_cable_paras] execute successfully, takes 1.1 secs.
+[Debug] [2026-5-10 23:02:58] Send RPC:3
+[Debug] [2026-5-10 23:02:58] Send cmd [set_cable_paras:40011] OK
+[Debug] [2026-5-10 23:02:59] COMMAND[set_cable_paras] execute successfully, takes 0.6 secs.
+[Debug] [2026-5-10 23:03:00] Begin to send initialize chain cmd...
+[Debug] [2026-5-10 23:03:00] Send RPC:4
+[Debug] [2026-5-10 23:03:00] Send cmd [Open config cable:20001] OK
+[Debug] [2026-5-10 23:03:00] End to send initialize chain cmd.
+[Error] [2026-5-10 23:03:01] fail to exec Open config cable cmd...
+[Debug] [2026-5-10 23:03:05] Send RPC:5
+[Debug] [2026-5-10 23:03:05] Send cmd [set_cable_paras:40011] OK
+[Debug] [2026-5-10 23:03:06] COMMAND[set_cable_paras] execute successfully, takes 0.6 secs.
+[Info] [2026-5-10 23:03:10] Disconnect from Server: 127.0.0.1  Port: 65420
+[Warn] [2026-5-10 23:03:10] Server is disconnected
+[Debug] [2026-5-10 23:03:10] end to connect server
+[Debug] [2026-5-10 23:03:11] Client Local host name:lal
+[Debug] [2026-5-10 23:03:11] Client Local Address:192.168.1.8
+[Debug] [2026-5-10 23:03:11] Server Address:127.0.0.1, Port:65420
+[Info] [2026-5-10 23:03:12] Connect OK, Server: 127.0.0.1  Port: 65420
+[Debug] [2026-5-10 23:03:12] Finish.
+[Info] [2026-5-10 23:03:12] Connect server succeeded
+[Debug] [2026-5-10 23:03:12] Send RPC:6
+[Debug] [2026-5-10 23:03:12] Send cmd [check version information:40004] OK
+[Debug] [2026-5-10 23:03:12] Send RPC:7
+[Debug] [2026-5-10 23:03:12] Send cmd [get_cable_paras:40010] OK
+[Debug] [2026-5-10 23:03:12] COMMAND[check version information] execute successfully, takes 0.0 secs.
+[Debug] [2026-5-10 23:03:13] COMMAND[get_cable_paras] execute successfully, takes 1.1 secs.
+[Info] [2026-5-10 23:03:21] Disconnect from Server: 127.0.0.1  Port: 65420
+[Warn] [2026-5-10 23:03:21] Server is disconnected
+[Debug] [2026-5-10 23:03:21] end to connect server
+[Debug] [2026-5-10 23:03:22] Client Local host name:lal
+[Debug] [2026-5-10 23:03:22] Client Local Address:192.168.1.8
+[Debug] [2026-5-10 23:03:22] Server Address:127.0.0.1, Port:65420
+[Info] [2026-5-10 23:03:22] Connect OK, Server: 127.0.0.1  Port: 65420
+[Debug] [2026-5-10 23:03:22] Finish.
+[Info] [2026-5-10 23:03:22] Connect server succeeded
+[Debug] [2026-5-10 23:03:22] Send RPC:8
+[Debug] [2026-5-10 23:03:22] Send cmd [check version information:40004] OK
+[Debug] [2026-5-10 23:03:22] Send RPC:9
+[Debug] [2026-5-10 23:03:22] Send cmd [get_cable_paras:40010] OK
+[Debug] [2026-5-10 23:03:22] COMMAND[check version information] execute successfully, takes 0.0 secs.
+[Debug] [2026-5-10 23:03:25] COMMAND[get_cable_paras] execute successfully, takes 3.2 secs.
+[Debug] [2026-5-10 23:03:34] Send RPC:10
+[Debug] [2026-5-10 23:03:34] Send cmd [set_cable_paras:40011] OK
+[Debug] [2026-5-10 23:03:34] COMMAND[set_cable_paras] execute successfully, takes 0.6 secs.
+[Debug] [2026-5-10 23:03:35] Begin to send initialize chain cmd...
+[Debug] [2026-5-10 23:03:35] Send RPC:11
+[Debug] [2026-5-10 23:03:35] Send cmd [Open config cable:20001] OK
+[Debug] [2026-5-10 23:03:35] End to send initialize chain cmd.
+[Debug] [2026-5-10 23:03:40] begin the exec of open cable cmd...
+[Debug] [2026-5-10 23:03:40] Begin to deal with chain from server...
+[Debug] [2026-5-10 23:03:40] Begin to set user chain...
+[Debug] [2026-5-10 23:03:40] End to set user chain.
+[Debug] [2026-5-10 23:03:40] Begin to update graphic item and tree item ...
+[Debug] [2026-5-10 23:03:40] End to update graphic item and tree item ...
+[Info] [2026-5-10 23:03:42] set OpenLastPath: D:/00_LAL/01_Project/03_Logic/01_cib_test/demo_uart/generate_bitstream/demo_uart.sbit
+[Debug] [2026-5-10 23:03:42] begin to get device info from CFG file...
+[Debug] [2026-5-10 23:03:42] end to get device info from CFG file...
+[Debug] [2026-5-10 23:03:42] Begin to update graphic item and tree item ...
+[Debug] [2026-5-10 23:03:42] End to update graphic item and tree item ...
+[Debug] [2026-5-10 23:03:42] Begin to update graphic item and tree item ...
+[Debug] [2026-5-10 23:03:42] End to update graphic item and tree item ...
+[Debug] [2026-5-10 23:03:42] End to deal wiht chain from server.
+[Debug] [2026-5-10 23:03:42] end the exec of open cable cmd.
+[Debug] [2026-5-10 23:03:42] COMMAND[Open config cable] execute successfully, takes 7.6 secs.
+[Debug] [2026-5-10 23:03:45] Begin to send programming cmd...
+[Debug] [2026-5-10 23:03:45] Send RPC:12
+[Debug] [2026-5-10 23:03:45] Begin to send program data.
+[Debug] [2026-5-10 23:03:45] End to send program data.
+[Debug] [2026-5-10 23:03:45] Send cmd [Program:20002] OK
+[Debug] [2026-5-10 23:03:52] Begin to send abort process cmd.
+[Debug] [2026-5-10 23:03:52] Begin to flush aborting cmd. 
+[Debug] [2026-5-10 23:03:52] End to flush aborting cmd. 
+[Debug] [2026-5-10 23:03:52] End to send abort process cmd.
+[Debug] [2026-5-10 23:03:52] End to send programming cmd.
+[Debug] [2026-5-10 23:04:02] Send RPC:13
+[Debug] [2026-5-10 23:04:02] Send cmd [set_cable_paras:40011] OK
+[Debug] [2026-5-10 23:04:03] Begin to send initialize chain cmd...
+[Debug] [2026-5-10 23:04:03] Send RPC:14
+[Debug] [2026-5-10 23:04:03] Send cmd [Open config cable:20001] OK
+[Debug] [2026-5-10 23:04:03] End to send initialize chain cmd.
+[Debug] [2026-5-10 23:04:07] Begin to send programming cmd...
+[Debug] [2026-5-10 23:04:07] Send RPC:15
+[Debug] [2026-5-10 23:04:07] Begin to send program data.
+[Debug] [2026-5-10 23:04:07] End to send program data.
+[Debug] [2026-5-10 23:04:07] Send cmd [Program:20002] OK
+[Debug] [2026-5-10 23:04:08] Begin to send abort process cmd.
+[Debug] [2026-5-10 23:04:08] Begin to flush aborting cmd. 
+[Debug] [2026-5-10 23:04:08] End to flush aborting cmd. 
+[Debug] [2026-5-10 23:04:08] End to send abort process cmd.
+[Debug] [2026-5-10 23:04:08] End to send programming cmd.
+[Info] [2026-5-10 23:04:11] /***************************End Configration***************************/
+[Info] [2026-5-10 23:04:15] /***************************Start Configuration***************************/
+[Info] [2026-5-10 23:04:15] Path: C:/pango/PDS_2022.2-SP4.2-ads/bin
+[Info] [2026-5-10 23:04:15] Version: 132111
+[Info] [2026-5-10 23:04:16] Current Path: D:/00_LAL/01_Project/03_Logic/01_cib_test/demo_uart
+[Info] [2026-5-10 23:04:16] PDS Dir Path: D:/00_LAL/01_Project/03_Logic/01_cib_test/demo_uart
+[Debug] [2026-5-10 23:04:19] Client Local host name:lal
+[Debug] [2026-5-10 23:04:19] Client Local Address:192.168.1.8
+[Debug] [2026-5-10 23:04:19] Server Address:127.0.0.1, Port:65420
+[Info] [2026-5-10 23:04:20] Connect OK, Server: 127.0.0.1  Port: 65420
+[Debug] [2026-5-10 23:04:20] Finish.
+[Info] [2026-5-10 23:04:20] Connect server succeeded
+[Debug] [2026-5-10 23:04:20] Send RPC:1
+[Debug] [2026-5-10 23:04:20] Send cmd [check version information:40004] OK
+[Debug] [2026-5-10 23:04:20] Send RPC:2
+[Debug] [2026-5-10 23:04:20] Send cmd [get_cable_paras:40010] OK
+[Debug] [2026-5-10 23:04:20] COMMAND[check version information] execute successfully, takes 0.2 secs.
+[Debug] [2026-5-10 23:04:21] COMMAND[get_cable_paras] execute successfully, takes 1.1 secs.
+[Debug] [2026-5-10 23:04:28] Send RPC:3
+[Debug] [2026-5-10 23:04:28] Send cmd [set_cable_paras:40011] OK
+[Debug] [2026-5-10 23:04:29] COMMAND[set_cable_paras] execute successfully, takes 0.6 secs.
+[Debug] [2026-5-10 23:04:32] Begin to send initialize chain cmd...
+[Debug] [2026-5-10 23:04:32] Send RPC:4
+[Debug] [2026-5-10 23:04:32] Send cmd [Open config cable:20001] OK
+[Debug] [2026-5-10 23:04:32] End to send initialize chain cmd.
+[Debug] [2026-5-10 23:04:57] begin to add pango device by bitstream file.
+[Info] [2026-5-10 23:04:58] set OpenLastPath: D:/00_LAL/01_Project/03_Logic/01_cib_test/demo_uart/generate_bitstream/demo_uart.sbit
+[Debug] [2026-5-10 23:04:58] begin to get device info from CFG file...
+[Debug] [2026-5-10 23:04:58] end to get device info from CFG file...
+[Info] [2026-5-10 23:04:58] Loading file done : D:/00_LAL/01_Project/03_Logic/01_cib_test/demo_uart/generate_bitstream/demo_uart.sbit
+[Info] [2026-5-10 23:04:58] Added device successfully : Logos-PGL22G
+[Debug] [2026-5-10 23:04:58] Begin to update graphic item and tree item ...
+[Debug] [2026-5-10 23:04:58] End to update graphic item and tree item ...
+[Debug] [2026-5-10 23:04:58] end to add pango device by bitstream file.
+[Info] [2026-5-10 23:05:02] Disconnect from Server: 127.0.0.1  Port: 65420
+[Warn] [2026-5-10 23:05:02] Server is disconnected
+[Debug] [2026-5-10 23:05:02] end to connect server
+[Debug] [2026-5-10 23:05:03] Client Local host name:lal
+[Debug] [2026-5-10 23:05:03] Client Local Address:192.168.1.8
+[Debug] [2026-5-10 23:05:03] Server Address:127.0.0.1, Port:65420
+[Info] [2026-5-10 23:05:03] Connect OK, Server: 127.0.0.1  Port: 65420
+[Debug] [2026-5-10 23:05:03] Finish.
+[Info] [2026-5-10 23:05:03] Connect server succeeded
+[Debug] [2026-5-10 23:05:03] Send RPC:5
+[Debug] [2026-5-10 23:05:03] Send cmd [check version information:40004] OK
+[Debug] [2026-5-10 23:05:03] Send RPC:6
+[Debug] [2026-5-10 23:05:03] Send cmd [get_cable_paras:40010] OK
+[Debug] [2026-5-10 23:05:03] COMMAND[check version information] execute successfully, takes 0.0 secs.
+[Error] [2026-5-10 23:05:03] Fail to exec CableParas command.
+[Info] [2026-5-10 23:05:06] Disconnect from Server: 127.0.0.1  Port: 65420
+[Warn] [2026-5-10 23:05:06] Server is disconnected
+[Debug] [2026-5-10 23:05:06] end to connect server
+[Debug] [2026-5-10 23:05:10] Client Local host name:lal
+[Debug] [2026-5-10 23:05:10] Client Local Address:192.168.1.8
+[Debug] [2026-5-10 23:05:10] Server Address:127.0.0.1, Port:65420
+[Info] [2026-5-10 23:05:10] Connect OK, Server: 127.0.0.1  Port: 65420
+[Debug] [2026-5-10 23:05:10] Finish.
+[Info] [2026-5-10 23:05:10] Connect server succeeded
+[Debug] [2026-5-10 23:05:10] Send RPC:7
+[Debug] [2026-5-10 23:05:10] Send cmd [check version information:40004] OK
+[Debug] [2026-5-10 23:05:10] Send RPC:8
+[Debug] [2026-5-10 23:05:10] Send cmd [get_cable_paras:40010] OK
+[Debug] [2026-5-10 23:05:10] COMMAND[check version information] execute successfully, takes 0.0 secs.
+[Error] [2026-5-10 23:05:10] Fail to exec CableParas command.
+[Info] [2026-5-10 23:05:20] Disconnect from Server: 127.0.0.1  Port: 65420
+[Warn] [2026-5-10 23:05:20] Server is disconnected
+[Debug] [2026-5-10 23:05:20] end to connect server
+[Debug] [2026-5-10 23:05:20] Client Local host name:lal
+[Debug] [2026-5-10 23:05:20] Client Local Address:192.168.1.8
+[Debug] [2026-5-10 23:05:20] Server Address:127.0.0.1, Port:65420
+[Info] [2026-5-10 23:05:20] Connect OK, Server: 127.0.0.1  Port: 65420
+[Debug] [2026-5-10 23:05:20] Finish.
+[Info] [2026-5-10 23:05:20] Connect server succeeded
+[Debug] [2026-5-10 23:05:20] Send RPC:9
+[Debug] [2026-5-10 23:05:20] Send cmd [check version information:40004] OK
+[Debug] [2026-5-10 23:05:20] Send RPC:10
+[Debug] [2026-5-10 23:05:20] Send cmd [get_cable_paras:40010] OK
+[Debug] [2026-5-10 23:05:20] COMMAND[check version information] execute successfully, takes 0.0 secs.
+[Debug] [2026-5-10 23:05:21] COMMAND[get_cable_paras] execute successfully, takes 1.1 secs.
+[Debug] [2026-5-10 23:05:26] Send RPC:11
+[Debug] [2026-5-10 23:05:26] Send cmd [set_cable_paras:40011] OK
+[Debug] [2026-5-10 23:05:26] COMMAND[set_cable_paras] execute successfully, takes 0.6 secs.
+[Debug] [2026-5-10 23:05:27] Begin to send initialize chain cmd...
+[Debug] [2026-5-10 23:05:27] Send RPC:12
+[Debug] [2026-5-10 23:05:27] Send cmd [Open config cable:20001] OK
+[Debug] [2026-5-10 23:05:27] End to send initialize chain cmd.
+[Debug] [2026-5-10 23:05:37] Begin to send programming cmd...
+[Debug] [2026-5-10 23:05:37] Send RPC:13
+[Debug] [2026-5-10 23:05:37] Begin to send program data.
+[Debug] [2026-5-10 23:05:37] End to send program data.
+[Debug] [2026-5-10 23:05:37] Send cmd [Program:20002] OK
+[Error] [2026-5-10 23:05:38] fail to exec Open config cable cmd...
+[Debug] [2026-5-10 23:05:38] End to send programming cmd.
+[Error] [2026-5-10 23:05:49] fail to exec Program cmd...
+[Info] [2026-5-10 23:06:13] Disconnect from Server: 127.0.0.1  Port: 65420
+[Warn] [2026-5-10 23:06:13] Server is disconnected
+[Debug] [2026-5-10 23:06:13] end to connect server
+[Debug] [2026-5-10 23:06:13] Client Local host name:lal
+[Debug] [2026-5-10 23:06:13] Client Local Address:192.168.1.8
+[Debug] [2026-5-10 23:06:13] Server Address:127.0.0.1, Port:65420
+[Info] [2026-5-10 23:06:13] Connect OK, Server: 127.0.0.1  Port: 65420
+[Debug] [2026-5-10 23:06:13] Finish.
+[Info] [2026-5-10 23:06:13] Connect server succeeded
+[Debug] [2026-5-10 23:06:13] Send RPC:14
+[Debug] [2026-5-10 23:06:13] Send cmd [check version information:40004] OK
+[Debug] [2026-5-10 23:06:13] Send RPC:15
+[Debug] [2026-5-10 23:06:13] Send cmd [get_cable_paras:40010] OK
+[Debug] [2026-5-10 23:06:13] COMMAND[check version information] execute successfully, takes 0.0 secs.
+[Debug] [2026-5-10 23:06:15] COMMAND[get_cable_paras] execute successfully, takes 1.1 secs.
+[Debug] [2026-5-10 23:06:26] Send RPC:16
+[Debug] [2026-5-10 23:06:26] Send cmd [set_cable_paras:40011] OK
+[Debug] [2026-5-10 23:06:27] COMMAND[set_cable_paras] execute successfully, takes 0.6 secs.
+[Debug] [2026-5-10 23:06:27] Begin to send initialize chain cmd...
+[Debug] [2026-5-10 23:06:27] Send RPC:17
+[Debug] [2026-5-10 23:06:27] Send cmd [Open config cable:20001] OK
+[Debug] [2026-5-10 23:06:27] End to send initialize chain cmd.
+[Debug] [2026-5-10 23:06:36] Begin to send programming cmd...
+[Debug] [2026-5-10 23:06:36] Send RPC:18
+[Debug] [2026-5-10 23:06:36] Begin to send program data.
+[Debug] [2026-5-10 23:06:36] End to send program data.
+[Debug] [2026-5-10 23:06:36] Send cmd [Program:20002] OK
+[Error] [2026-5-10 23:06:38] fail to exec Open config cable cmd...
+[Debug] [2026-5-10 23:06:38] End to send programming cmd.
+[Error] [2026-5-10 23:06:49] fail to exec Program cmd...
+[Info] [2026-5-10 23:07:13] Disconnect from Server: 127.0.0.1  Port: 65420
+[Warn] [2026-5-10 23:07:13] Server is disconnected
+[Debug] [2026-5-10 23:07:13] end to connect server
+[Debug] [2026-5-10 23:07:13] Client Local host name:lal
+[Debug] [2026-5-10 23:07:13] Client Local Address:192.168.1.8
+[Debug] [2026-5-10 23:07:13] Server Address:127.0.0.1, Port:65420
+[Info] [2026-5-10 23:07:13] Connect OK, Server: 127.0.0.1  Port: 65420
+[Debug] [2026-5-10 23:07:13] Finish.
+[Info] [2026-5-10 23:07:13] Connect server succeeded
+[Debug] [2026-5-10 23:07:13] Send RPC:19
+[Debug] [2026-5-10 23:07:13] Send cmd [check version information:40004] OK
+[Debug] [2026-5-10 23:07:13] Send RPC:20
+[Debug] [2026-5-10 23:07:13] Send cmd [get_cable_paras:40010] OK
+[Debug] [2026-5-10 23:07:13] COMMAND[check version information] execute successfully, takes 0.0 secs.
+[Debug] [2026-5-10 23:07:15] COMMAND[get_cable_paras] execute successfully, takes 1.2 secs.
+[Debug] [2026-5-10 23:07:20] Send RPC:21
+[Debug] [2026-5-10 23:07:20] Send cmd [set_cable_paras:40011] OK
+[Debug] [2026-5-10 23:07:21] COMMAND[set_cable_paras] execute successfully, takes 0.7 secs.
+[Debug] [2026-5-10 23:07:24] Begin to send initialize chain cmd...
+[Debug] [2026-5-10 23:07:24] Send RPC:22
+[Debug] [2026-5-10 23:07:24] Send cmd [Open config cable:20001] OK
+[Debug] [2026-5-10 23:07:24] End to send initialize chain cmd.
+[Debug] [2026-5-10 23:07:24] begin the exec of open cable cmd...
+[Debug] [2026-5-10 23:07:24] Begin to deal with chain from server...
+[Debug] [2026-5-10 23:07:24] Begin to set user chain...
+[Debug] [2026-5-10 23:07:24] End to set user chain.
+[Debug] [2026-5-10 23:07:24] Begin to update graphic item and tree item ...
+[Debug] [2026-5-10 23:07:24] End to update graphic item and tree item ...
+[Info] [2026-5-10 23:07:25] set OpenLastPath: D:/00_LAL/01_Project/03_Logic/01_cib_test/demo_uart/generate_bitstream/demo_uart.sbit
+[Debug] [2026-5-10 23:07:25] begin to get device info from CFG file...
+[Debug] [2026-5-10 23:07:25] end to get device info from CFG file...
+[Debug] [2026-5-10 23:07:25] Begin to update graphic item and tree item ...
+[Debug] [2026-5-10 23:07:25] End to update graphic item and tree item ...
+[Debug] [2026-5-10 23:07:25] Begin to update graphic item and tree item ...
+[Debug] [2026-5-10 23:07:25] End to update graphic item and tree item ...
+[Debug] [2026-5-10 23:07:25] End to deal wiht chain from server.
+[Debug] [2026-5-10 23:07:25] end the exec of open cable cmd.
+[Debug] [2026-5-10 23:07:25] COMMAND[Open config cable] execute successfully, takes 1.8 secs.
+[Debug] [2026-5-10 23:07:28] Begin to send programming cmd...
+[Debug] [2026-5-10 23:07:28] Send RPC:23
+[Debug] [2026-5-10 23:07:28] Begin to send program data.
+[Debug] [2026-5-10 23:07:28] End to send program data.
+[Debug] [2026-5-10 23:07:28] Send cmd [Program:20002] OK
+[Debug] [2026-5-10 23:07:29] The value of Progress is 6
+[Debug] [2026-5-10 23:07:29] The value of Progress is 10
+[Debug] [2026-5-10 23:07:30] The value of Progress is 15
+[Debug] [2026-5-10 23:07:30] The value of Progress is 20
+[Debug] [2026-5-10 23:07:31] The value of Progress is 25
+[Debug] [2026-5-10 23:07:32] The value of Progress is 30
+[Debug] [2026-5-10 23:07:32] The value of Progress is 35
+[Debug] [2026-5-10 23:07:33] The value of Progress is 40
+[Debug] [2026-5-10 23:07:34] The value of Progress is 45
+[Debug] [2026-5-10 23:07:34] The value of Progress is 50
+[Debug] [2026-5-10 23:07:35] The value of Progress is 55
+[Debug] [2026-5-10 23:07:36] The value of Progress is 60
+[Debug] [2026-5-10 23:07:36] The value of Progress is 65
+[Debug] [2026-5-10 23:07:37] The value of Progress is 70
+[Debug] [2026-5-10 23:07:38] The value of Progress is 75
+[Debug] [2026-5-10 23:07:38] The value of Progress is 80
+[Debug] [2026-5-10 23:07:39] The value of Progress is 85
+[Debug] [2026-5-10 23:07:40] The value of Progress is 90
+[Debug] [2026-5-10 23:07:40] The value of Progress is 95
+[Debug] [2026-5-10 23:07:41] The value of Progress is 100
+[Debug] [2026-5-10 23:07:41] COMMAND[Program] execute successfully, takes 13.3 secs.
+[Debug] [2026-5-10 23:07:41] End to send programming cmd.
+[Debug] [2026-5-10 23:09:39] Begin to send initialize chain cmd...
+[Debug] [2026-5-10 23:09:39] Send RPC:24
+[Debug] [2026-5-10 23:09:39] Send cmd [Open config cable:20001] OK
+[Debug] [2026-5-10 23:09:39] End to send initialize chain cmd.
+[Debug] [2026-5-10 23:09:40] begin the exec of open cable cmd...
+[Debug] [2026-5-10 23:09:40] Begin to deal with chain from server...
+[Debug] [2026-5-10 23:09:40] Begin to set user chain...
+[Debug] [2026-5-10 23:09:40] End to set user chain.
+[Debug] [2026-5-10 23:09:40] Begin to update graphic item and tree item ...
+[Debug] [2026-5-10 23:09:40] End to update graphic item and tree item ...
+[Info] [2026-5-10 23:09:41] set OpenLastPath: D:/00_LAL/01_Project/03_Logic/01_cib_test/demo_uart/generate_bitstream/demo_uart.sbit
+[Debug] [2026-5-10 23:09:41] begin to get device info from CFG file...
+[Debug] [2026-5-10 23:09:41] end to get device info from CFG file...
+[Debug] [2026-5-10 23:09:41] Begin to update graphic item and tree item ...
+[Debug] [2026-5-10 23:09:41] End to update graphic item and tree item ...
+[Debug] [2026-5-10 23:09:41] Begin to update graphic item and tree item ...
+[Debug] [2026-5-10 23:09:41] End to update graphic item and tree item ...
+[Debug] [2026-5-10 23:09:41] End to deal wiht chain from server.
+[Debug] [2026-5-10 23:09:41] end the exec of open cable cmd.
+[Debug] [2026-5-10 23:09:41] COMMAND[Open config cable] execute successfully, takes 1.7 secs.
+[Debug] [2026-5-10 23:09:43] Begin to send programming cmd...
+[Debug] [2026-5-10 23:09:43] Send RPC:25
+[Debug] [2026-5-10 23:09:43] Begin to send program data.
+[Debug] [2026-5-10 23:09:43] End to send program data.
+[Debug] [2026-5-10 23:09:43] Send cmd [Program:20002] OK
+[Debug] [2026-5-10 23:09:44] The value of Progress is 6
+[Debug] [2026-5-10 23:09:44] The value of Progress is 10
+[Debug] [2026-5-10 23:09:45] The value of Progress is 15
+[Debug] [2026-5-10 23:09:45] The value of Progress is 20
+[Debug] [2026-5-10 23:09:46] The value of Progress is 25
+[Debug] [2026-5-10 23:09:47] The value of Progress is 30
+[Debug] [2026-5-10 23:09:47] The value of Progress is 35
+[Debug] [2026-5-10 23:09:48] The value of Progress is 40
+[Debug] [2026-5-10 23:09:49] The value of Progress is 45
+[Debug] [2026-5-10 23:09:49] The value of Progress is 50
+[Debug] [2026-5-10 23:09:50] The value of Progress is 55
+[Debug] [2026-5-10 23:09:51] The value of Progress is 60
+[Debug] [2026-5-10 23:09:51] The value of Progress is 65
+[Debug] [2026-5-10 23:09:52] The value of Progress is 70
+[Debug] [2026-5-10 23:09:53] The value of Progress is 75
+[Debug] [2026-5-10 23:09:53] The value of Progress is 80
+[Debug] [2026-5-10 23:09:54] The value of Progress is 85
+[Debug] [2026-5-10 23:09:55] The value of Progress is 90
+[Debug] [2026-5-10 23:09:55] The value of Progress is 95
+[Debug] [2026-5-10 23:09:56] The value of Progress is 100
+[Debug] [2026-5-10 23:09:56] COMMAND[Program] execute successfully, takes 13.5 secs.
+[Debug] [2026-5-10 23:09:56] End to send programming cmd.
+[Debug] [2026-5-10 23:12:03] Begin to send initialize chain cmd...
+[Debug] [2026-5-10 23:12:03] Send RPC:26
+[Debug] [2026-5-10 23:12:03] Send cmd [Open config cable:20001] OK
+[Debug] [2026-5-10 23:12:03] End to send initialize chain cmd.
+[Debug] [2026-5-10 23:12:03] begin the exec of open cable cmd...
+[Debug] [2026-5-10 23:12:03] Begin to deal with chain from server...
+[Debug] [2026-5-10 23:12:03] Begin to set user chain...
+[Debug] [2026-5-10 23:12:03] End to set user chain.
+[Debug] [2026-5-10 23:12:03] Begin to update graphic item and tree item ...
+[Debug] [2026-5-10 23:12:03] End to update graphic item and tree item ...
+[Info] [2026-5-10 23:12:05] set OpenLastPath: D:/00_LAL/01_Project/03_Logic/01_cib_test/demo_uart/generate_bitstream/demo_uart.sbit
+[Debug] [2026-5-10 23:12:05] begin to get device info from CFG file...
+[Debug] [2026-5-10 23:12:05] end to get device info from CFG file...
+[Debug] [2026-5-10 23:12:05] Begin to update graphic item and tree item ...
+[Debug] [2026-5-10 23:12:05] End to update graphic item and tree item ...
+[Debug] [2026-5-10 23:12:05] Begin to update graphic item and tree item ...
+[Debug] [2026-5-10 23:12:05] End to update graphic item and tree item ...
+[Debug] [2026-5-10 23:12:05] End to deal wiht chain from server.
+[Debug] [2026-5-10 23:12:05] end the exec of open cable cmd.
+[Debug] [2026-5-10 23:12:05] COMMAND[Open config cable] execute successfully, takes 2.5 secs.
+[Debug] [2026-5-10 23:12:06] Begin to send programming cmd...
+[Debug] [2026-5-10 23:12:06] Send RPC:27
+[Debug] [2026-5-10 23:12:06] Begin to send program data.
+[Debug] [2026-5-10 23:12:06] End to send program data.
+[Debug] [2026-5-10 23:12:06] Send cmd [Program:20002] OK
+[Debug] [2026-5-10 23:12:07] The value of Progress is 6
+[Debug] [2026-5-10 23:12:08] The value of Progress is 10
+[Debug] [2026-5-10 23:12:08] The value of Progress is 15
+[Debug] [2026-5-10 23:12:09] The value of Progress is 20
+[Debug] [2026-5-10 23:12:10] The value of Progress is 25
+[Debug] [2026-5-10 23:12:10] The value of Progress is 30
+[Debug] [2026-5-10 23:12:11] The value of Progress is 35
+[Debug] [2026-5-10 23:12:12] The value of Progress is 40
+[Debug] [2026-5-10 23:12:12] The value of Progress is 45
+[Debug] [2026-5-10 23:12:13] The value of Progress is 50
+[Debug] [2026-5-10 23:12:14] The value of Progress is 55
+[Debug] [2026-5-10 23:12:14] The value of Progress is 60
+[Debug] [2026-5-10 23:12:15] The value of Progress is 65
+[Debug] [2026-5-10 23:12:16] The value of Progress is 70
+[Debug] [2026-5-10 23:12:16] The value of Progress is 75
+[Debug] [2026-5-10 23:12:17] The value of Progress is 80
+[Debug] [2026-5-10 23:12:18] The value of Progress is 85
+[Debug] [2026-5-10 23:12:18] The value of Progress is 90
+[Debug] [2026-5-10 23:12:19] The value of Progress is 95
+[Debug] [2026-5-10 23:12:19] The value of Progress is 100
+[Debug] [2026-5-10 23:12:20] COMMAND[Program] execute successfully, takes 13.4 secs.
+[Debug] [2026-5-10 23:12:20] End to send programming cmd.
+[Debug] [2026-5-10 23:15:19] Begin to send initialize chain cmd...
+[Debug] [2026-5-10 23:15:19] Send RPC:28
+[Debug] [2026-5-10 23:15:19] Send cmd [Open config cable:20001] OK
+[Debug] [2026-5-10 23:15:19] End to send initialize chain cmd.
+[Debug] [2026-5-10 23:15:19] begin the exec of open cable cmd...
+[Debug] [2026-5-10 23:15:19] Begin to deal with chain from server...
+[Debug] [2026-5-10 23:15:19] Begin to set user chain...
+[Debug] [2026-5-10 23:15:19] End to set user chain.
+[Debug] [2026-5-10 23:15:19] Begin to update graphic item and tree item ...
+[Debug] [2026-5-10 23:15:19] End to update graphic item and tree item ...
+[Info] [2026-5-10 23:15:20] set OpenLastPath: D:/00_LAL/01_Project/03_Logic/01_cib_test/demo_uart/generate_bitstream/demo_uart.sbit
+[Debug] [2026-5-10 23:15:20] begin to get device info from CFG file...
+[Debug] [2026-5-10 23:15:20] end to get device info from CFG file...
+[Debug] [2026-5-10 23:15:20] Begin to update graphic item and tree item ...
+[Debug] [2026-5-10 23:15:20] End to update graphic item and tree item ...
+[Debug] [2026-5-10 23:15:20] Begin to update graphic item and tree item ...
+[Debug] [2026-5-10 23:15:20] End to update graphic item and tree item ...
+[Debug] [2026-5-10 23:15:20] End to deal wiht chain from server.
+[Debug] [2026-5-10 23:15:20] end the exec of open cable cmd.
+[Debug] [2026-5-10 23:15:20] COMMAND[Open config cable] execute successfully, takes 1.2 secs.
+[Debug] [2026-5-10 23:15:25] Begin to send programming cmd...
+[Debug] [2026-5-10 23:15:25] Send RPC:29
+[Debug] [2026-5-10 23:15:25] Begin to send program data.
+[Debug] [2026-5-10 23:15:25] End to send program data.
+[Debug] [2026-5-10 23:15:25] Send cmd [Program:20002] OK
+[Debug] [2026-5-10 23:15:26] The value of Progress is 6
+[Debug] [2026-5-10 23:15:27] The value of Progress is 10
+[Debug] [2026-5-10 23:15:27] The value of Progress is 15
+[Debug] [2026-5-10 23:15:28] The value of Progress is 20
+[Debug] [2026-5-10 23:15:29] The value of Progress is 25
+[Debug] [2026-5-10 23:15:29] The value of Progress is 30
+[Debug] [2026-5-10 23:15:30] The value of Progress is 35
+[Debug] [2026-5-10 23:15:31] The value of Progress is 40
+[Debug] [2026-5-10 23:15:31] The value of Progress is 45
+[Debug] [2026-5-10 23:15:32] The value of Progress is 50
+[Debug] [2026-5-10 23:15:33] The value of Progress is 55
+[Debug] [2026-5-10 23:15:33] The value of Progress is 60
+[Debug] [2026-5-10 23:15:34] The value of Progress is 65
+[Debug] [2026-5-10 23:15:35] The value of Progress is 70
+[Debug] [2026-5-10 23:15:35] The value of Progress is 75
+[Debug] [2026-5-10 23:15:36] The value of Progress is 80
+[Debug] [2026-5-10 23:15:37] The value of Progress is 85
+[Debug] [2026-5-10 23:15:37] The value of Progress is 90
+[Debug] [2026-5-10 23:15:38] The value of Progress is 95
+[Debug] [2026-5-10 23:15:38] The value of Progress is 100
+[Debug] [2026-5-10 23:15:39] COMMAND[Program] execute successfully, takes 13.5 secs.
+[Debug] [2026-5-10 23:15:39] End to send programming cmd.
+[Info] [2026-5-10 23:17:24] /***************************End Configration***************************/
+[Info] [2026-5-13 22:29:53] /***************************Start Configuration***************************/
+[Info] [2026-5-13 22:29:53] Path: C:/pango/PDS_2022.2-SP4.2-ads/bin
+[Info] [2026-5-13 22:29:53] Version: 132111
+[Info] [2026-5-13 22:29:54] Current Path: D:/00_LAL/01_Project/03_Logic/01_cib_test/demo_uart
+[Info] [2026-5-13 22:29:54] PDS Dir Path: D:/00_LAL/01_Project/03_Logic/01_cib_test/demo_uart
+[Debug] [2026-5-13 22:29:59] Client Local host name:lal
+[Debug] [2026-5-13 22:29:59] Client Local Address:192.168.1.5
+[Debug] [2026-5-13 22:29:59] Server Address:127.0.0.1, Port:65420
+[Info] [2026-5-13 22:29:59] Connect OK, Server: 127.0.0.1  Port: 65420
+[Debug] [2026-5-13 22:29:59] Finish.
+[Info] [2026-5-13 22:29:59] Connect server succeeded
+[Debug] [2026-5-13 22:29:59] Send RPC:1
+[Debug] [2026-5-13 22:29:59] Send cmd [check version information:40004] OK
+[Debug] [2026-5-13 22:29:59] Send RPC:2
+[Debug] [2026-5-13 22:29:59] Send cmd [get_cable_paras:40010] OK
+[Debug] [2026-5-13 22:29:59] COMMAND[check version information] execute successfully, takes 0.3 secs.
+[Debug] [2026-5-13 22:30:01] COMMAND[get_cable_paras] execute successfully, takes 1.1 secs.
+[Debug] [2026-5-13 22:30:04] Send RPC:3
+[Debug] [2026-5-13 22:30:04] Send cmd [set_cable_paras:40011] OK
+[Debug] [2026-5-13 22:30:05] COMMAND[set_cable_paras] execute successfully, takes 0.6 secs.
+[Debug] [2026-5-13 22:30:05] Begin to send initialize chain cmd...
+[Debug] [2026-5-13 22:30:05] Send RPC:4
+[Debug] [2026-5-13 22:30:05] Send cmd [Open config cable:20001] OK
+[Debug] [2026-5-13 22:30:05] End to send initialize chain cmd.
+[Debug] [2026-5-13 22:30:05] begin the exec of open cable cmd...
+[Debug] [2026-5-13 22:30:05] Begin to deal with chain from server...
+[Debug] [2026-5-13 22:30:05] Begin to set user chain...
+[Debug] [2026-5-13 22:30:05] End to set user chain.
+[Debug] [2026-5-13 22:30:05] Begin to update graphic item and tree item ...
+[Debug] [2026-5-13 22:30:05] End to update graphic item and tree item ...
+[Info] [2026-5-13 22:30:07] set OpenLastPath: D:/00_LAL/01_Project/03_Logic/01_cib_test/demo_uart/generate_bitstream/demo_uart.sbit
+[Debug] [2026-5-13 22:30:07] begin to get device info from CFG file...
+[Debug] [2026-5-13 22:30:07] end to get device info from CFG file...
+[Debug] [2026-5-13 22:30:07] Begin to update graphic item and tree item ...
+[Debug] [2026-5-13 22:30:07] End to update graphic item and tree item ...
+[Debug] [2026-5-13 22:30:07] Begin to update graphic item and tree item ...
+[Debug] [2026-5-13 22:30:07] End to update graphic item and tree item ...
+[Debug] [2026-5-13 22:30:07] End to deal wiht chain from server.
+[Debug] [2026-5-13 22:30:07] end the exec of open cable cmd.
+[Debug] [2026-5-13 22:30:07] COMMAND[Open config cable] execute successfully, takes 1.6 secs.
+[Debug] [2026-5-13 22:30:08] Begin to send programming cmd...
+[Debug] [2026-5-13 22:30:08] Send RPC:5
+[Debug] [2026-5-13 22:30:08] Begin to send program data.
+[Debug] [2026-5-13 22:30:08] End to send program data.
+[Debug] [2026-5-13 22:30:08] Send cmd [Program:20002] OK
+[Debug] [2026-5-13 22:30:08] The value of Progress is 6
+[Debug] [2026-5-13 22:30:08] The value of Progress is 10
+[Debug] [2026-5-13 22:30:09] The value of Progress is 15
+[Debug] [2026-5-13 22:30:09] The value of Progress is 20
+[Debug] [2026-5-13 22:30:09] The value of Progress is 25
+[Debug] [2026-5-13 22:30:09] The value of Progress is 30
+[Debug] [2026-5-13 22:30:09] The value of Progress is 35
+[Debug] [2026-5-13 22:30:09] The value of Progress is 40
+[Debug] [2026-5-13 22:30:09] The value of Progress is 45
+[Debug] [2026-5-13 22:30:09] The value of Progress is 50
+[Debug] [2026-5-13 22:30:09] The value of Progress is 55
+[Debug] [2026-5-13 22:30:09] The value of Progress is 60
+[Debug] [2026-5-13 22:30:09] The value of Progress is 65
+[Debug] [2026-5-13 22:30:09] The value of Progress is 70
+[Debug] [2026-5-13 22:30:09] The value of Progress is 75
+[Debug] [2026-5-13 22:30:09] The value of Progress is 80
+[Debug] [2026-5-13 22:30:09] The value of Progress is 85
+[Debug] [2026-5-13 22:30:09] The value of Progress is 90
+[Debug] [2026-5-13 22:30:09] The value of Progress is 95
+[Debug] [2026-5-13 22:30:09] The value of Progress is 100
+[Debug] [2026-5-13 22:30:09] COMMAND[Program] execute successfully, takes 1.1 secs.
+[Debug] [2026-5-13 22:30:09] End to send programming cmd.
+[Debug] [2026-5-13 22:37:53] Begin to send initialize chain cmd...
+[Debug] [2026-5-13 22:37:53] Send RPC:6
+[Debug] [2026-5-13 22:37:53] Send cmd [Open config cable:20001] OK
+[Debug] [2026-5-13 22:37:53] End to send initialize chain cmd.
+[Debug] [2026-5-13 22:37:53] begin the exec of open cable cmd...
+[Debug] [2026-5-13 22:37:53] Begin to deal with chain from server...
+[Debug] [2026-5-13 22:37:53] Begin to set user chain...
+[Debug] [2026-5-13 22:37:53] End to set user chain.
+[Debug] [2026-5-13 22:37:53] Begin to update graphic item and tree item ...
+[Debug] [2026-5-13 22:37:53] End to update graphic item and tree item ...
+[Info] [2026-5-13 22:37:55] set OpenLastPath: D:/00_LAL/01_Project/03_Logic/01_cib_test/demo_uart/generate_bitstream/demo_uart.sbit
+[Debug] [2026-5-13 22:37:55] begin to get device info from CFG file...
+[Debug] [2026-5-13 22:37:55] end to get device info from CFG file...
+[Debug] [2026-5-13 22:37:55] Begin to update graphic item and tree item ...
+[Debug] [2026-5-13 22:37:55] End to update graphic item and tree item ...
+[Debug] [2026-5-13 22:37:55] Begin to update graphic item and tree item ...
+[Debug] [2026-5-13 22:37:55] End to update graphic item and tree item ...
+[Debug] [2026-5-13 22:37:55] End to deal wiht chain from server.
+[Debug] [2026-5-13 22:37:55] end the exec of open cable cmd.
+[Debug] [2026-5-13 22:37:55] COMMAND[Open config cable] execute successfully, takes 1.9 secs.
+[Debug] [2026-5-13 22:37:56] Begin to send programming cmd...
+[Debug] [2026-5-13 22:37:56] Send RPC:7
+[Debug] [2026-5-13 22:37:56] Begin to send program data.
+[Debug] [2026-5-13 22:37:56] End to send program data.
+[Debug] [2026-5-13 22:37:56] Send cmd [Program:20002] OK
+[Debug] [2026-5-13 22:37:57] The value of Progress is 6
+[Debug] [2026-5-13 22:37:57] The value of Progress is 10
+[Debug] [2026-5-13 22:37:57] The value of Progress is 15
+[Debug] [2026-5-13 22:37:57] The value of Progress is 20
+[Debug] [2026-5-13 22:37:57] The value of Progress is 25
+[Debug] [2026-5-13 22:37:57] The value of Progress is 30
+[Debug] [2026-5-13 22:37:57] The value of Progress is 35
+[Debug] [2026-5-13 22:37:57] The value of Progress is 40
+[Debug] [2026-5-13 22:37:57] The value of Progress is 45
+[Debug] [2026-5-13 22:37:57] The value of Progress is 50
+[Debug] [2026-5-13 22:37:57] The value of Progress is 55
+[Debug] [2026-5-13 22:37:57] The value of Progress is 60
+[Debug] [2026-5-13 22:37:57] The value of Progress is 65
+[Debug] [2026-5-13 22:37:57] The value of Progress is 70
+[Debug] [2026-5-13 22:37:57] The value of Progress is 75
+[Debug] [2026-5-13 22:37:57] The value of Progress is 80
+[Debug] [2026-5-13 22:37:57] The value of Progress is 85
+[Debug] [2026-5-13 22:37:57] The value of Progress is 90
+[Debug] [2026-5-13 22:37:57] The value of Progress is 95
+[Debug] [2026-5-13 22:37:57] The value of Progress is 100
+[Debug] [2026-5-13 22:37:58] COMMAND[Program] execute successfully, takes 1.1 secs.
+[Debug] [2026-5-13 22:37:58] End to send programming cmd.
+[Debug] [2026-5-13 22:41:04] Begin to send initialize chain cmd...
+[Debug] [2026-5-13 22:41:04] Send RPC:8
+[Debug] [2026-5-13 22:41:04] Send cmd [Open config cable:20001] OK
+[Debug] [2026-5-13 22:41:04] End to send initialize chain cmd.
+[Debug] [2026-5-13 22:41:04] begin the exec of open cable cmd...
+[Debug] [2026-5-13 22:41:04] Begin to deal with chain from server...
+[Debug] [2026-5-13 22:41:04] Begin to set user chain...
+[Debug] [2026-5-13 22:41:04] End to set user chain.
+[Debug] [2026-5-13 22:41:04] Begin to update graphic item and tree item ...
+[Debug] [2026-5-13 22:41:04] End to update graphic item and tree item ...
+[Info] [2026-5-13 22:41:05] set OpenLastPath: D:/00_LAL/01_Project/03_Logic/01_cib_test/demo_uart/generate_bitstream/demo_uart.sbit
+[Debug] [2026-5-13 22:41:05] begin to get device info from CFG file...
+[Debug] [2026-5-13 22:41:05] end to get device info from CFG file...
+[Debug] [2026-5-13 22:41:05] Begin to update graphic item and tree item ...
+[Debug] [2026-5-13 22:41:05] End to update graphic item and tree item ...
+[Debug] [2026-5-13 22:41:05] Begin to update graphic item and tree item ...
+[Debug] [2026-5-13 22:41:05] End to update graphic item and tree item ...
+[Debug] [2026-5-13 22:41:05] End to deal wiht chain from server.
+[Debug] [2026-5-13 22:41:05] end the exec of open cable cmd.
+[Debug] [2026-5-13 22:41:05] COMMAND[Open config cable] execute successfully, takes 1.5 secs.
+[Debug] [2026-5-13 22:41:08] Begin to send programming cmd...
+[Debug] [2026-5-13 22:41:08] Send RPC:9
+[Debug] [2026-5-13 22:41:08] Begin to send program data.
+[Debug] [2026-5-13 22:41:08] End to send program data.
+[Debug] [2026-5-13 22:41:08] Send cmd [Program:20002] OK
+[Debug] [2026-5-13 22:41:08] The value of Progress is 6
+[Debug] [2026-5-13 22:41:08] The value of Progress is 10
+[Debug] [2026-5-13 22:41:08] The value of Progress is 15
+[Debug] [2026-5-13 22:41:08] The value of Progress is 20
+[Debug] [2026-5-13 22:41:08] The value of Progress is 25
+[Debug] [2026-5-13 22:41:08] The value of Progress is 30
+[Debug] [2026-5-13 22:41:08] The value of Progress is 35
+[Debug] [2026-5-13 22:41:08] The value of Progress is 40
+[Debug] [2026-5-13 22:41:08] The value of Progress is 45
+[Debug] [2026-5-13 22:41:08] The value of Progress is 50
+[Debug] [2026-5-13 22:41:08] The value of Progress is 55
+[Debug] [2026-5-13 22:41:08] The value of Progress is 60
+[Debug] [2026-5-13 22:41:08] The value of Progress is 65
+[Debug] [2026-5-13 22:41:09] The value of Progress is 70
+[Debug] [2026-5-13 22:41:09] The value of Progress is 75
+[Debug] [2026-5-13 22:41:09] The value of Progress is 80
+[Debug] [2026-5-13 22:41:09] The value of Progress is 85
+[Debug] [2026-5-13 22:41:09] The value of Progress is 90
+[Debug] [2026-5-13 22:41:09] The value of Progress is 95
+[Debug] [2026-5-13 22:41:09] The value of Progress is 100
+[Debug] [2026-5-13 22:41:09] COMMAND[Program] execute successfully, takes 1.1 secs.
+[Debug] [2026-5-13 22:41:09] End to send programming cmd.
+[Info] [2026-5-13 22:41:44] /***************************End Configration***************************/
+[Info] [2026-5-16 23:36:32] /***************************Start Configuration***************************/
+[Info] [2026-5-16 23:36:32] Path: C:/pango/PDS_2022.2-SP4.2-ads/bin
+[Info] [2026-5-16 23:36:32] Version: 132111
+[Info] [2026-5-16 23:36:33] Current Path: D:/00_LAL/01_Project/03_Logic/01_cib_test/demo_uart
+[Info] [2026-5-16 23:36:33] PDS Dir Path: D:/00_LAL/01_Project/03_Logic/01_cib_test/demo_uart
+[Debug] [2026-5-16 23:39:32] Client Local host name:lal
+[Debug] [2026-5-16 23:39:32] Client Local Address:192.168.1.3
+[Debug] [2026-5-16 23:39:32] Server Address:127.0.0.1, Port:65420
+[Info] [2026-5-16 23:39:32] Connect OK, Server: 127.0.0.1  Port: 65420
+[Debug] [2026-5-16 23:39:32] Finish.
+[Info] [2026-5-16 23:39:32] Connect server succeeded
+[Debug] [2026-5-16 23:39:32] Send RPC:1
+[Debug] [2026-5-16 23:39:32] Send cmd [check version information:40004] OK
+[Debug] [2026-5-16 23:39:33] Send RPC:2
+[Debug] [2026-5-16 23:39:33] Send cmd [get_cable_paras:40010] OK
+[Debug] [2026-5-16 23:39:33] COMMAND[check version information] execute successfully, takes 0.3 secs.
+[Debug] [2026-5-16 23:39:34] COMMAND[get_cable_paras] execute successfully, takes 1.1 secs.
+[Debug] [2026-5-16 23:39:37] Send RPC:3
+[Debug] [2026-5-16 23:39:37] Send cmd [set_cable_paras:40011] OK
+[Debug] [2026-5-16 23:39:37] COMMAND[set_cable_paras] execute successfully, takes 0.6 secs.
+[Debug] [2026-5-16 23:39:39] Begin to send initialize chain cmd...
+[Debug] [2026-5-16 23:39:39] Send RPC:4
+[Debug] [2026-5-16 23:39:39] Send cmd [Open config cable:20001] OK
+[Debug] [2026-5-16 23:39:39] End to send initialize chain cmd.
+[Debug] [2026-5-16 23:39:39] begin the exec of open cable cmd...
+[Debug] [2026-5-16 23:39:39] Begin to deal with chain from server...
+[Debug] [2026-5-16 23:39:39] Begin to set user chain...
+[Debug] [2026-5-16 23:39:39] End to set user chain.
+[Debug] [2026-5-16 23:39:39] Begin to update graphic item and tree item ...
+[Debug] [2026-5-16 23:39:39] End to update graphic item and tree item ...
+[Info] [2026-5-16 23:39:41] set OpenLastPath: D:/00_LAL/01_Project/03_Logic/01_cib_test/demo_uart/generate_bitstream/demo_uart.sbit
+[Debug] [2026-5-16 23:39:41] begin to get device info from CFG file...
+[Debug] [2026-5-16 23:39:41] end to get device info from CFG file...
+[Debug] [2026-5-16 23:39:41] Begin to update graphic item and tree item ...
+[Debug] [2026-5-16 23:39:41] End to update graphic item and tree item ...
+[Debug] [2026-5-16 23:39:41] Begin to update graphic item and tree item ...
+[Debug] [2026-5-16 23:39:41] End to update graphic item and tree item ...
+[Debug] [2026-5-16 23:39:41] End to deal wiht chain from server.
+[Debug] [2026-5-16 23:39:41] end the exec of open cable cmd.
+[Debug] [2026-5-16 23:39:41] COMMAND[Open config cable] execute successfully, takes 2.1 secs.
+[Debug] [2026-5-16 23:39:42] Begin to send programming cmd...
+[Debug] [2026-5-16 23:39:42] Send RPC:5
+[Debug] [2026-5-16 23:39:42] Begin to send program data.
+[Debug] [2026-5-16 23:39:42] End to send program data.
+[Debug] [2026-5-16 23:39:42] Send cmd [Program:20002] OK
+[Debug] [2026-5-16 23:39:42] The value of Progress is 6
+[Debug] [2026-5-16 23:39:42] The value of Progress is 10
+[Debug] [2026-5-16 23:39:42] The value of Progress is 15
+[Debug] [2026-5-16 23:39:42] The value of Progress is 20
+[Debug] [2026-5-16 23:39:42] The value of Progress is 25
+[Debug] [2026-5-16 23:39:42] The value of Progress is 30
+[Debug] [2026-5-16 23:39:42] The value of Progress is 35
+[Debug] [2026-5-16 23:39:42] The value of Progress is 40
+[Debug] [2026-5-16 23:39:43] The value of Progress is 45
+[Debug] [2026-5-16 23:39:43] The value of Progress is 50
+[Debug] [2026-5-16 23:39:43] The value of Progress is 55
+[Debug] [2026-5-16 23:39:43] The value of Progress is 60
+[Debug] [2026-5-16 23:39:43] The value of Progress is 65
+[Debug] [2026-5-16 23:39:43] The value of Progress is 70
+[Debug] [2026-5-16 23:39:43] The value of Progress is 75
+[Debug] [2026-5-16 23:39:43] The value of Progress is 80
+[Debug] [2026-5-16 23:39:43] The value of Progress is 85
+[Debug] [2026-5-16 23:39:43] The value of Progress is 90
+[Debug] [2026-5-16 23:39:43] The value of Progress is 95
+[Debug] [2026-5-16 23:39:43] The value of Progress is 100
+[Debug] [2026-5-16 23:39:43] COMMAND[Program] execute successfully, takes 1.1 secs.
+[Debug] [2026-5-16 23:39:43] End to send programming cmd.
+[Debug] [2026-5-16 23:41:52] Begin to send initialize chain cmd...
+[Debug] [2026-5-16 23:41:52] Send RPC:6
+[Debug] [2026-5-16 23:41:52] Send cmd [Open config cable:20001] OK
+[Debug] [2026-5-16 23:41:52] End to send initialize chain cmd.
+[Debug] [2026-5-16 23:41:52] begin the exec of open cable cmd...
+[Debug] [2026-5-16 23:41:52] Begin to deal with chain from server...
+[Debug] [2026-5-16 23:41:52] Begin to set user chain...
+[Debug] [2026-5-16 23:41:52] End to set user chain.
+[Debug] [2026-5-16 23:41:52] Begin to update graphic item and tree item ...
+[Debug] [2026-5-16 23:41:52] End to update graphic item and tree item ...
+[Info] [2026-5-16 23:41:53] set OpenLastPath: D:/00_LAL/01_Project/03_Logic/01_cib_test/demo_uart/generate_bitstream/demo_uart.sbit
+[Debug] [2026-5-16 23:41:53] begin to get device info from CFG file...
+[Debug] [2026-5-16 23:41:53] end to get device info from CFG file...
+[Debug] [2026-5-16 23:41:53] Begin to update graphic item and tree item ...
+[Debug] [2026-5-16 23:41:53] End to update graphic item and tree item ...
+[Debug] [2026-5-16 23:41:53] Begin to update graphic item and tree item ...
+[Debug] [2026-5-16 23:41:53] End to update graphic item and tree item ...
+[Debug] [2026-5-16 23:41:53] End to deal wiht chain from server.
+[Debug] [2026-5-16 23:41:53] end the exec of open cable cmd.
+[Debug] [2026-5-16 23:41:53] COMMAND[Open config cable] execute successfully, takes 1.5 secs.
+[Debug] [2026-5-16 23:41:54] Begin to send programming cmd...
+[Debug] [2026-5-16 23:41:54] Send RPC:7
+[Debug] [2026-5-16 23:41:54] Begin to send program data.
+[Debug] [2026-5-16 23:41:54] End to send program data.
+[Debug] [2026-5-16 23:41:54] Send cmd [Program:20002] OK
+[Debug] [2026-5-16 23:41:55] The value of Progress is 6
+[Debug] [2026-5-16 23:41:55] The value of Progress is 10
+[Debug] [2026-5-16 23:41:55] The value of Progress is 15
+[Debug] [2026-5-16 23:41:55] The value of Progress is 20
+[Debug] [2026-5-16 23:41:55] The value of Progress is 25
+[Debug] [2026-5-16 23:41:55] The value of Progress is 30
+[Debug] [2026-5-16 23:41:55] The value of Progress is 35
+[Debug] [2026-5-16 23:41:55] The value of Progress is 40
+[Debug] [2026-5-16 23:41:55] The value of Progress is 45
+[Debug] [2026-5-16 23:41:55] The value of Progress is 50
+[Debug] [2026-5-16 23:41:55] The value of Progress is 55
+[Debug] [2026-5-16 23:41:55] The value of Progress is 60
+[Debug] [2026-5-16 23:41:55] The value of Progress is 65
+[Debug] [2026-5-16 23:41:55] The value of Progress is 70
+[Debug] [2026-5-16 23:41:55] The value of Progress is 75
+[Debug] [2026-5-16 23:41:55] The value of Progress is 80
+[Debug] [2026-5-16 23:41:55] The value of Progress is 85
+[Debug] [2026-5-16 23:41:55] The value of Progress is 90
+[Debug] [2026-5-16 23:41:55] The value of Progress is 95
+[Debug] [2026-5-16 23:41:55] The value of Progress is 100
+[Debug] [2026-5-16 23:41:55] COMMAND[Program] execute successfully, takes 1.1 secs.
+[Debug] [2026-5-16 23:41:55] End to send programming cmd.
+[Debug] [2026-5-16 23:43:11] Begin to send initialize chain cmd...
+[Debug] [2026-5-16 23:43:11] Send RPC:8
+[Debug] [2026-5-16 23:43:11] Send cmd [Open config cable:20001] OK
+[Debug] [2026-5-16 23:43:11] End to send initialize chain cmd.
+[Debug] [2026-5-16 23:43:12] begin the exec of open cable cmd...
+[Debug] [2026-5-16 23:43:12] Begin to deal with chain from server...
+[Debug] [2026-5-16 23:43:12] Begin to set user chain...
+[Debug] [2026-5-16 23:43:12] End to set user chain.
+[Debug] [2026-5-16 23:43:12] Begin to update graphic item and tree item ...
+[Debug] [2026-5-16 23:43:12] End to update graphic item and tree item ...
+[Info] [2026-5-16 23:43:13] set OpenLastPath: D:/00_LAL/01_Project/03_Logic/01_cib_test/demo_uart/generate_bitstream/demo_uart.sbit
+[Debug] [2026-5-16 23:43:13] begin to get device info from CFG file...
+[Debug] [2026-5-16 23:43:13] end to get device info from CFG file...
+[Debug] [2026-5-16 23:43:13] Begin to update graphic item and tree item ...
+[Debug] [2026-5-16 23:43:13] End to update graphic item and tree item ...
+[Debug] [2026-5-16 23:43:13] Begin to update graphic item and tree item ...
+[Debug] [2026-5-16 23:43:13] End to update graphic item and tree item ...
+[Debug] [2026-5-16 23:43:13] End to deal wiht chain from server.
+[Debug] [2026-5-16 23:43:13] end the exec of open cable cmd.
+[Debug] [2026-5-16 23:43:13] COMMAND[Open config cable] execute successfully, takes 1.5 secs.
+[Debug] [2026-5-16 23:43:14] Begin to send programming cmd...
+[Debug] [2026-5-16 23:43:14] Send RPC:9
+[Debug] [2026-5-16 23:43:14] Begin to send program data.
+[Debug] [2026-5-16 23:43:14] End to send program data.
+[Debug] [2026-5-16 23:43:14] Send cmd [Program:20002] OK
+[Debug] [2026-5-16 23:43:14] The value of Progress is 6
+[Debug] [2026-5-16 23:43:14] The value of Progress is 10
+[Debug] [2026-5-16 23:43:14] The value of Progress is 15
+[Debug] [2026-5-16 23:43:14] The value of Progress is 20
+[Debug] [2026-5-16 23:43:14] The value of Progress is 25
+[Debug] [2026-5-16 23:43:14] The value of Progress is 30
+[Debug] [2026-5-16 23:43:15] The value of Progress is 35
+[Debug] [2026-5-16 23:43:15] The value of Progress is 40
+[Debug] [2026-5-16 23:43:15] The value of Progress is 45
+[Debug] [2026-5-16 23:43:15] The value of Progress is 50
+[Debug] [2026-5-16 23:43:15] The value of Progress is 55
+[Debug] [2026-5-16 23:43:15] The value of Progress is 60
+[Debug] [2026-5-16 23:43:15] The value of Progress is 65
+[Debug] [2026-5-16 23:43:15] The value of Progress is 70
+[Debug] [2026-5-16 23:43:15] The value of Progress is 75
+[Debug] [2026-5-16 23:43:15] The value of Progress is 80
+[Debug] [2026-5-16 23:43:15] The value of Progress is 85
+[Debug] [2026-5-16 23:43:15] The value of Progress is 90
+[Debug] [2026-5-16 23:43:15] The value of Progress is 95
+[Debug] [2026-5-16 23:43:15] The value of Progress is 100
+[Debug] [2026-5-16 23:43:15] COMMAND[Program] execute successfully, takes 1.1 secs.
+[Debug] [2026-5-16 23:43:15] End to send programming cmd.

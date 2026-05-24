@@ -1,0 +1,1 @@
+.rtl_screen -top_module {iic_localbus} -include_path {<D:/00_LAL/01_Project/03_Logic/03_iic_localbus/iic_localbus>} -design_files {<D:/00_LAL/01_Project/03_Logic/03_iic_localbus/src/rtl/iic_localbus.v|work><D:/00_LAL/01_Project/03_Logic/03_iic_localbus/src/public/iic/uart_master.v|work><D:/00_LAL/01_Project/03_Logic/03_iic_localbus/src/public/iic/uart_slave.v|work>}

@@ -1,0 +1,222 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<tables>
+    <table id="compile_source_files" title="Design Files Read" column_number="2">
+        <column_headers>
+            <data>File Name</data>
+            <data>File Type</data>
+        </column_headers>
+        <row>
+            <data>D:/00_LAL/01_Project/03_Logic/04_cib_uart_localbus/cib_uart_localbus/src/public/uart_master.v</data>
+            <data>Verilog</data>
+        </row>
+        <row>
+            <data>D:/00_LAL/01_Project/03_Logic/04_cib_uart_localbus/cib_uart_localbus/src/public/uart_slave.v</data>
+            <data>Verilog</data>
+        </row>
+        <row>
+            <data>D:/00_LAL/01_Project/03_Logic/04_cib_uart_localbus/cib_uart_localbus/src/rtl/cib_uart_localbus.v</data>
+            <data>Verilog</data>
+        </row>
+        <row>
+            <data>D:/00_LAL/01_Project/03_Logic/04_cib_uart_localbus/cib_uart_localbus/src/rtl/localbus_cib.v</data>
+            <data>Verilog</data>
+        </row>
+    </table>
+    <table id="compile_runtime" title="Compile Runtime &amp; Memory" column_number="7">
+        <column_headers>
+            <data>Cpu Time</data>
+            <data>Process Cpu Time</data>
+            <data>Real Time</data>
+            <data>Peak Memory (MB)</data>
+            <data>Operation System</data>
+            <data>CPU</data>
+            <data>RAM(GB)</data>
+        </column_headers>
+        <row>
+            <data>0h:0m:1s</data>
+            <data>0h:0m:1s</data>
+            <data>0h:0m:4s</data>
+            <data>140</data>
+            <data>WINDOWS 10 x86_64</data>
+            <data>Unknown</data>
+            <data>24</data>
+        </row>
+    </table>
+    <table id="compile_messages" title="Compile Messages" column_number="1">
+        <column_headers/>
+        <row>
+            <data message="4">Enable Verilog2k features and keywords</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0001: Analyzing file D:/00_LAL/01_Project/03_Logic/04_cib_uart_localbus/cib_uart_localbus/src/public/uart_master.v</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0002: [D:/00_LAL/01_Project/03_Logic/04_cib_uart_localbus/cib_uart_localbus/src/public/uart_master.v(line number: 1)] Analyzing module uart_master (library work)</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0001: Analyzing file D:/00_LAL/01_Project/03_Logic/04_cib_uart_localbus/cib_uart_localbus/src/public/uart_slave.v</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0002: [D:/00_LAL/01_Project/03_Logic/04_cib_uart_localbus/cib_uart_localbus/src/public/uart_slave.v(line number: 1)] Analyzing module uart_slave (library work)</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0001: Analyzing file D:/00_LAL/01_Project/03_Logic/04_cib_uart_localbus/cib_uart_localbus/src/rtl/cib_uart_localbus.v</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0002: [D:/00_LAL/01_Project/03_Logic/04_cib_uart_localbus/cib_uart_localbus/src/rtl/cib_uart_localbus.v(line number: 1)] Analyzing module cib_uart_localbus (library work)</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0001: Analyzing file D:/00_LAL/01_Project/03_Logic/04_cib_uart_localbus/cib_uart_localbus/src/rtl/localbus_cib.v</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0002: [D:/00_LAL/01_Project/03_Logic/04_cib_uart_localbus/cib_uart_localbus/src/rtl/localbus_cib.v(line number: 1)] Analyzing module localbus_cib (library work)</data>
+        </row>
+        <row>
+            <data message="4">Module &quot;cib_uart_localbus&quot; is set as top module.</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0003: [D:/00_LAL/01_Project/03_Logic/04_cib_uart_localbus/cib_uart_localbus/src/rtl/cib_uart_localbus.v(line number: 1)] Elaborating module cib_uart_localbus</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0004: [D:/00_LAL/01_Project/03_Logic/04_cib_uart_localbus/cib_uart_localbus/src/rtl/cib_uart_localbus.v(line number: 28)] Elaborating instance u_uart_slave</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0003: [D:/00_LAL/01_Project/03_Logic/04_cib_uart_localbus/cib_uart_localbus/src/public/uart_slave.v(line number: 1)] Elaborating module uart_slave</data>
+        </row>
+        <row>
+            <data message="4">Module instance {cib_uart_localbus/u_uart_slave} parameter value:
+    BAUD_RATE = 32'b00000000000000011100001000000000
+    CLK_FREQ = 32'b00000010111110101111000010000000</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0004: [D:/00_LAL/01_Project/03_Logic/04_cib_uart_localbus/cib_uart_localbus/src/rtl/cib_uart_localbus.v(line number: 40)] Elaborating instance u_uart_master</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0003: [D:/00_LAL/01_Project/03_Logic/04_cib_uart_localbus/cib_uart_localbus/src/public/uart_master.v(line number: 1)] Elaborating module uart_master</data>
+        </row>
+        <row>
+            <data message="4">Module instance {cib_uart_localbus/u_uart_master} parameter value:
+    BAUD_RATE = 32'b00000000000000011100001000000000
+    CLK_FREQ = 32'b00000010111110101111000010000000</data>
+        </row>
+        <row>
+            <data message="5">Sdm-2003: [D:/00_LAL/01_Project/03_Logic/04_cib_uart_localbus/cib_uart_localbus/src/rtl/cib_uart_localbus.v(line number: 17)] The net 'rx_cmd[2]' in cib_uart_localbus is un-driven.</data>
+        </row>
+        <row>
+            <data message="5">Sdm-2014: [D:/00_LAL/01_Project/03_Logic/04_cib_uart_localbus/cib_uart_localbus/src/rtl/cib_uart_localbus.v(line number: 21)] Feedback mux created for signal 'rx_data[0]'. It is possible a async set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value. </data>
+        </row>
+        <row>
+            <data message="5">Sdm-2014: [D:/00_LAL/01_Project/03_Logic/04_cib_uart_localbus/cib_uart_localbus/src/rtl/cib_uart_localbus.v(line number: 17)] Feedback mux created for signal 'rx_cmd[0]'. It is possible a async set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value. </data>
+        </row>
+        <row>
+            <data message="5">Sdm-2014: [D:/00_LAL/01_Project/03_Logic/04_cib_uart_localbus/cib_uart_localbus/src/rtl/cib_uart_localbus.v(line number: 21)] Feedback mux created for signal 'rx_data[4]'. It is possible a async set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value. </data>
+        </row>
+        <row>
+            <data message="5">Sdm-2014: [D:/00_LAL/01_Project/03_Logic/04_cib_uart_localbus/cib_uart_localbus/src/rtl/cib_uart_localbus.v(line number: 21)] Feedback mux created for signal 'rx_data[1]'. It is possible a async set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value. </data>
+        </row>
+        <row>
+            <data message="4">FSM cur_txdata_fsm_fsm[2:0] inferred.</data>
+        </row>
+        <row>
+            <data message="4">FSM cur_cmd_fsm_fsm[2:0] inferred.</data>
+        </row>
+        <row>
+            <data message="4">FSM cur_rx_fsm_fsm[2:0] inferred.</data>
+        </row>
+        <row>
+            <data message="4">FSM cur_tx_fsm_fsm[2:0] inferred.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="4">Constant propagation done on N29 (bmsWIDEMUX).</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="4">Constant propagation done on N114 (bmsWIDEMUX).</data>
+        </row>
+    </table>
+    <general_container id="compile_settings">
+        <table_container>
+            <table id="compile_settings" title="Compile Settings" column_number="2">
+                <column_headers>
+                    <data>Name</data>
+                    <data>Value</data>
+                </column_headers>
+                <row>
+                    <data>Part</data>
+                    <data>PGL22G-6MBG324</data>
+                </row>
+                <row>
+                    <data>Top Module</data>
+                    <data>cib_uart_localbus</data>
+                </row>
+            </table>
+        </table_container>
+        <general_container align="3">
+            <table_container>
+                <data>Verilog</data>
+                <table id="" title="" column_number="2">
+                    <column_headers>
+                        <data>Name</data>
+                        <data>Value</data>
+                    </column_headers>
+                    <row>
+                        <data>SystemVerilog</data>
+                        <data>false</data>
+                    </row>
+                    <row>
+                        <data>Allow Duplicate Modules</data>
+                        <data>false</data>
+                    </row>
+                    <row>
+                        <data>Multiple File Compilation Unit</data>
+                        <data>true</data>
+                    </row>
+                    <row>
+                        <data>Include Path Order: 
+ (Relative to Verilog File)</data>
+                        <data>D:/00_LAL/01_Project/03_Logic/04_cib_uart_localbus/cib_uart_localbus/cib_uart_localbus	</data>
+                    </row>
+                    <row>
+                        <data>Parameters/Generics</data>
+                        <data></data>
+                    </row>
+                    <row>
+                        <data>Compiler Directives</data>
+                        <data></data>
+                    </row>
+                    <row>
+                        <data>Loop Limit</data>
+                        <data>2000</data>
+                    </row>
+                </table>
+            </table_container>
+            <table_container>
+                <data>Options</data>
+                <table id="" title="" column_number="2">
+                    <column_headers>
+                        <data>Name</data>
+                        <data>Value</data>
+                    </column_headers>
+                    <row>
+                        <data>FSM Compiler</data>
+                        <data>auto</data>
+                    </row>
+                </table>
+            </table_container>
+        </general_container>
+    </general_container>
+</tables>
